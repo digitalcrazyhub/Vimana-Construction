@@ -1,0 +1,1090 @@
+/* ==========================================================================
+   BULIDX - Contact Us Page Stylesheet
+   Class Prefix: bldx-contact-
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. DESIGN SYSTEM (EXACT CSS VARIABLES — DO NOT MODIFY)
+   -------------------------------------------------------------------------- */
+:root {
+  /* Brand Colors */
+  --bldx-primary: #2F5AA8;
+  --bldx-primary-hover: #18A85B;
+  --bldx-primary-light: #4C7BD1;
+  --bldx-primary-glow: #3C4666;
+
+  /* Neutral Dark Colors */
+  --bldx-dark-100: #1C1F26;
+  --bldx-dark-200: #16191E;
+  --bldx-dark-300: #111317;
+  --bldx-dark-400: #0B0C0F;
+
+  --bldx-gradient:
+    radial-gradient(circle at 20% 20%,rgba(37,90,168,.45),transparent 45%),
+    radial-gradient(circle at 80% 70%,rgba(17,148,83,.35),transparent 45%),
+    linear-gradient(180deg,
+    rgba(5,16,34,.58),
+    rgba(5,16,34,.82));
+
+  /* Text */
+  --bldx-text-heading: #111317;
+  --bldx-text-body: #555E6D;
+  --bldx-text-light: #8E9BAE;
+  --bldx-text-white: #FFFFFF;
+
+  /* Background */
+  --bldx-bg-light: #F8F9FA;
+  --bldx-bg-card: #FFFFFF;
+  --bldx-border-light: #E2E8F0;
+  --bldx-border-dark: rgba(255,255,255,.1);
+
+  /* Typography */
+  --bldx-font-main: "Plus Jakarta Sans","Manrope",sans-serif;
+
+  /* Containers */
+  --bldx-container-max: 1320px;
+  --bldx-container-4k: 1800px;
+
+  /* Transition */
+  --bldx-transition-fast: .25s cubic-bezier(.4,0,.2,1);
+  --bldx-transition-normal: .4s cubic-bezier(.16,1,.3,1);
+  --bldx-transition-bounce: .5s cubic-bezier(.34,1.56,.64,1);
+
+  /* Shadow */
+  --bldx-shadow-sm: 0 4px 12px rgba(0,0,0,.04);
+  --bldx-shadow-md: 0 10px 30px rgba(0,0,0,.08);
+  --bldx-shadow-lg: 0 20px 40px rgba(0,0,0,.12);
+  --bldx-shadow-orange: 0 10px 25px #113ac059;
+
+  /* Radius */
+  --bldx-radius-sm: 6px;
+  --bldx-radius-md: 12px;
+  --bldx-radius-lg: 20px;
+
+  --gradient-brand: linear-gradient(135deg,#2F5AA8 0%,#3F6BC0 45%,#18A85B 100%);
+}
+
+/* --------------------------------------------------------------------------
+   2. GLOBAL RESET & BASE UTILITIES
+   -------------------------------------------------------------------------- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+}
+
+body.bldx-contact-body {
+  font-family: var(--bldx-font-main);
+  color: var(--bldx-text-body);
+  background-color: var(--bldx-text-white);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+main.bldx-contact-main {
+  width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color var(--bldx-transition-fast);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  background: none;
+  font-family: inherit;
+}
+
+input, textarea, select {
+  font-family: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--bldx-primary-light);
+  outline-offset: 2px;
+}
+
+.bldx-contact-container {
+  width: 100%;
+  max-width: var(--bldx-container-max);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+@media (min-width: 2048px) {
+  .bldx-contact-container {
+    max-width: var(--bldx-container-4k);
+  }
+}
+
+.bldx-contact-section-title {
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  font-weight: 800;
+  color: var(--bldx-text-heading);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.bldx-contact-text-center {
+  text-align: center;
+}
+
+.bldx-contact-section-head {
+  max-width: 760px;
+  margin: 0 auto 4rem auto;
+}
+
+.bldx-contact-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--bldx-primary);
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+}
+
+.bldx-contact-tag-line {
+  display: inline-block;
+  width: 40px;
+  height: 2px;
+  background: var(--gradient-brand);
+}
+
+.bldx-contact-tag-center {
+  justify-content: center;
+  width: 100%;
+}
+
+.bldx-contact-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 0.875rem 2rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  border-radius: var(--bldx-radius-sm);
+  transition: all var(--bldx-transition-normal);
+  position: relative;
+  overflow: hidden;
+  text-transform: uppercase;
+}
+
+.bldx-contact-btn-primary {
+  background: var(--gradient-brand);
+  color: var(--bldx-text-white);
+  box-shadow: var(--bldx-shadow-orange);
+}
+
+.bldx-contact-btn-primary:hover {
+  background: var(--bldx-primary-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(24, 168, 91, 0.35);
+}
+
+.bldx-contact-btn-outline {
+  border: 2px solid var(--bldx-text-heading);
+  color: var(--bldx-text-heading);
+}
+
+.bldx-contact-btn-outline:hover {
+  background: var(--gradient-brand);
+  color: var(--bldx-text-white);
+  border-color: transparent;
+}
+
+.bldx-contact-btn-lg {
+  padding: 1.15rem 2.5rem;
+  font-size: 0.95rem;
+}
+
+.bldx-contact-btn-arrow {
+  display: inline-block;
+  transition: transform var(--bldx-transition-fast);
+}
+
+.bldx-contact-btn:hover .bldx-contact-btn-arrow {
+  transform: translateX(4px);
+}
+
+/* Ripple */
+.bldx-contact-ripple {
+  isolation: isolate;
+}
+
+.bldx-contact-ripple-circle {
+  position: absolute;
+  border-radius: 50%;
+  transform: scale(0);
+  background: rgba(255, 255, 255, 0.45);
+  animation: bldx-contact-ripple-anim 0.6s linear;
+  pointer-events: none;
+  z-index: -1;
+}
+
+@keyframes bldx-contact-ripple-anim {
+  to {
+    transform: scale(2.8);
+    opacity: 0;
+  }
+}
+
+
+/* --------------------------------------------------------------------------
+   3. HERO BANNER
+   -------------------------------------------------------------------------- */
+.bldx-contact-hero {
+  position: relative;
+  padding: 10rem 0 6rem 0;
+  background-color: var(--bldx-dark-300);
+  overflow: hidden;
+  color: var(--bldx-text-white);
+}
+
+.bldx-contact-hero-bg-wrap {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.bldx-contact-hero-bg-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  animation: bldx-contact-zoom-bg 18s infinite alternate ease-in-out;
+}
+
+@keyframes bldx-contact-zoom-bg {
+  0% { transform: scale(1); }
+  100% { transform: scale(1.12); }
+}
+
+.bldx-contact-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: var(--bldx-gradient);
+}
+
+.bldx-contact-hero-shape {
+  position: absolute;
+  border-radius: 50%;
+  z-index: 1;
+  filter: blur(4px);
+  opacity: 0.5;
+  animation: bldx-contact-float-shape 8s ease-in-out infinite;
+}
+
+.bldx-contact-hero-shape-a {
+  width: 14px;
+  height: 14px;
+  background: var(--bldx-primary-light);
+  top: 22%;
+  left: 8%;
+  animation-delay: 0s;
+}
+
+.bldx-contact-hero-shape-b {
+  width: 22px;
+  height: 22px;
+  background: var(--bldx-primary-hover);
+  bottom: 18%;
+  right: 10%;
+  animation-delay: 2s;
+}
+
+@keyframes bldx-contact-float-shape {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-22px); }
+}
+
+.bldx-contact-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 840px;
+}
+
+.bldx-contact-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--bldx-primary-light);
+  margin-bottom: 1.5rem;
+}
+
+.bldx-contact-bc-sep {
+  color: var(--bldx-text-light);
+}
+
+.bldx-contact-bc-current {
+  color: var(--bldx-text-white);
+}
+
+.bldx-contact-hero-title {
+  font-size: clamp(2.5rem, 5.5vw, 4.5rem);
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 1.5rem;
+  letter-spacing: -0.03em;
+}
+
+.bldx-contact-hero-desc {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.7;
+  max-width: 640px;
+}
+
+
+/* --------------------------------------------------------------------------
+   4. CONTACT INFO CARDS
+   -------------------------------------------------------------------------- */
+.bldx-contact-info {
+  padding: 7rem 0;
+  background-color: var(--bldx-text-white);
+}
+
+.bldx-contact-info-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1.5rem;
+}
+
+.bldx-contact-info-card {
+  position: relative;
+  background-color: var(--bldx-bg-card);
+  border-radius: var(--bldx-radius-md);
+  border: 1px solid var(--bldx-border-light);
+  padding: 2rem 1.5rem;
+  text-align: center;
+  transition: transform var(--bldx-transition-normal), box-shadow var(--bldx-transition-normal);
+}
+
+.bldx-contact-info-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: var(--bldx-radius-md);
+  padding: 2px;
+  background: var(--gradient-brand);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity var(--bldx-transition-normal);
+  pointer-events: none;
+}
+
+.bldx-contact-info-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--bldx-shadow-lg);
+}
+
+.bldx-contact-info-card:hover::before {
+  opacity: 1;
+}
+
+.bldx-contact-info-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: var(--bldx-radius-sm);
+  background-color: rgba(47, 90, 168, 0.1);
+  color: var(--bldx-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.25rem auto;
+  transition: transform var(--bldx-transition-bounce), background var(--bldx-transition-normal), color var(--bldx-transition-normal);
+}
+
+.bldx-contact-info-card:hover .bldx-contact-info-icon {
+  background: var(--gradient-brand);
+  color: var(--bldx-text-white);
+  transform: rotate(-8deg) scale(1.08);
+}
+
+.bldx-contact-info-title {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--bldx-text-heading);
+  margin-bottom: 0.6rem;
+}
+
+.bldx-contact-info-detail {
+  font-size: 0.875rem;
+  color: var(--bldx-text-body);
+  line-height: 1.6;
+}
+
+.bldx-contact-info-detail a:hover {
+  color: var(--bldx-primary);
+}
+
+
+/* --------------------------------------------------------------------------
+   5. CONTACT FORM (TWO COLUMN)
+   -------------------------------------------------------------------------- */
+.bldx-contact-form-section {
+  padding: 7rem 0;
+  background-color: var(--bldx-bg-light);
+}
+
+.bldx-contact-form-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 4rem;
+  align-items: stretch;
+}
+
+.bldx-contact-form-lead {
+  font-size: 1rem;
+  color: var(--bldx-text-body);
+  margin: 1rem 0 2.5rem 0;
+  max-width: 520px;
+}
+
+.bldx-contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.bldx-contact-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.bldx-contact-field {
+  position: relative;
+}
+
+.bldx-contact-input {
+  width: 100%;
+  padding: 1.1rem 1.1rem 0.5rem 1.1rem;
+  font-size: 0.95rem;
+  color: var(--bldx-text-heading);
+  background-color: var(--bldx-bg-card);
+  border: 1px solid var(--bldx-border-light);
+  border-radius: var(--bldx-radius-sm);
+  transition: border-color var(--bldx-transition-fast), box-shadow var(--bldx-transition-fast);
+}
+
+.bldx-contact-textarea {
+  resize: vertical;
+  min-height: 120px;
+  padding-top: 1.4rem;
+}
+
+.bldx-contact-select {
+  padding-top: 1.4rem;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23555E6D' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 1.1rem center;
+}
+
+.bldx-contact-input:focus {
+  outline: none;
+  border-color: var(--bldx-primary-light);
+  box-shadow: 0 0 0 4px rgba(76, 123, 209, 0.15);
+}
+
+.bldx-contact-label {
+  position: absolute;
+  left: 1.1rem;
+  top: 1.1rem;
+  font-size: 0.95rem;
+  color: var(--bldx-text-light);
+  pointer-events: none;
+  transition: all var(--bldx-transition-fast);
+  background-color: var(--bldx-bg-card);
+  padding: 0 0.25rem;
+}
+
+.bldx-contact-input:focus + .bldx-contact-label,
+.bldx-contact-input:not(:placeholder-shown) + .bldx-contact-label,
+.bldx-contact-select:focus + .bldx-contact-label,
+.bldx-contact-select:valid + .bldx-contact-label {
+  top: -0.6rem;
+  left: 0.85rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--bldx-primary);
+}
+
+.bldx-contact-field-select .bldx-contact-label {
+  top: -0.6rem;
+  left: 0.85rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.bldx-contact-field.bldx-contact-field-invalid .bldx-contact-input {
+  border-color: #D64545;
+  box-shadow: 0 0 0 4px rgba(214, 69, 69, 0.12);
+}
+
+.bldx-contact-error-msg {
+  display: block;
+  min-height: 1.1rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #D64545;
+  margin-top: 0.35rem;
+  opacity: 0;
+  transform: translateY(-4px);
+  transition: all var(--bldx-transition-fast);
+}
+
+.bldx-contact-field-invalid .bldx-contact-error-msg,
+.bldx-contact-error-msg.bldx-contact-show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.bldx-contact-checkbox-wrap {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: var(--bldx-text-body);
+}
+
+.bldx-contact-checkbox {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.bldx-contact-checkbox-box {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  margin-top: 0.1rem;
+  border: 2px solid var(--bldx-border-light);
+  border-radius: 4px;
+  position: relative;
+  transition: all var(--bldx-transition-fast);
+}
+
+.bldx-contact-checkbox-box::after {
+  content: "";
+  position: absolute;
+  left: 5px;
+  top: 1px;
+  width: 5px;
+  height: 10px;
+  border: solid var(--bldx-text-white);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg) scale(0);
+  transition: transform var(--bldx-transition-bounce);
+}
+
+.bldx-contact-checkbox:checked + .bldx-contact-checkbox-box {
+  background: var(--gradient-brand);
+  border-color: transparent;
+}
+
+.bldx-contact-checkbox:checked + .bldx-contact-checkbox-box::after {
+  transform: rotate(45deg) scale(1);
+}
+
+.bldx-contact-checkbox-text a {
+  color: var(--bldx-primary);
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.bldx-contact-form .bldx-contact-btn {
+  align-self: flex-start;
+  margin-top: 0.5rem;
+}
+
+.bldx-contact-form-success {
+  display: none;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 1.25rem;
+  background-color: rgba(24, 168, 91, 0.1);
+  border: 1px solid rgba(24, 168, 91, 0.35);
+  border-radius: var(--bldx-radius-sm);
+  color: #128a4a;
+  font-size: 0.9rem;
+  font-weight: 600;
+  opacity: 0;
+  transform: translateY(8px);
+  transition: all var(--bldx-transition-normal);
+}
+
+.bldx-contact-form-success.bldx-contact-show {
+  display: flex;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Right column */
+.bldx-contact-media-col {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.bldx-contact-media-img-wrap {
+  border-radius: var(--bldx-radius-md);
+  overflow: hidden;
+  flex-grow: 1;
+  min-height: 360px;
+  box-shadow: var(--bldx-shadow-lg);
+}
+
+.bldx-contact-media-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bldx-contact-float-card {
+  background-color: var(--bldx-bg-card);
+  border-radius: var(--bldx-radius-md);
+  box-shadow: var(--bldx-shadow-lg);
+  padding: 1.75rem;
+  margin: -3.5rem 1.5rem 0 1.5rem;
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.bldx-contact-float-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.bldx-contact-float-icon {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--bldx-radius-sm);
+  background: var(--gradient-brand);
+  color: var(--bldx-text-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bldx-contact-float-item strong {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: var(--bldx-text-heading);
+}
+
+.bldx-contact-float-item span {
+  font-size: 0.8rem;
+  color: var(--bldx-text-light);
+}
+
+
+/* --------------------------------------------------------------------------
+   6. WHY CONTACT US
+   -------------------------------------------------------------------------- */
+.bldx-contact-why {
+  padding: 7rem 0;
+  background-color: var(--bldx-text-white);
+}
+
+.bldx-contact-why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.75rem;
+}
+
+.bldx-contact-why-card {
+  position: relative;
+  padding: 2rem 1.75rem 2rem 3.5rem;
+  background-color: var(--bldx-bg-light);
+  border: 1px solid var(--bldx-border-light);
+  border-radius: var(--bldx-radius-md);
+  transition: all var(--bldx-transition-normal);
+}
+
+.bldx-contact-why-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--bldx-shadow-md);
+  border-color: var(--bldx-primary-light);
+}
+
+.bldx-contact-why-check {
+  position: absolute;
+  top: 1.75rem;
+  left: 1.5rem;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--gradient-brand);
+  color: var(--bldx-text-white);
+  font-size: 0.8rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bldx-contact-why-title {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--bldx-text-heading);
+  margin-bottom: 0.5rem;
+}
+
+.bldx-contact-why-desc {
+  font-size: 0.875rem;
+  color: var(--bldx-text-body);
+}
+
+
+/* --------------------------------------------------------------------------
+   7. GOOGLE MAP SECTION
+   -------------------------------------------------------------------------- */
+.bldx-contact-map-section {
+  padding: 7rem 0;
+  background-color: var(--bldx-bg-light);
+}
+
+.bldx-contact-map-wrap {
+  position: relative;
+  border-radius: var(--bldx-radius-lg);
+  overflow: hidden;
+  box-shadow: var(--bldx-shadow-lg);
+  height: 480px;
+}
+
+.bldx-contact-map-frame {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  filter: grayscale(15%) contrast(1.02);
+}
+
+.bldx-contact-map-float-card {
+  position: absolute;
+  bottom: 1.75rem;
+  left: 1.75rem;
+  background-color: var(--bldx-bg-card);
+  border-radius: var(--bldx-radius-md);
+  box-shadow: var(--bldx-shadow-lg);
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  max-width: 340px;
+}
+
+.bldx-contact-map-float-icon {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--gradient-brand);
+  color: var(--bldx-text-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bldx-contact-map-float-card strong {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: var(--bldx-text-heading);
+}
+
+.bldx-contact-map-float-card span {
+  font-size: 0.8rem;
+  color: var(--bldx-text-light);
+}
+
+
+/* --------------------------------------------------------------------------
+   8. INDUSTRIES WE SERVE
+   -------------------------------------------------------------------------- */
+.bldx-contact-industries {
+  padding: 7rem 0;
+  background-color: var(--bldx-text-white);
+}
+
+.bldx-contact-ind-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1.25rem;
+}
+
+.bldx-contact-ind-card {
+  background-color: var(--bldx-bg-light);
+  padding: 1.75rem 1.25rem;
+  border-radius: var(--bldx-radius-md);
+  border: 1px solid var(--bldx-border-light);
+  text-align: center;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--bldx-text-heading);
+  transition: all var(--bldx-transition-fast);
+}
+
+.bldx-contact-ind-card:hover {
+  background: var(--gradient-brand);
+  color: var(--bldx-text-white);
+  border-color: transparent;
+  transform: translateY(-4px);
+  box-shadow: var(--bldx-shadow-orange);
+}
+
+
+/* --------------------------------------------------------------------------
+   9. FAQ ACCORDION
+   -------------------------------------------------------------------------- */
+.bldx-contact-faq {
+  padding: 7rem 0;
+  background-color: var(--bldx-bg-light);
+}
+
+.bldx-contact-accordion {
+  max-width: 860px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.bldx-contact-faq-item {
+  background-color: var(--bldx-bg-card);
+  border-radius: var(--bldx-radius-sm);
+  border: 1px solid var(--bldx-border-light);
+  overflow: hidden;
+}
+
+.bldx-contact-faq-trigger {
+  width: 100%;
+  padding: 1.5rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--bldx-text-heading);
+  text-align: left;
+}
+
+.bldx-contact-faq-plus {
+  font-size: 1.5rem;
+  color: var(--bldx-primary);
+  transition: transform var(--bldx-transition-fast);
+}
+
+.bldx-contact-faq-open .bldx-contact-faq-plus {
+  transform: rotate(45deg);
+}
+
+.bldx-contact-faq-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease;
+}
+
+.bldx-contact-faq-text {
+  padding: 0 2rem 1.75rem 2rem;
+  font-size: 0.95rem;
+  color: var(--bldx-text-body);
+  line-height: 1.7;
+}
+
+
+/* --------------------------------------------------------------------------
+   10. CALL TO ACTION
+   -------------------------------------------------------------------------- */
+.bldx-contact-cta {
+  position: relative;
+  padding: 8rem 0;
+  background-color: var(--bldx-dark-300);
+  color: var(--bldx-text-white);
+  text-align: center;
+  overflow: hidden;
+}
+
+.bldx-contact-cta-bg-wrap {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.bldx-contact-cta-bg-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bldx-contact-cta-overlay {
+  position: absolute;
+  inset: 0;
+  background: var(--bldx-gradient);
+}
+
+.bldx-contact-cta-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+}
+
+.bldx-contact-cta-title {
+  font-size: clamp(2.25rem, 5vw, 3.75rem);
+  font-weight: 800;
+  line-height: 1.15;
+  margin-bottom: 1.25rem;
+}
+
+.bldx-contact-cta-desc {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 2.5rem;
+}
+
+.bldx-contact-cta-btns {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+
+/* --------------------------------------------------------------------------
+   11. SCROLL REVEAL ANIMATIONS
+   -------------------------------------------------------------------------- */
+.bldx-contact-animate-fade-up {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.bldx-contact-animate-fade-left {
+  opacity: 0;
+  transform: translateX(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.bldx-contact-animate-fade-right {
+  opacity: 0;
+  transform: translateX(-40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.bldx-contact-animate-scale-in {
+  opacity: 0;
+  transform: scale(0.94);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.bldx-contact-animated {
+  opacity: 1;
+  transform: translate(0) scale(1);
+}
+
+
+/* --------------------------------------------------------------------------
+   12. RESPONSIVE BREAKPOINTS
+   -------------------------------------------------------------------------- */
+@media (max-width: 1200px) {
+  .bldx-contact-info-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .bldx-contact-ind-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 1024px) {
+  .bldx-contact-form-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .bldx-contact-media-img-wrap {
+    min-height: 280px;
+  }
+
+  .bldx-contact-why-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .bldx-contact-ind-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .bldx-contact-info-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .bldx-contact-form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .bldx-contact-why-grid,
+  .bldx-contact-ind-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .bldx-contact-float-card {
+    margin: -2.5rem 1rem 0 1rem;
+  }
+
+  .bldx-contact-map-wrap {
+    height: 360px;
+  }
+
+  .bldx-contact-map-float-card {
+    left: 1rem;
+    right: 1rem;
+    bottom: 1rem;
+    max-width: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .bldx-contact-info-grid,
+  .bldx-contact-why-grid,
+  .bldx-contact-ind-grid {
+    grid-template-columns: 1fr;
+  }
+}
