@@ -1,0 +1,762 @@
+/* ==========================================================================
+   VM NAVBAR — scoped component styles
+   Class Prefix: vm-navbar__
+   Everything (tokens, resets, responsive rules) lives under .vm-navbar so
+   nothing here touches other components or leaks into global CSS.
+   ========================================================================== */
+
+.vm-navbar {
+  /* ---- Local design tokens (scoped, not :root) ---- */
+  --vm-navbar-primary: #2F5AA8;
+  --vm-navbar-primary-hover: #18A85B;
+  --vm-navbar-primary-light: #4C7BD1;
+  --vm-navbar-dark-200: #16191E;
+  --vm-navbar-text-white: #FFFFFF;
+  --vm-navbar-text-heading: #111317;
+  --vm-navbar-text-light: #8E9BAE;
+  --vm-navbar-border-dark: rgba(255, 255, 255, 0.1);
+  --vm-navbar-font-main: "Plus Jakarta Sans", "Manrope", system-ui, -apple-system,
+    BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --vm-navbar-container-max: 1320px;
+  --vm-navbar-container-4k: 1800px;
+  --vm-navbar-transition-fast: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  --vm-navbar-transition-normal: 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  --vm-navbar-radius-sm: 6px;
+  --vm-navbar-radius-md: 12px;
+  --vm-navbar-shadow-md: 0 10px 30px rgba(0, 0, 0, 0.08);
+  --vm-navbar-shadow-lg: 0 20px 40px rgba(0, 0, 0, 0.12);
+  --vm-navbar-shadow-primary: 0 10px 25px #113ac059;
+
+  /* ---- Local reset, scoped to this component only ---- */
+  font-family: var(--vm-navbar-font-main);
+  box-sizing: border-box;
+}
+/* =====================================================
+   VM NAVBAR — STYLES
+   Scoped entirely under .vm-* classes.
+   Consumes existing :root tokens only — never redefines them.
+   Safe to include on any page: no global element selectors,
+   no resets, no bleed outside .vm-navbar / .vm-mobile-menu.
+   ===================================================== */
+
+/* -----------------------------------------------------
+   1. NAVBAR ROOT — glass-at-top, fixed sticky container
+   ----------------------------------------------------- */
+.vm-navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  width: 100%;
+  font-family: var(--bldx-font-main);
+
+  /* Glass state (top of page) */
+  background: rgba(11, 12, 15, 0.28);
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+  backdrop-filter: blur(14px) saturate(140%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: none;
+
+  transition:
+    background-color var(--bldx-transition-normal),
+    box-shadow var(--bldx-transition-normal),
+    border-color var(--bldx-transition-normal),
+    padding var(--bldx-transition-normal);
+}
+
+.vm-navbar__inner {
+  max-width: var(--bldx-container-max);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 20px 32px;
+  transition: padding var(--bldx-transition-normal);
+}
+
+@media (min-width: 1920px) {
+  .vm-navbar__inner {
+    max-width: var(--bldx-container-4k);
+  }
+}
+
+/* Scrolled state — solid white, dark text, premium shadow, reduced height */
+.vm-navbar[data-vm-state="scrolled"] {
+  background: var(--bldx-bg-card);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  border-bottom-color: transparent;
+  box-shadow: var(--bldx-shadow-md);
+}
+
+.vm-navbar[data-vm-state="scrolled"] .vm-navbar__inner {
+  padding: 12px 32px;
+}
+
+/* -----------------------------------------------------
+   2. LOGO
+   ----------------------------------------------------- */
+.vm-navbar__logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  flex-shrink: 0;
+  transition: transform var(--bldx-transition-fast);
+}
+
+.vm-navbar__logo:hover {
+  transform: translateY(-1px) scale(1.02);
+}
+
+.vm-navbar__logo-mark {
+  display: inline-flex;
+  filter: drop-shadow(0 4px 10px rgba(47, 90, 168, 0.35));
+}
+
+.vm-navbar__logo-text {
+  font-weight: 800;
+  font-size: 19px;
+  letter-spacing: -0.02em;
+  color: var(--bldx-text-white);
+  display: flex;
+  flex-direction: column;
+  line-height: 1.05;
+  transition: color var(--bldx-transition-normal);
+}
+
+.vm-navbar__logo-accent {
+  font-weight: 500;
+  font-size: 10.5px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--bldx-primary-light);
+}
+
+.vm-navbar[data-vm-state="scrolled"] .vm-navbar__logo-text {
+  color: var(--bldx-text-heading);
+}
+
+/* -----------------------------------------------------
+   3. DESKTOP MENU
+   ----------------------------------------------------- */
+.vm-navbar__menu {
+  display: none;
+}
+
+@media (min-width: 993px) {
+  .vm-navbar__menu {
+    display: flex;
+    flex: 1;
+    justify-content: center;
+  }
+}
+
+.vm-menu {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.vm-menu__item {
+  position: relative;
+}
+
+.vm-menu__link {
+  appearance: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: inherit;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--bldx-text-white);
+  text-decoration: none;
+  padding: 10px 14px;
+  border-radius: var(--bldx-radius-sm);
+  position: relative;
+  transition: color var(--bldx-transition-fast);
+}
+
+.vm-navbar[data-vm-state="scrolled"] .vm-menu__link {
+  color: var(--bldx-text-heading);
+}
+
+/* Underline animation */
+.vm-menu__link::after {
+  content: "";
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 5px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--gradient-brand);
+  transform: scaleX(0);
+  transform-origin: left;
+  opacity: 0;
+  transition: transform var(--bldx-transition-fast), opacity var(--bldx-transition-fast);
+}
+
+.vm-menu__link:hover::after,
+.vm-menu__link[data-vm-active="true"]::after {
+  transform: scaleX(1);
+  opacity: 1;
+}
+
+.vm-menu__link:hover {
+  color: var(--bldx-primary-light);
+}
+
+.vm-navbar[data-vm-state="scrolled"] .vm-menu__link:hover {
+  color: var(--bldx-primary);
+}
+
+.vm-menu__link[data-vm-active="true"] {
+  color: var(--bldx-primary-light);
+}
+
+.vm-navbar[data-vm-state="scrolled"] .vm-menu__link[data-vm-active="true"] {
+  color: var(--bldx-primary);
+}
+
+.vm-menu__caret {
+  transition: transform var(--bldx-transition-fast);
+  flex-shrink: 0;
+}
+
+.vm-menu__item--dropdown:hover .vm-menu__caret,
+.vm-menu__item--dropdown.vm-item--open .vm-menu__caret {
+  transform: rotate(180deg);
+}
+
+/* -----------------------------------------------------
+   4. DESKTOP DROPDOWN
+   ----------------------------------------------------- */
+.vm-dropdown {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 50%;
+  transform: translate(-50%, 8px);
+  min-width: 260px;
+  background: var(--bldx-bg-card);
+  border-radius: var(--bldx-radius-md);
+  box-shadow: var(--bldx-shadow-lg);
+  border: 1px solid var(--bldx-border-light);
+  padding: 10px;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition:
+    opacity var(--bldx-transition-fast),
+    transform var(--bldx-transition-fast),
+    visibility 0s linear var(--bldx-transition-fast);
+  z-index: 20;
+}
+
+/* small arrow indicator */
+.vm-dropdown::before {
+  content: "";
+  position: absolute;
+  top: -6px;
+  left: 50%;
+  transform: translateX(-50%) rotate(45deg);
+  width: 12px;
+  height: 12px;
+  background: var(--bldx-bg-card);
+  border-left: 1px solid var(--bldx-border-light);
+  border-top: 1px solid var(--bldx-border-light);
+  border-radius: 3px 0 0 0;
+}
+
+.vm-dropdown--wide {
+  min-width: 480px;
+  left: auto;
+  right: -20px;
+  transform: translateY(8px);
+}
+
+.vm-dropdown--wide::before {
+  left: auto;
+  right: 40px;
+  transform: rotate(45deg);
+}
+
+.vm-menu__item--dropdown:hover .vm-dropdown,
+.vm-menu__item--dropdown.vm-item--open .vm-dropdown {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translate(-50%, 0);
+  transition:
+    opacity var(--bldx-transition-fast),
+    transform var(--bldx-transition-fast),
+    visibility 0s linear;
+}
+
+.vm-menu__item--dropdown:hover .vm-dropdown--wide,
+.vm-menu__item--dropdown.vm-item--open .vm-dropdown--wide {
+  transform: translateY(0);
+}
+
+.vm-dropdown__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.vm-dropdown__list--grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px 8px;
+}
+
+.vm-dropdown__link {
+  display: block;
+  padding: 10px 14px;
+  border-radius: var(--bldx-radius-sm);
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--bldx-text-body);
+  text-decoration: none;
+  transition: background-color var(--bldx-transition-fast), color var(--bldx-transition-fast), padding-left var(--bldx-transition-fast);
+}
+
+.vm-dropdown__link:hover {
+  background: var(--bldx-bg-light);
+  color: var(--bldx-primary);
+  padding-left: 18px;
+}
+
+.vm-dropdown__link[data-vm-active="true"] {
+  color: var(--bldx-primary);
+  background: var(--bldx-bg-light);
+  font-weight: 700;
+}
+
+/* -----------------------------------------------------
+   5. RIGHT-SIDE ACTIONS
+   ----------------------------------------------------- */
+.vm-navbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.vm-btn {
+  position: relative;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 13.5px;
+  border-radius: var(--bldx-radius-sm);
+  white-space: nowrap;
+  transition: transform var(--bldx-transition-fast), box-shadow var(--bldx-transition-fast), background-color var(--bldx-transition-fast), color var(--bldx-transition-fast), border-color var(--bldx-transition-fast);
+}
+
+.vm-btn:active {
+  transform: translateY(1px) scale(0.98);
+}
+
+.vm-btn--phone {
+  padding: 10px 14px;
+  color: var(--bldx-text-white);
+  border: 1px solid var(--bldx-border-dark);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.vm-btn--phone:hover {
+  border-color: var(--bldx-primary-light);
+  color: var(--bldx-primary-light);
+}
+
+.vm-navbar[data-vm-state="scrolled"] .vm-btn--phone {
+  color: var(--bldx-text-heading);
+  border-color: var(--bldx-border-light);
+  background: var(--bldx-bg-light);
+}
+
+.vm-navbar[data-vm-state="scrolled"] .vm-btn--phone:hover {
+  border-color: var(--bldx-primary);
+  color: var(--bldx-primary);
+}
+
+.vm-btn--phone .vm-btn__label {
+  display: none;
+}
+
+@media (min-width: 1200px) {
+  .vm-btn--phone .vm-btn__label {
+    display: inline;
+  }
+}
+
+.vm-btn--cta {
+  padding: 12px 22px;
+  color: var(--bldx-text-white);
+  background: var(--gradient-brand);
+  box-shadow: var(--bldx-shadow-orange);
+}
+
+.vm-btn--cta:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--bldx-shadow-lg);
+}
+
+/* Ripple layer, activated via JS on click */
+.vm-btn__ripple-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  border-radius: inherit;
+}
+
+.vm-btn__ripple-layer span {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.55);
+  transform: scale(0);
+  animation: vmRipple 0.6s ease-out forwards;
+}
+
+@keyframes vmRipple {
+  to {
+    transform: scale(2.6);
+    opacity: 0;
+  }
+}
+
+.vm-navbar__actions .vm-hamburger {
+  display: inline-flex;
+}
+
+@media (min-width: 993px) {
+  .vm-navbar__actions .vm-hamburger {
+    display: none;
+  }
+}
+
+@media (max-width: 992px) {
+  .vm-navbar__actions .vm-btn--phone {
+    display: none;
+  }
+  .vm-navbar__actions .vm-btn--cta {
+    display: none;
+  }
+}
+
+/* -----------------------------------------------------
+   6. HAMBURGER — morphs into an X when menu is open
+   ----------------------------------------------------- */
+.vm-hamburger {
+  appearance: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  width: 40px;
+  height: 40px;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 0;
+  z-index: 1200;
+  position: relative;
+}
+
+.vm-hamburger__line {
+  width: 22px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--bldx-text-white);
+  transition: transform var(--bldx-transition-normal), opacity var(--bldx-transition-fast), background-color var(--bldx-transition-normal), width var(--bldx-transition-fast);
+}
+
+.vm-navbar[data-vm-state="scrolled"] .vm-hamburger__line {
+  background: var(--bldx-text-heading);
+}
+
+/* When mobile menu open — force dark lines (menu panel is white) + morph to X */
+.vm-hamburger[aria-expanded="true"] .vm-hamburger__line {
+  background: var(--bldx-text-heading);
+}
+
+.vm-hamburger[aria-expanded="true"] .vm-hamburger__line--top {
+  transform: translateY(8px) rotate(45deg);
+}
+
+.vm-hamburger[aria-expanded="true"] .vm-hamburger__line--mid {
+  opacity: 0;
+  width: 0;
+}
+
+.vm-hamburger[aria-expanded="true"] .vm-hamburger__line--bottom {
+  transform: translateY(-8px) rotate(-45deg);
+}
+
+/* -----------------------------------------------------
+   7. MOBILE FULLSCREEN MENU
+   ----------------------------------------------------- */
+.vm-mobile-menu {
+  position: fixed;
+  inset: 0;
+  z-index: 1100;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.vm-mobile-menu[data-vm-open="true"] {
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.vm-mobile-menu__overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(11, 12, 15, 0.55);
+  -webkit-backdrop-filter: blur(2px);
+  backdrop-filter: blur(2px);
+  opacity: 0;
+  transition: opacity var(--bldx-transition-normal);
+}
+
+.vm-mobile-menu[data-vm-open="true"] .vm-mobile-menu__overlay {
+  opacity: 1;
+}
+
+.vm-mobile-menu__panel {
+  position: absolute;
+  top: 0;
+  right: 0;
+  height: 100%;
+  width: min(88vw, 400px);
+  background: var(--bldx-bg-card);
+  box-shadow: var(--bldx-shadow-lg);
+  transform: translateX(100%);
+  transition: transform var(--bldx-transition-normal);
+  display: flex;
+  flex-direction: column;
+  padding: 96px 28px 32px;
+  overflow-y: auto;
+}
+
+.vm-mobile-menu[data-vm-open="true"] .vm-mobile-menu__panel {
+  transform: translateX(0);
+}
+
+.vm-mobile-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.vm-mobile-list__item {
+  border-bottom: 1px solid var(--bldx-border-light);
+}
+
+.vm-mobile-list__link,
+.vm-mobile-list__trigger {
+  appearance: none;
+  background: none;
+  border: none;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--bldx-text-heading);
+  padding: 16px 4px;
+  transition: color var(--bldx-transition-fast);
+}
+
+.vm-mobile-list__link[data-vm-active="true"],
+.vm-mobile-list__trigger[data-vm-active="true"] {
+  color: var(--bldx-primary);
+}
+
+.vm-mobile-list__caret {
+  transition: transform var(--bldx-transition-fast);
+  flex-shrink: 0;
+  color: var(--bldx-text-light);
+}
+
+.vm-mobile-list__item--accordion.vm-item--open .vm-mobile-list__caret {
+  transform: rotate(180deg);
+}
+
+.vm-mobile-accordion {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height var(--bldx-transition-normal);
+}
+
+.vm-mobile-accordion__list {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 12px 4px;
+  display: flex;
+  flex-direction: column;
+}
+
+.vm-mobile-accordion__link {
+  display: block;
+  padding: 10px 12px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--bldx-text-body);
+  text-decoration: none;
+  border-radius: var(--bldx-radius-sm);
+  transition: background-color var(--bldx-transition-fast), color var(--bldx-transition-fast);
+}
+
+.vm-mobile-accordion__link:hover {
+  background: var(--bldx-bg-light);
+  color: var(--bldx-primary);
+}
+
+.vm-mobile-accordion__link[data-vm-active="true"] {
+  color: var(--bldx-primary);
+  font-weight: 700;
+}
+
+.vm-mobile-menu__actions {
+  margin-top: auto;
+  padding-top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.vm-btn--phone-mobile {
+  justify-content: center;
+  color: var(--bldx-text-heading);
+  border-color: var(--bldx-border-light);
+  background: var(--bldx-bg-light);
+  padding: 13px 16px;
+}
+
+.vm-btn--phone-mobile .vm-btn__label {
+  display: inline;
+}
+
+.vm-btn--cta-mobile {
+  justify-content: center;
+  padding: 14px 16px;
+}
+
+/* Lock body scroll while mobile menu is open (class toggled via JS on <body>) */
+body.vm-scroll-lock {
+  overflow: hidden;
+}
+
+/* -----------------------------------------------------
+   8. RESPONSIVE FINE-TUNING
+   ----------------------------------------------------- */
+@media (max-width: 1200px) {
+  .vm-navbar__inner {
+    padding: 18px 24px;
+  }
+  .vm-navbar[data-vm-state="scrolled"] .vm-navbar__inner {
+    padding: 12px 24px;
+  }
+  .vm-menu {
+    gap: 0;
+  }
+  .vm-menu__link {
+    padding: 10px 11px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 992px) {
+  .vm-navbar__inner {
+    padding: 16px 20px;
+  }
+  .vm-navbar[data-vm-state="scrolled"] .vm-navbar__inner {
+    padding: 12px 20px;
+  }
+  .vm-navbar__logo-text {
+    font-size: 17px;
+  }
+}
+
+@media (max-width: 576px) {
+  .vm-navbar__inner {
+    padding: 14px 16px;
+  }
+  .vm-navbar__logo-accent {
+    display: none;
+  }
+  .vm-mobile-menu__panel {
+    width: 100vw;
+    padding: 88px 20px 24px;
+  }
+}
+
+@media (max-width: 375px) {
+  .vm-navbar__logo-text {
+    font-size: 15.5px;
+  }
+  .vm-hamburger {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+/* 2560px / 3840px — keep inner container capped and centered, nothing else needed
+   since .vm-navbar__inner already uses max-width + margin auto. */
+
+/* -----------------------------------------------------
+   9. REDUCED MOTION
+   ----------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  .vm-navbar,
+  .vm-navbar__inner,
+  .vm-menu__link,
+  .vm-menu__link::after,
+  .vm-dropdown,
+  .vm-hamburger__line,
+  .vm-mobile-menu__overlay,
+  .vm-mobile-menu__panel,
+  .vm-mobile-accordion,
+  .vm-btn {
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* -----------------------------------------------------
+   10. VISIBLE KEYBOARD FOCUS
+   ----------------------------------------------------- */
+.vm-navbar a:focus-visible,
+.vm-navbar button:focus-visible {
+  outline: 2px solid var(--bldx-primary-light);
+  outline-offset: 2px;
+  border-radius: var(--bldx-radius-sm);
+}

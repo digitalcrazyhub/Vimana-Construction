@@ -7,8 +7,8 @@
    1. DESIGN TOKENS & VARIABLES
    -------------------------------------------------------------------------- */
 :root {
-  --bldx-abt-primary: #FF5E14;
-  --bldx-abt-primary-hover: #E04D09;
+  --bldx-abt-primary: #2F5AA8;
+  --bldx-abt-primary-hover: #18A85B;
   --bldx-abt-primary-light: rgba(255, 94, 20, 0.12);
   --bldx-abt-primary-glow: rgba(255, 94, 20, 0.25);
   
@@ -221,11 +221,6 @@ button {
   box-shadow: var(--bldx-abt-shadow-md);
 }
 
-.bldx-abt-header-inner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
 
 .bldx-abt-logo {
   display: flex;
@@ -240,72 +235,6 @@ button {
   color: var(--bldx-abt-text-white);
 }
 
-.bldx-abt-nav-list {
-  display: flex;
-  align-items: center;
-  gap: 2.25rem;
-}
-
-.bldx-abt-nav-item {
-  position: relative;
-}
-
-.bldx-abt-nav-link {
-  font-size: 0.875rem;
-  font-weight: 700;
-  color: var(--bldx-abt-text-white);
-  letter-spacing: 0.05em;
-  display: flex;
-  align-items: center;
-  gap: 0.35rem;
-  padding: 0.5rem 0;
-}
-
-.bldx-abt-nav-link:hover,
-.bldx-abt-nav-link.bldx-abt-active {
-  color: var(--bldx-abt-primary);
-}
-
-.bldx-abt-dropdown-menu {
-  position: absolute;
-  top: 100%;
-  left: 0;
-  width: 220px;
-  background-color: var(--bldx-abt-dark-200);
-  border-top: 3px solid var(--bldx-abt-primary);
-  border-radius: 0 0 var(--bldx-abt-radius-md) var(--bldx-abt-radius-md);
-  padding: 0.75rem 0;
-  box-shadow: var(--bldx-abt-shadow-lg);
-  opacity: 0;
-  visibility: hidden;
-  transform: translateY(12px);
-  transition: all var(--bldx-abt-transition-normal);
-}
-
-.bldx-abt-has-dropdown:hover .bldx-abt-dropdown-menu {
-  opacity: 1;
-  visibility: visible;
-  transform: translateY(0);
-}
-
-.bldx-abt-dropdown-link {
-  display: block;
-  padding: 0.6rem 1.5rem;
-  font-size: 0.875rem;
-  font-weight: 600;
-  color: var(--bldx-abt-text-light);
-}
-
-.bldx-abt-dropdown-link:hover {
-  color: var(--bldx-abt-text-white);
-  background-color: rgba(255, 94, 20, 0.15);
-}
-
-.bldx-abt-header-actions {
-  display: flex;
-  align-items: center;
-  gap: 1.5rem;
-}
 
 .bldx-abt-mobile-toggle {
   display: none;
@@ -367,7 +296,7 @@ button {
 .bldx-abt-hero-content {
   position: relative;
   z-index: 2;
-  max-width: 800px;
+  max-width: var(--bldx-abt-container-max);
 }
 
 .bldx-abt-breadcrumb {
@@ -444,7 +373,7 @@ button {
   color: var(--bldx-abt-text-white);
   padding: 2.5rem 2rem;
   border-radius: var(--bldx-abt-radius-md);
-  box-shadow: var(--bldx-abt-shadow-orange);
+  box-shadow: var(--bldx-abt-primary-glow);
   max-width: 260px;
   text-align: center;
 }
@@ -1430,25 +1359,6 @@ button {
 }
 
 @media (max-width: 768px) {
-  .bldx-abt-nav {
-    position: fixed;
-    top: 0;
-    right: -100%;
-    width: 280px;
-    height: 100vh;
-    background-color: var(--bldx-abt-dark-200);
-    padding: 6rem 2rem;
-    transition: right var(--bldx-abt-transition-normal);
-  }
-
-  .bldx-abt-nav.bldx-abt-mobile-open {
-    right: 0;
-  }
-
-  .bldx-abt-nav-list {
-    flex-direction: column;
-    align-items: flex-start;
-  }
 
   .bldx-abt-mobile-toggle {
     display: flex;

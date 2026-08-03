@@ -1,105 +1,129 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>BULIDX - Industrial & Construction Solutions</title>
-  <meta name="description" content="Rooted in innovation and driven by vision, BULIDX delivers world-class industrial and construction solutions across the globe.">
+  <meta name="description"
+    content="Rooted in innovation and driven by vision, BULIDX delivers world-class industrial and construction solutions across the globe.">
   <!-- Google Fonts: Plus Jakarta Sans & Syne -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Syne:wght@600;700;800&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="/src/css/main.css">
+  <link rel="stylesheet" href="/src/css/header-footer.css">
+  <link rel="stylesheet" href="/src/css/floating.css">
 
 </head>
+
 <body class="bldx-body">
 
-  <!-- ========================================== -->
-  <!-- HEADER & NAVIGATION                        -->
-  <!-- ========================================== -->
-  <header class="bldx-header" id="bldx-header">
-    <div class="bldx-container bldx-header-inner">
-      
-      <!-- Brand Logo -->
-      <a href="#" class="bldx-logo" aria-label="BULIDX Homepage">
-        <div class="bldx-logo-icon">
-          <img src="/src/assets/vimana logo.jpg" width="104" height="34" alt="BULIDX Logo" class="bldx-logo-img" loading="lazy"></div>
-          <!-- <svg width="34" height="34" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M6 30V6L18 12V30H6Z" fill="#FF5E14"/>
-            <path d="M18 12L30 6V30H18V12Z" fill="#FF8344"/>
-            <path d="M12 18L18 15L24 18V30H12V18Z" fill="#FF5E14" opacity="0.9"/>
-          </svg>
-        </div>
-        <span class="bldx-logo-text">BULIDX</span> -->
+  <!-- HEADER / NAVBAR -->
+  <header id="vmHeader" class="vm-header">
+    <div class="vm-container vm-nav-wrapper">
+      <a href="index.html" class="vm-logo">
+        <img src="/src/assets/vimana_logo.jpg" alt="Vimana" class="vm-logo-img">
       </a>
-
-      <!-- Main Navigation Menu -->
-      <nav class="bldx-nav" id="bldx-nav-menu" aria-label="Main Navigation">
-        <ul class="bldx-nav-list">
-          <li class="bldx-nav-item bldx-has-dropdown">
-            <a href="#home" class="bldx-nav-link bldx-active">
-              HOME 
-              <svg class="bldx-dropdown-icon" width="10" height="6" viewBox="0 0 10 6" fill="none"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </a>
-            <ul class="bldx-dropdown-menu">
-              <li><a href="#" class="bldx-dropdown-link">Home Main</a></li>
-              <li><a href="#" class="bldx-dropdown-link">Home Architecture</a></li>
-              <li><a href="#" class="bldx-dropdown-link">Home Industrial</a></li>
+      <!-- DESKTOP NAV -->
+      <nav class="vm-nav-links">
+        <ul class="nav-item">
+          <li class="nav-links"><a href="/index.html" class="vm-nav-link">Home</a></li>
+          <!-- About Dropdown -->
+          <li class="nav-links vm-dropdown">
+            <a href="/src/page/about.html" class="vm-nav-link">About Us<i data-lucide="chevron-down"
+                class="vm-dropdown-caret"></i></a>
+            <ul class="vm-dropdown-menu">
+              <li><a href="/src/page/team.html">Our Team</a></li>
+              <li><a href="/src/page/awards.html">Our Awards</a></li>
             </ul>
           </li>
-          <li class="bldx-nav-item bldx-has-dropdown">
-            <a href="#about" class="bldx-nav-link">
-              PAGES 
-              <svg class="bldx-dropdown-icon" width="10" height="6" viewBox="0 0 10 6" fill="none"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </a>
-            <ul class="bldx-dropdown-menu">
-              <li><a href="/src/pages/about.html" class="bldx-dropdown-link">About Us</a></li>
-              <li><a href="/src/pages/why-us.html" class="bldx-dropdown-link">Why Choose Us</a></li>
-              <li><a href="/src/pages/faq.html" class="bldx-dropdown-link">FAQ Page</a></li>
-              <li><a href="/src/pages/testimonials.html" class="bldx-dropdown-link">Testimonials</a></li>
+          <li class="nav-links"><a href="/src/page/service.html" class="vm-nav-link">Services</a></li>
+          <!-- Project Dropdown -->
+          <li class="nav-links vm-dropdown">
+            <a href="/src/page/project.html" class="vm-nav-link">Projects<i data-lucide="chevron-down"
+                class="vm-dropdown-caret"></i></a>
+            <ul class="vm-dropdown-menu vm-dropdown-menu--wide">
+              <li><a href="/src/page/Terrace Cementitious.html">Terrace Cementitious / PU Waterproofing</a></li>
+              <li><a href="/src/page/projects/terrace-elastomeric-coating.html">Terrace Elastomeric Coating</a></li>
+              <li><a href="/src/page/projects/bathroom-wet-area-waterproofing.html">Bathroom / Wet Area
+                  Waterproofing</a>
+              </li>
+              <li><a href="/src/page/projects/basement-bituminous-coating-waterproofing.html">Basement Bituminous
+                  Coating
+                  Waterproofing</a></li>
+              <li><a href="/src/page/projects/internal-external-wall-waterproofing.html">Internal &amp; External Wall
+                  Waterproofing</a></li>
+              <li><a href="/src/page/projects/bathroom-epoxy-grouting.html">Bathroom Epoxy Grouting</a></li>
+              <li><a href="/src/page/projects/water-tank-underground-sump-waterproofing.html">Water Tank &amp;
+                  Underground
+                  Sump Waterproofing</a></li>
+              <li><a href="/src/page/projects/tank-structure-epoxy-coating.html">Tank Structure Epoxy Coating</a></li>
+              <li><a href="/src/page/projects/pu-injection-grouting.html">PU Injection Grouting</a></li>
+              <li><a href="/src/page/projects/concrete-repair-rehabilitation.html">Concrete Repair &amp; Rehabilitation
+                  Services</a></li>
             </ul>
           </li>
-          <li class="bldx-nav-item bldx-has-dropdown">
-            <a href="#services" class="bldx-nav-link">
-              SERVICES 
-              <svg class="bldx-dropdown-icon" width="10" height="6" viewBox="0 0 10 6" fill="none"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </a>
-            <ul class="bldx-dropdown-menu">
-              <li><a href="#services" class="bldx-dropdown-link">Building Construction</a></li>
-              <li><a href="#services" class="bldx-dropdown-link">Residential Construction</a></li>
-              <li><a href="#services" class="bldx-dropdown-link">Industrial Manufacturing</a></li>
-            </ul>
-          </li>
-          <li class="bldx-nav-item bldx-has-dropdown">
-            <a href="#blog" class="bldx-nav-link">
-              BLOG 
-              <svg class="bldx-dropdown-icon" width="10" height="6" viewBox="0 0 10 6" fill="none"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </a>
-            <ul class="bldx-dropdown-menu">
-              <li><a href="#blog" class="bldx-dropdown-link">Blog Grid</a></li>
-              <li><a href="#blog" class="bldx-dropdown-link">Blog Details</a></li>
-            </ul>
-          </li>
-          <li class="bldx-nav-item">
-            <a href="#contact" class="bldx-nav-link">CONTACT US</a>
-          </li>
+          <li class="nav-links"><a href="/src/page/contact.html" class="vm-nav-link">Contact</a></li>
         </ul>
       </nav>
-
-      <!-- Navigation Actions & Mobile Toggle -->
-      <div class="bldx-header-actions">
-        <a href="#contact" class="bldx-btn bldx-btn-orange bldx-ripple">
-          CONTACT US 
-          <span class="bldx-btn-arrow">&rarr;</span>
-        </a>
-        <button class="bldx-mobile-toggle" id="bldx-mobile-toggle" aria-label="Toggle Navigation Menu">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
+      <div class="vm-nav-right">
+        <a href="tel:+917845401301" class="vm-btn-primary"><i data-lucide="phone"></i><span>+91 78454 01301</span></a>
+        <!-- <a href="/src/page/contact.html" class="vm-btn-primary">
+                  Get Free Inspection
+              </a> -->
       </div>
-
+      <button class="vm-menu-btn" id="vmMenuBtn" aria-label="Toggle Navigation" aria-expanded="false"
+        aria-controls="vmMobileMenu"><i data-lucide="menu"></i>
+      </button>
+    </div>
+    <!-- MOBILE MENU -->
+    <div class="vm-mobile-menu" id="vmMobileMenu">
+      <ul class="nav-item">
+        <li class="nav-links"><a href="/index.html" class="vm-mobile-link">Home</a></li>
+        <!-- About -->
+        <li class="nav-links vm-mobile-dropdown">
+          <button class="vm-mobile-toggle" aria-expanded="false">
+            <a href="/src/page/about.html">About Us</a>
+            <i data-lucide="chevron-down" class="vm-mobile-caret"></i>
+          </button>
+          <ul class="vm-mobile-submenu">
+            <li><a href="/src/page/team.html">Our Team</a></li>
+            <li><a href="/src/page/awards.html">Our Awards</a></li>
+          </ul>
+        </li>
+        <li class="nav-links"><a href="/src/page/service.html" class="vm-mobile-link">Services</a></li>
+        <li class="nav-links"><a href="/src/page/product.html" class="vm-mobile-link">Product</a></li>
+        <!-- Projects -->
+        <li class="nav-links vm-mobile-dropdown">
+          <button class="vm-mobile-toggle" aria-expanded="false"><a href="/src/page/project.html">Projects</a>
+            <i data-lucide="chevron-down" class="vm-mobile-caret"></i>
+          </button>
+          <ul class="vm-mobile-submenu">
+            <li><a href="/src/page/Terrace Cementitious.html">Terrace Cementitious /
+                PUWaterproofing</a></li>
+            <li><a href="/src/page/projects/terrace-elastomeric-coating.html">Terrace Elastomeric Coating</a></li>
+            <li><a href="/src/page/projects/bathroom-wet-area-waterproofing.html">Bathroom / Wet Area Waterproofing</a>
+            </li>
+            <li><a href="/src/page/projects/basement-bituminous-coating-waterproofing.html">Basement Bituminous
+                CoatingWaterproofing</a></li>
+            <li><a href="/src/page/projects/internal-external-wall-waterproofing.html">Internal &amp; External
+                WallWaterproofing</a></li>
+            <li><a href="/src/page/projects/bathroom-epoxy-grouting.html">Bathroom Epoxy Grouting</a></li>
+            <li><a href="/src/page/projects/water-tank-underground-sump-waterproofing.html">Water Tank &amp;
+                UndergroundSump
+                Waterproofing</a></li>
+            <li><a href="/src/page/projects/tank-structure-epoxy-coating.html">Tank Structure Epoxy Coating</a></li>
+            <li><a href="/src/page/projects/pu-injection-grouting.html">PU Injection Grouting</a></li>
+            <li><a href="/src/page/projects/concrete-repair-rehabilitation.html">Concrete Repair &amp;
+                RehabilitationServices</a></li>
+          </ul>
+        </li>
+        <li class="nav-links"><a href="/src/page/contact.html" class="vm-mobile-link">Contact</a></li>
+      </ul>
+      <a href="/src/page/contact.html" class="vm-btn-primary vm-mobile-btn">Get Free Inspection</a>
     </div>
   </header>
 
@@ -109,7 +133,8 @@
   <!-- ========================================== -->
   <section class="bldx-hero" id="home">
     <div class="bldx-hero-bg">
-      <img src="/src/assets/hero_worker_1785578330780.jpg" alt="Industrial Construction Engineer" class="bldx-hero-img" loading="eager">
+      <img src="/src/assets/hero_worker_1785578330780.jpg" alt="Industrial Construction Engineer" class="bldx-hero-img"
+        loading="eager">
       <div class="bldx-hero-overlay"></div>
     </div>
 
@@ -122,22 +147,26 @@
 
       <div class="bldx-hero-side bldx-animate-fade-left">
         <p class="bldx-hero-description">
-          Rooted in innovation and driven by vision, the sector fuels transformation across borders, shaping the future. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+          Rooted in innovation and driven by vision, the sector fuels transformation across borders, shaping the future.
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit.
         </p>
 
         <div class="bldx-hero-bottom-row">
           <a href="#about" class="bldx-btn bldx-btn-orange bldx-btn-lg bldx-ripple">
-            LEARN MORE <span class="bldx-btn-arrow">&rarr;</span>
+            LEARN MORE<i data-lucide="move-right"></i>  
           </a>
 
           <div class="bldx-hero-clients">
             <div class="bldx-avatar-group">
-              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=80" alt="Client Avatar 1" class="bldx-avatar">
-              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=80" alt="Client Avatar 2" class="bldx-avatar">
-              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=80" alt="Client Avatar 3" class="bldx-avatar">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=80"
+                alt="Client Avatar 1" class="bldx-avatar">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=80"
+                alt="Client Avatar 2" class="bldx-avatar">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=80"
+                alt="Client Avatar 3" class="bldx-avatar">
             </div>
             <div class="bldx-clients-info">
-              <span class="bldx-clients-count">Join our 50503+</span>
+              <span class="bldx-clients-count">Join our 50503<i data-lucide="plus"></i>  </span>
               <span class="bldx-clients-label">Trusted by Global Clients</span>
             </div>
           </div>
@@ -153,7 +182,7 @@
   <section class="bldx-stats-section">
     <div class="bldx-container">
       <div class="bldx-stats-grid">
-        
+
         <!-- Stat Item 1 -->
         <div class="bldx-stat-card bldx-animate-fade-up" data-delay="100">
           <span class="bldx-stat-num">01.</span>
@@ -200,7 +229,7 @@
   <!-- ========================================== -->
   <section class="bldx-about-section" id="about">
     <div class="bldx-container">
-      
+
       <!-- Top Section Heading -->
       <div class="bldx-about-header">
         <div class="bldx-about-header-left bldx-animate-fade-right">
@@ -210,21 +239,23 @@
         </div>
         <div class="bldx-about-header-right bldx-animate-fade-left">
           <p class="bldx-about-header-desc">
-            World class Construction solutions to customers and stakeholders across a broad range of construction industry sectors. We are mindful of our responsibilities as Construction. Through our work with schools, on boards and with communities in need, we give back
+            World class Construction solutions to customers and stakeholders across a broad range of construction
+            industry sectors. We are mindful of our responsibilities as Construction. Through our work with schools, on
+            boards and with communities in need, we give back
           </p>
         </div>
       </div>
 
       <!-- About Main Body Grid -->
       <div class="bldx-about-grid">
-        
+
         <!-- Left Experience Counter Graphic -->
         <div class="bldx-about-exp-box bldx-animate-scale-in">
           <div class="bldx-exp-number-wrap">
             <span class="bldx-exp-number">25+</span>
           </div>
           <p class="bldx-exp-text">Years Of Our Experience</p>
-          
+
           <!-- Background Architectural Sketch Vector
           <svg class="bldx-building-sketch" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M20 180H180M40 180V60L100 20L160 60V180M70 180V120H130V180M60 80H80V100H60V80ZM120 80H140V100H120V80ZM60 120H80V140H60V120ZM120 120H140V140H120V120Z" stroke="#E2E8F0" stroke-width="2" stroke-dasharray="4 4"/>
@@ -233,22 +264,29 @@
 
         <!-- Right Tabs & Feature Photo -->
         <div class="bldx-about-right bldx-animate-fade-up">
-          
+
           <!-- Tabs -->
           <div class="bldx-about-tabs">
             <button class="bldx-tab-btn bldx-tab-active" data-tab="build">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21V5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5m0 0v-5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v5"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M19 21V5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5m0 0v-5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v5" />
+              </svg>
               Build & Development
             </button>
             <button class="bldx-tab-btn" data-tab="full">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+              </svg>
               Full-Service Offering
             </button>
           </div>
 
           <!-- Feature Image Container -->
           <div class="bldx-about-img-wrap bldx-hover-zoom">
-            <img src="/src/assets/about_site_1785578360375.jpg" alt="Construction Engineers Site View" class="bldx-about-img" loading="lazy">
+            <img src="/src/assets/about_site_1785578360375.jpg" alt="Construction Engineers Site View"
+              class="bldx-about-img" loading="lazy">
           </div>
 
         </div>
@@ -264,7 +302,7 @@
   <!-- ========================================== -->
   <section class="bldx-services-section" id="services">
     <div class="bldx-container">
-      
+
       <!-- Top Tag & Header Row -->
       <div class="bldx-section-head-row">
         <div class="bldx-head-left bldx-animate-fade-right">
@@ -278,22 +316,25 @@
         </div>
         <div class="bldx-head-right bldx-animate-fade-left">
           <a href="#contact" class="bldx-btn bldx-btn-orange bldx-ripple">
-            EXPLORE SERVICES <span class="bldx-btn-arrow">&rarr;</span>
+            EXPLORE SERVICES<i data-lucide="move-right"></i>  
           </a>
         </div>
       </div>
 
       <!-- Services Content Layout -->
       <div class="bldx-services-layout">
-        
+
         <!-- Left Services Grid -->
         <div class="bldx-services-cards">
-          
+
           <!-- Service Card 01 -->
           <div class="bldx-service-card bldx-animate-fade-up" data-delay="100">
             <div class="bldx-service-header">
               <div class="bldx-service-icon">
-                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#FF5E14" stroke-width="1.8"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 6h2M13 6h2M9 10h2M13 10h2M9 14h2M13 14h2M9 18h6"/></svg>
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#18A85B" stroke-width="1.8">
+                  <rect x="4" y="2" width="16" height="20" rx="2" />
+                  <path d="M9 6h2M13 6h2M9 10h2M13 10h2M9 14h2M13 14h2M9 18h6" />
+                </svg>
               </div>
               <span class="bldx-service-num">01</span>
             </div>
@@ -302,7 +343,7 @@
               Our team of highly experienced best roofers boasts a combined experiences of 25 years.
             </p>
             <a href="#contact" class="bldx-service-link">
-              VIEW DETAILS <span class="bldx-btn-arrow">&rarr;</span>
+              VIEW DETAILS<i data-lucide="move-right"></i>  
             </a>
           </div>
 
@@ -310,7 +351,10 @@
           <div class="bldx-service-card bldx-animate-fade-up" data-delay="200">
             <div class="bldx-service-header">
               <div class="bldx-service-icon">
-                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#FF5E14" stroke-width="1.8"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#18A85B" stroke-width="1.8">
+                  <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                  <polyline points="9 22 9 12 15 12 15 22" />
+                </svg>
               </div>
               <span class="bldx-service-num">02</span>
             </div>
@@ -319,7 +363,7 @@
               Our team of highly experienced best roofers boasts a combined experiences of 25 years.
             </p>
             <a href="#contact" class="bldx-service-link">
-              VIEW DETAILS <span class="bldx-btn-arrow">&rarr;</span>
+              VIEW DETAILS<i data-lucide="move-right"></i>  
             </a>
           </div>
 
@@ -327,7 +371,9 @@
           <div class="bldx-service-card bldx-animate-fade-up" data-delay="300">
             <div class="bldx-service-header">
               <div class="bldx-service-icon">
-                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#FF5E14" stroke-width="1.8"><path d="M2 20h20M6 20V10l6-4v14M12 16h4M16 20V4l6 4v12"/></svg>
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#18A85B" stroke-width="1.8">
+                  <path d="M2 20h20M6 20V10l6-4v14M12 16h4M16 20V4l6 4v12" />
+                </svg>
               </div>
               <span class="bldx-service-num">03</span>
             </div>
@@ -336,7 +382,7 @@
               Our team of highly experienced best roofers boasts a combined experiences of 25 years.
             </p>
             <a href="#contact" class="bldx-service-link">
-              VIEW DETAILS <span class="bldx-btn-arrow">&rarr;</span>
+              VIEW DETAILS<i data-lucide="move-right"></i>  
             </a>
           </div>
 
@@ -344,7 +390,10 @@
           <div class="bldx-service-card bldx-animate-fade-up" data-delay="400">
             <div class="bldx-service-header">
               <div class="bldx-service-icon">
-                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#FF5E14" stroke-width="1.8"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#18A85B" stroke-width="1.8">
+                  <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z" />
+                  <line x1="4" y1="22" x2="4" y2="15" />
+                </svg>
               </div>
               <span class="bldx-service-num">04</span>
             </div>
@@ -353,15 +402,16 @@
               Our team of highly experienced best roofers boasts a combined experiences of 25 years.
             </p>
             <a href="#contact" class="bldx-service-link">
-              VIEW DETAILS <span class="bldx-btn-arrow">&rarr;</span>
+              VIEW DETAILS<i data-lucide="move-right"></i>  
             </a>
           </div>
 
         </div>
 
-        <!-- Right Side Banner Photo --> 
+        <!-- Right Side Banner Photo -->
         <div class="bldx-services-image-box bldx-animate-scale-in">
-          <img src="https://images.unsplash.com/photo-1541888946425-d0fbb186a5b3?auto=format&fit=crop&w=800&q=80" alt="Construction Worker Site Supervision" class="bldx-services-img" loading="lazy">
+          <img src="/src/assets/portfolio_concrete_1785578395065.jpg"
+            alt="Construction Worker Site Supervision" class="bldx-services-img" loading="lazy">
         </div>
 
       </div>
@@ -375,7 +425,7 @@
   <!-- ========================================== -->
   <section class="bldx-portfolio-section" id="portfolio">
     <div class="bldx-container">
-      
+
       <!-- Top Tag & Header -->
       <div class="bldx-section-head-row">
         <div class="bldx-head-left bldx-animate-fade-right">
@@ -386,19 +436,20 @@
           <h2 class="bldx-section-title">Portfolio</h2>
         </div>
         <div class="bldx-head-right bldx-animate-fade-left">
-          <a href="#portfolio" class="bldx-link-more">Read More &rarr;</a>
+          <a href="#portfolio" class="bldx-link-more">Read More <i data-lucide="move-right"></i></a>
         </div>
       </div>
 
       <!-- Portfolio Grid -->
       <div class="bldx-portfolio-grid">
-        
+
         <!-- Project 1 -->
         <div class="bldx-portfolio-card bldx-animate-fade-up" data-delay="100">
           <div class="bldx-portfolio-img-wrap">
-            <img src="/src/assets/portfolio_bridge_1785578411745.jpg" alt="AUro Villa Project" class="bldx-portfolio-img" loading="lazy">
+            <img src="/src/assets/portfolio_bridge_1785578411745.jpg" alt="AUro Villa Project"
+              class="bldx-portfolio-img" loading="lazy">
             <button class="bldx-portfolio-btn" aria-label="View AUro Villa Project">
-              <span>&rarr;</span>
+              <i data-lucide="move-right"></i>  
             </button>
           </div>
           <div class="bldx-portfolio-meta">
@@ -410,9 +461,10 @@
         <!-- Project 2 -->
         <div class="bldx-portfolio-card bldx-animate-fade-up" data-delay="200">
           <div class="bldx-portfolio-img-wrap">
-            <img src="/src/assets/portfolio_concrete_1785578395065.jpg" alt="BENTILA PALACE Project" class="bldx-portfolio-img" loading="lazy">
+            <img src="/src/assets/portfolio_concrete_1785578395065.jpg" alt="BENTILA PALACE Project"
+              class="bldx-portfolio-img" loading="lazy">
             <button class="bldx-portfolio-btn" aria-label="View BENTILA PALACE Project">
-              <span>&rarr;</span>
+              <i data-lucide="move-right"></i>  
             </button>
           </div>
           <div class="bldx-portfolio-meta">
@@ -424,9 +476,10 @@
         <!-- Project 3 -->
         <div class="bldx-portfolio-card bldx-animate-fade-up" data-delay="300">
           <div class="bldx-portfolio-img-wrap">
-            <img src="/src/assets/portfolio_bridge_1785578411745.jpg" alt="ALEXA COMPLEX Project" class="bldx-portfolio-img" loading="lazy">
+            <img src="/src/assets/portfolio_bridge_1785578411745.jpg" alt="ALEXA COMPLEX Project"
+              class="bldx-portfolio-img" loading="lazy">
             <button class="bldx-portfolio-btn" aria-label="View ALEXA COMPLEX Project">
-              <span>&rarr;</span>
+              <i data-lucide="move-right"></i>  
             </button>
           </div>
           <div class="bldx-portfolio-meta">
@@ -446,7 +499,7 @@
   <!-- ========================================== -->
   <section class="bldx-why-us-section" id="why-us">
     <div class="bldx-container">
-      
+
       <div class="bldx-why-us-top bldx-animate-fade-up">
         <div class="bldx-tag">
           <span>WHAT MAKES US DIFFERENT</span>
@@ -456,54 +509,63 @@
           Your Reliable Business<br>Partner In Development
         </h2>
         <p class="bldx-why-us-lead">
-          World class Construction solutions to customers and stakeholders across a broad range of construction industry sectors. We are mindful of our responsibilities as Construction.
+          World class Construction solutions to customers and stakeholders across a broad range of construction industry
+          sectors. We are mindful of our responsibilities as Construction.
         </p>
       </div>
 
       <div class="bldx-why-us-grid">
-        
+
         <!-- Left Image & Feature List -->
         <div class="bldx-why-us-left bldx-animate-fade-right">
           <div class="bldx-why-img-box-1 bldx-hover-zoom">
-            <img src="/src/assets/why_us_structural_1785578445065.jpg" alt="Construction Structural Work" class="bldx-why-img" loading="lazy">
+            <img src="/src/assets/portfolio_rebar_1785578377716.jpg" alt="Construction Structural Work"
+              class="bldx-why-img" loading="lazy">
           </div>
-
           <div class="bldx-feature-list">
-            
             <div class="bldx-feature-item">
               <div class="bldx-feature-icon">
-                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FF5E14" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2">
+                  <circle cx="12" cy="12" r="10" />
+                  <line x1="2" y1="12" x2="22" y2="12" />
+                  <path
+                    d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                </svg>
               </div>
               <div class="bldx-feature-info">
                 <h4 class="bldx-feature-title">Worldwide Services</h4>
-                <p class="bldx-feature-desc">They provide clients with transparent co estimates and adhere to the agreed-upon</p>
+                <p class="bldx-feature-desc">They provide clients with transparent co estimates and adhere to the
+                  agreed-upon</p>
               </div>
             </div>
-
             <div class="bldx-feature-item">
               <div class="bldx-feature-icon">
-                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FF5E14" stroke-width="2"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2">
+                  <circle cx="12" cy="8" r="7" />
+                  <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88" />
+                </svg>
               </div>
               <div class="bldx-feature-info">
                 <h4 class="bldx-feature-title">Best Company Award Winner</h4>
-                <p class="bldx-feature-desc">They provide clients with transparent co estimates and adhere to the agreed-upon</p>
+                <p class="bldx-feature-desc">They provide clients with transparent co estimates and adhere to the
+                  agreed-upon</p>
               </div>
             </div>
-
           </div>
         </div>
 
         <!-- Center Image -->
         <div class="bldx-why-us-center bldx-animate-scale-in">
           <div class="bldx-why-img-box-2 bldx-hover-zoom">
-            <img src="/src/assets/why_us_workers_1785578428035.jpg" alt="Construction Engineers Rebar Binding" class="bldx-why-img" loading="lazy">
+            <img src="/src/assets/why_us_workers_1785578428035.jpg" alt="Construction Engineers Rebar Binding"
+              class="bldx-why-img" loading="lazy">
           </div>
         </div>
 
         <!-- Right Stats Column -->
         <div class="bldx-why-us-right bldx-animate-fade-left">
           <div class="bldx-why-stats-card">
-            
+
             <div class="bldx-why-stat-box">
               <span class="bldx-why-stat-val"><span class="bldx-counter" data-target="2">0</span>k+</span>
               <span class="bldx-why-stat-lbl">Project Completed</span>
@@ -512,7 +574,8 @@
             <div class="bldx-why-stat-divider"></div>
 
             <div class="bldx-why-stat-box">
-              <span class="bldx-why-stat-val"><span class="bldx-counter" data-target="1.9" data-decimals="1">0</span>k+</span>
+              <span class="bldx-why-stat-val"><span class="bldx-counter" data-target="1.9"
+                  data-decimals="1">0</span>k+</span>
               <span class="bldx-why-stat-lbl">Clients Are Happy</span>
             </div>
 
@@ -537,7 +600,7 @@
   <!-- ========================================== -->
   <section class="bldx-testimonials-section" id="testimonials">
     <div class="bldx-container">
-      
+
       <div class="bldx-testimonials-head bldx-animate-fade-up">
         <div class="bldx-tag bldx-tag-center">
           <span class="bldx-tag-line"></span>
@@ -550,15 +613,18 @@
       <!-- Testimonial Slider Wrap -->
       <div class="bldx-slider-wrap bldx-animate-fade-up">
         <div class="bldx-testimonial-cards" id="bldx-testimonial-track">
-          
+
           <!-- Card 1 -->
           <div class="bldx-testimonial-card">
-            <div class="bldx-stars">★★★★★</div>
+            <div class="bldx-stars"><i data-lucide="star"></i>  <i data-lucide="star"></i>  <i data-lucide="star"></i>  <i data-lucide="star"></i><i data-lucide="star"></i> </div>
             <p class="bldx-testimonial-quote">
-              Pellentesque egestas orci felis, eu maximus metus vulputate sit amet curabitur pulvinar nisi mauris, eget ultricies enim dignissim blandit. Ut mollis sapien nec justo rhoncus tincidunt a laoreet odio. Aliquam semper augue vitae metus volutpat, ac ultrices quam vulputate. Pellentesque pretium.
+              Pellentesque egestas orci felis, eu maximus metus vulputate sit amet curabitur pulvinar nisi mauris, eget
+              ultricies enim dignissim blandit. Ut mollis sapien nec justo rhoncus tincidunt a laoreet odio. Aliquam
+              semper augue vitae metus volutpat, ac ultrices quam vulputate. Pellentesque pretium.
             </p>
             <div class="bldx-testimonial-author">
-              <img src="/src/assets/testimonial_courtney_henry_1785578465065.jpg" alt="Courtney Henry" class="bldx-author-img">
+              <img src="/src/assets/testimonial_courtney_henry_1785578465065.jpg" alt="Courtney Henry"
+                class="bldx-author-img">
               <div class="bldx-author-meta">
                 <h4 class="bldx-author-name">Courtney Henry</h4>
                 <span class="bldx-author-role">Marketing Coordinator</span>
@@ -569,12 +635,15 @@
 
           <!-- Card 2 -->
           <div class="bldx-testimonial-card">
-            <div class="bldx-stars">★★★★★</div>
+            <div class="bldx-stars"><i data-lucide="star"></i>  <i data-lucide="star"></i>  <i data-lucide="star"></i>  <i data-lucide="star"></i><i data-lucide="star"></i>    </div>
             <p class="bldx-testimonial-quote">
-              Pellentesque egestas orci felis, eu maximus metus vulputate sit amet curabitur pulvinar nisi mauris, eget ultricies enim dignissim blandit. Ut mollis sapien nec justo rhoncus tincidunt a laoreet odio. Aliquam semper augue vitae metus volutpat, ac ultrices quam vulputate. Pellentesque pretium.
+              Pellentesque egestas orci felis, eu maximus metus vulputate sit amet curabitur pulvinar nisi mauris, eget
+              ultricies enim dignissim blandit. Ut mollis sapien nec justo rhoncus tincidunt a laoreet odio. Aliquam
+              semper augue vitae metus volutpat, ac ultrices quam vulputate. Pellentesque pretium.
             </p>
             <div class="bldx-testimonial-author">
-              <img src="/src/assets/testimonial_courtney_henry_1785578465065.jpg" alt="Courtney Henry" class="bldx-author-img">
+              <img src="/src/assets/testimonial_courtney_henry_1785578465065.jpg" alt="Courtney Henry"
+                class="bldx-author-img">
               <div class="bldx-author-meta">
                 <h4 class="bldx-author-name">Courtney Henry</h4>
                 <span class="bldx-author-role">Marketing Coordinator</span>
@@ -585,12 +654,15 @@
 
           <!-- Card 3 -->
           <div class="bldx-testimonial-card">
-            <div class="bldx-stars">★★★★★</div>
+            <div class="bldx-stars"><i data-lucide="star"></i>  <i data-lucide="star"></i>  <i data-lucide="star"></i>  <i data-lucide="star"></i><i data-lucide="star"></i>    </div>
             <p class="bldx-testimonial-quote">
-              Pellentesque egestas orci felis, eu maximus metus vulputate sit amet curabitur pulvinar nisi mauris, eget ultricies enim dignissim blandit. Ut mollis sapien nec justo rhoncus tincidunt a laoreet odio. Aliquam semper augue vitae metus volutpat, ac ultrices quam vulputate. Pellentesque pretium.
+              Pellentesque egestas orci felis, eu maximus metus vulputate sit amet curabitur pulvinar nisi mauris, eget
+              ultricies enim dignissim blandit. Ut mollis sapien nec justo rhoncus tincidunt a laoreet odio. Aliquam
+              semper augue vitae metus volutpat, ac ultrices quam vulputate. Pellentesque pretium.
             </p>
             <div class="bldx-testimonial-author">
-              <img src="/src/assets/testimonial_courtney_henry_1785578465065.jpg" alt="Courtney Henry" class="bldx-author-img">
+              <img src="/src/assets/testimonial_courtney_henry_1785578465065.jpg" alt="Courtney Henry"
+                class="bldx-author-img">
               <div class="bldx-author-meta">
                 <h4 class="bldx-author-name">Courtney Henry</h4>
                 <span class="bldx-author-role">Marketing Coordinator</span>
@@ -617,22 +689,24 @@
   <!-- FAQ ACCORDION SECTION                      -->
   <!-- ========================================== -->
   <section class="bldx-faq-section" id="faq">
-    
+
     <!-- Background Decor Illustrations -->
-    <div class="bldx-faq-decor-left">
+    <!-- <div class="bldx-faq-decor-left">
       <svg width="220" height="260" viewBox="0 0 200 240" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M10 230L190 230M30 230V30L100 5L170 30V230M60 230V160H140V230M50 80H80V110H50V80ZM120 80H150V110H120V80ZM50 130H80V160H50V130ZM120 130H150V160H120V130Z" stroke="#E2E8F0" stroke-width="1.5" stroke-dasharray="3 3"/>
-      </svg>
-    </div>
-    
-    <div class="bldx-faq-decor-right">
-      <svg width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="#FF5E14" stroke-width="1" opacity="0.3">
-        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+        <path
+          d="M10 230L190 230M30 230V30L100 5L170 30V230M60 230V160H140V230M50 80H80V110H50V80ZM120 80H150V110H120V80ZM50 130H80V160H50V130ZM120 130H150V160H120V130Z"
+          stroke="#E2E8F0" stroke-width="1.5" stroke-dasharray="3 3" />
       </svg>
     </div>
 
+    <div class="bldx-faq-decor-right">
+      <svg width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="#FF5E14" stroke-width="1" opacity="0.3">
+        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+      </svg>
+    </div> -->
+
     <div class="bldx-container">
-      
+
       <div class="bldx-faq-head bldx-animate-fade-up">
         <div class="bldx-tag bldx-tag-center">
           <span class="bldx-tag-line"></span>
@@ -643,16 +717,20 @@
       </div>
 
       <div class="bldx-faq-accordion bldx-animate-fade-up">
-        
+
         <!-- Accordion 1 -->
         <div class="bldx-faq-item">
           <button class="bldx-faq-trigger" aria-expanded="false">
             <span>How Do I Get A Renovation Quote?</span>
-            <svg class="bldx-faq-arrow" width="16" height="10" viewBox="0 0 16 10" fill="none"><path d="M1 1L8 8L15 1" stroke="#111317" stroke-width="2" stroke-linecap="round"/></svg>
+            <svg class="bldx-faq-arrow" width="16" height="10" viewBox="0 0 16 10" fill="none">
+              <path d="M1 1L8 8L15 1" stroke="#111317" stroke-width="2" stroke-linecap="round" />
+            </svg>
           </button>
           <div class="bldx-faq-content">
             <p class="bldx-faq-text">
-              Simply reach out through our contact form or give us a call. Our team will schedule an initial site consultation to assess your project specifications, estimate timelines, and provide a comprehensive transparent estimate.
+              Simply reach out through our contact form or give us a call. Our team will schedule an initial site
+              consultation to assess your project specifications, estimate timelines, and provide a comprehensive
+              transparent estimate.
             </p>
           </div>
         </div>
@@ -661,11 +739,15 @@
         <div class="bldx-faq-item bldx-faq-open">
           <button class="bldx-faq-trigger" aria-expanded="true">
             <span>How Long Does A Construction Project Typically Take?</span>
-            <svg class="bldx-faq-arrow" width="16" height="10" viewBox="0 0 16 10" fill="none"><path d="M1 1L8 8L15 1" stroke="#111317" stroke-width="2" stroke-linecap="round"/></svg>
+            <svg class="bldx-faq-arrow" width="16" height="10" viewBox="0 0 16 10" fill="none">
+              <path d="M1 1L8 8L15 1" stroke="#111317" stroke-width="2" stroke-linecap="round" />
+            </svg>
           </button>
           <div class="bldx-faq-content" style="max-height: 200px;">
             <p class="bldx-faq-text">
-              Project timelines vary by scope. A small bathroom remodel might take 1–2 weeks, while a full home renovation can take 6–10 weeks. In many cases, yes. For larger or disruptive projects, we'll recommend options that ensure your safety and comfort.
+              Project timelines vary by scope. A small bathroom remodel might take 1–2 weeks, while a full home
+              renovation can take 6–10 weeks. In many cases, yes. For larger or disruptive projects, we'll recommend
+              options that ensure your safety and comfort.
             </p>
           </div>
         </div>
@@ -674,11 +756,14 @@
         <div class="bldx-faq-item">
           <button class="bldx-faq-trigger" aria-expanded="false">
             <span>Are Your Construction Services Insured And Licensed?</span>
-            <svg class="bldx-faq-arrow" width="16" height="10" viewBox="0 0 16 10" fill="none"><path d="M1 1L8 8L15 1" stroke="#111317" stroke-width="2" stroke-linecap="round"/></svg>
+            <svg class="bldx-faq-arrow" width="16" height="10" viewBox="0 0 16 10" fill="none">
+              <path d="M1 1L8 8L15 1" stroke="#111317" stroke-width="2" stroke-linecap="round" />
+            </svg>
           </button>
           <div class="bldx-faq-content">
             <p class="bldx-faq-text">
-              Yes, BULIDX is fully licensed, bonded, and carries comprehensive general liability and worker's compensation insurance for all industrial and residential operations.
+              Yes, BULIDX is fully licensed, bonded, and carries comprehensive general liability and worker's
+              compensation insurance for all industrial and residential operations.
             </p>
           </div>
         </div>
@@ -687,11 +772,15 @@
         <div class="bldx-faq-item">
           <button class="bldx-faq-trigger" aria-expanded="false">
             <span>Can I Stay In My Home During Renovation?</span>
-            <svg class="bldx-faq-arrow" width="16" height="10" viewBox="0 0 16 10" fill="none"><path d="M1 1L8 8L15 1" stroke="#111317" stroke-width="2" stroke-linecap="round"/></svg>
+            <svg class="bldx-faq-arrow" width="16" height="10" viewBox="0 0 16 10" fill="none">
+              <path d="M1 1L8 8L15 1" stroke="#111317" stroke-width="2" stroke-linecap="round" />
+            </svg>
           </button>
           <div class="bldx-faq-content">
             <p class="bldx-faq-text">
-              Depending on the phase and scope of construction, living on site is often possible. We establish clear dust barriers, maintain noise schedules, and ensure essential utilities remain functional whenever feasible.
+              Depending on the phase and scope of construction, living on site is often possible. We establish clear
+              dust barriers, maintain noise schedules, and ensure essential utilities remain functional whenever
+              feasible.
             </p>
           </div>
         </div>
@@ -707,7 +796,7 @@
   <!-- ========================================== -->
   <section class="bldx-blog-section" id="blog">
     <div class="bldx-container">
-      
+
       <div class="bldx-blog-head bldx-animate-fade-up">
         <div class="bldx-tag bldx-tag-center">
           <span class="bldx-tag-line"></span>
@@ -718,20 +807,27 @@
       </div>
 
       <div class="bldx-blog-grid">
-        
+
         <!-- Blog Post 1 -->
         <article class="bldx-blog-card bldx-animate-fade-up" data-delay="100">
           <div class="bldx-blog-img-wrap bldx-hover-zoom">
-            <img src="https://images.unsplash.com/photo-1541888946425-d0fbb186a5b3?auto=format&fit=crop&w=600&q=80" alt="Designing A Construction Is Both An Art And Science" class="bldx-blog-img" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1541888946425-d0fbb186a5b3?auto=format&fit=crop&w=600&q=80"
+              alt="Designing A Construction Is Both An Art And Science" class="bldx-blog-img" loading="lazy">
           </div>
           <div class="bldx-blog-body">
             <div class="bldx-blog-meta">
               <span class="bldx-blog-meta-item">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#FF5E14" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#2F5AA8" stroke-width="2">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                  <circle cx="12" cy="7" r="4" />
+                </svg>
                 Alex Michel
               </span>
               <span class="bldx-blog-meta-item">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#FF5E14" stroke-width="2"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#2F5AA8" stroke-width="2">
+                  <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z" />
+                  <line x1="7" y1="7" x2="7.01" y2="7" />
+                </svg>
                 Construction
               </span>
             </div>
@@ -739,7 +835,7 @@
               <a href="#">Designing A Construction Is Both An Art And Science.</a>
             </h3>
             <a href="#" class="bldx-blog-link">
-              READ MORE <span class="bldx-btn-arrow">&#x2197;</span>
+              READ MORE<i data-lucide="move-right"></i>  
             </a>
           </div>
         </article>
@@ -747,16 +843,23 @@
         <!-- Blog Post 2 -->
         <article class="bldx-blog-card bldx-animate-fade-up" data-delay="200">
           <div class="bldx-blog-img-wrap bldx-hover-zoom">
-            <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=600&q=80" alt="Designing A Construction Is Both An Art And Science" class="bldx-blog-img" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=600&q=80"
+              alt="Designing A Construction Is Both An Art And Science" class="bldx-blog-img" loading="lazy">
           </div>
           <div class="bldx-blog-body">
             <div class="bldx-blog-meta">
               <span class="bldx-blog-meta-item">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#FF5E14" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#2F5AA8" stroke-width="2">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                  <circle cx="12" cy="7" r="4" />
+                </svg>
                 Alex Michel
               </span>
               <span class="bldx-blog-meta-item">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#FF5E14" stroke-width="2"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#2F5AA8" stroke-width="2">
+                  <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z" />
+                  <line x1="7" y1="7" x2="7.01" y2="7" />
+                </svg>
                 Construction
               </span>
             </div>
@@ -764,7 +867,7 @@
               <a href="#">Designing A Construction Is Both An Art And Science.</a>
             </h3>
             <a href="#" class="bldx-blog-link">
-              READ MORE <span class="bldx-btn-arrow">&#x2197;</span>
+              READ MORE<i data-lucide="move-right"></i>  
             </a>
           </div>
         </article>
@@ -772,16 +875,23 @@
         <!-- Blog Post 3 -->
         <article class="bldx-blog-card bldx-animate-fade-up" data-delay="300">
           <div class="bldx-blog-img-wrap bldx-hover-zoom">
-            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=600&q=80" alt="Designing A Construction Is Both An Art And Science" class="bldx-blog-img" loading="lazy">
+            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=600&q=80"
+              alt="Designing A Construction Is Both An Art And Science" class="bldx-blog-img" loading="lazy">
           </div>
           <div class="bldx-blog-body">
             <div class="bldx-blog-meta">
               <span class="bldx-blog-meta-item">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#FF5E14" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#2F5AA8" stroke-width="2">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                  <circle cx="12" cy="7" r="4" />
+                </svg>
                 Alex Michel
               </span>
               <span class="bldx-blog-meta-item">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#FF5E14" stroke-width="2"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#2F5AA8" stroke-width="2">
+                  <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z" />
+                  <line x1="7" y1="7" x2="7.01" y2="7" />
+                </svg>
                 Construction
               </span>
             </div>
@@ -789,7 +899,7 @@
               <a href="#">Designing A Construction Is Both An Art And Science.</a>
             </h3>
             <a href="#" class="bldx-blog-link">
-              READ MORE <span class="bldx-btn-arrow">&#x2197;</span>
+              READ MORE<i data-lucide="move-right"></i>  
             </a>
           </div>
         </article>
@@ -807,74 +917,83 @@
     <div class="bldx-container">
       <div class="bldx-marquee-wrap">
         <div class="bldx-marquee-track">
-          
+
           <!-- Logo Item 1 -->
           <div class="bldx-logo-item">
             <svg width="120" height="40" viewBox="0 0 140 40" fill="none">
-              <path d="M10 30L25 10L40 30H10Z" stroke="#334155" stroke-width="3"/>
-              <text x="50" y="26" font-family="'Syne', sans-serif" font-weight="700" font-size="14" fill="#475569">COMPANY</text>
+              <path d="M10 30L25 10L40 30H10Z" stroke="#334155" stroke-width="3" />
+              <text x="50" y="26" font-family="'Syne', sans-serif" font-weight="700" font-size="14"
+                fill="#475569">COMPANY</text>
             </svg>
           </div>
 
           <!-- Logo Item 2 -->
           <div class="bldx-logo-item">
             <svg width="120" height="40" viewBox="0 0 140 40" fill="none">
-              <rect x="10" y="10" width="20" height="20" stroke="#FF5E14" stroke-width="3"/>
-              <rect x="18" y="18" width="20" height="20" stroke="#1E293B" stroke-width="3"/>
-              <text x="48" y="26" font-family="'Syne', sans-serif" font-weight="700" font-size="14" fill="#475569">BUILD</text>
+              <rect x="10" y="10" width="20" height="20" stroke="#FF5E14" stroke-width="3" />
+              <rect x="18" y="18" width="20" height="20" stroke="#1E293B" stroke-width="3" />
+              <text x="48" y="26" font-family="'Syne', sans-serif" font-weight="700" font-size="14"
+                fill="#475569">BUILD</text>
             </svg>
           </div>
 
           <!-- Logo Item 3 -->
           <div class="bldx-logo-item">
             <svg width="120" height="40" viewBox="0 0 140 40" fill="none">
-              <path d="M10 10L30 30M30 10L10 30" stroke="#334155" stroke-width="3"/>
-              <text x="42" y="26" font-family="'Syne', sans-serif" font-weight="700" font-size="14" fill="#475569">STRUCT</text>
+              <path d="M10 10L30 30M30 10L10 30" stroke="#334155" stroke-width="3" />
+              <text x="42" y="26" font-family="'Syne', sans-serif" font-weight="700" font-size="14"
+                fill="#475569">STRUCT</text>
             </svg>
           </div>
 
           <!-- Logo Item 4 -->
           <div class="bldx-logo-item">
             <svg width="120" height="40" viewBox="0 0 140 40" fill="none">
-              <path d="M10 25L20 10L30 25L40 10" stroke="#FF5E14" stroke-width="3"/>
-              <text x="50" y="26" font-family="'Syne', sans-serif" font-weight="700" font-size="14" fill="#475569">APEX</text>
+              <path d="M10 25L20 10L30 25L40 10" stroke="#FF5E14" stroke-width="3" />
+              <text x="50" y="26" font-family="'Syne', sans-serif" font-weight="700" font-size="14"
+                fill="#475569">APEX</text>
             </svg>
           </div>
 
           <!-- Logo Item 5 -->
           <div class="bldx-logo-item">
             <svg width="120" height="40" viewBox="0 0 140 40" fill="none">
-              <circle cx="20" cy="20" r="12" stroke="#334155" stroke-width="3"/>
-              <text x="42" y="26" font-family="'Syne', sans-serif" font-weight="700" font-size="14" fill="#475569">GLOBAL</text>
+              <circle cx="20" cy="20" r="12" stroke="#334155" stroke-width="3" />
+              <text x="42" y="26" font-family="'Syne', sans-serif" font-weight="700" font-size="14"
+                fill="#475569">GLOBAL</text>
             </svg>
           </div>
 
           <!-- Logo Item 6 -->
           <div class="bldx-logo-item">
             <svg width="120" height="40" viewBox="0 0 140 40" fill="none">
-              <path d="M10 20C10 14 20 10 30 20C40 30 30 30 10 20Z" stroke="#FF5E14" stroke-width="3"/>
-              <text x="45" y="26" font-family="'Syne', sans-serif" font-weight="700" font-size="14" fill="#475569">PRIME</text>
+              <path d="M10 20C10 14 20 10 30 20C40 30 30 30 10 20Z" stroke="#FF5E14" stroke-width="3" />
+              <text x="45" y="26" font-family="'Syne', sans-serif" font-weight="700" font-size="14"
+                fill="#475569">PRIME</text>
             </svg>
           </div>
 
           <!-- Duplicated for Infinite Loop -->
           <div class="bldx-logo-item">
             <svg width="120" height="40" viewBox="0 0 140 40" fill="none">
-              <path d="M10 30L25 10L40 30H10Z" stroke="#334155" stroke-width="3"/>
-              <text x="50" y="26" font-family="'Syne', sans-serif" font-weight="700" font-size="14" fill="#475569">COMPANY</text>
+              <path d="M10 30L25 10L40 30H10Z" stroke="#334155" stroke-width="3" />
+              <text x="50" y="26" font-family="'Syne', sans-serif" font-weight="700" font-size="14"
+                fill="#475569">COMPANY</text>
             </svg>
           </div>
           <div class="bldx-logo-item">
             <svg width="120" height="40" viewBox="0 0 140 40" fill="none">
-              <rect x="10" y="10" width="20" height="20" stroke="#FF5E14" stroke-width="3"/>
-              <rect x="18" y="18" width="20" height="20" stroke="#1E293B" stroke-width="3"/>
-              <text x="48" y="26" font-family="'Syne', sans-serif" font-weight="700" font-size="14" fill="#475569">BUILD</text>
+              <rect x="10" y="10" width="20" height="20" stroke="#FF5E14" stroke-width="3" />
+              <rect x="18" y="18" width="20" height="20" stroke="#1E293B" stroke-width="3" />
+              <text x="48" y="26" font-family="'Syne', sans-serif" font-weight="700" font-size="14"
+                fill="#475569">BUILD</text>
             </svg>
           </div>
           <div class="bldx-logo-item">
             <svg width="120" height="40" viewBox="0 0 140 40" fill="none">
-              <path d="M10 10L30 30M30 10L10 30" stroke="#334155" stroke-width="3"/>
-              <text x="42" y="26" font-family="'Syne', sans-serif" font-weight="700" font-size="14" fill="#475569">STRUCT</text>
+              <path d="M10 10L30 30M30 10L10 30" stroke="#334155" stroke-width="3" />
+              <text x="42" y="26" font-family="'Syne', sans-serif" font-weight="700" font-size="14"
+                fill="#475569">STRUCT</text>
             </svg>
           </div>
 
@@ -887,113 +1006,117 @@
   <!-- ========================================== -->
   <!-- CTA SECTION & FLOATING FOOTER              -->
   <!-- ========================================== -->
-  <div class="bldx-footer-cta-wrapper" id="contact">
-    
+ 
     <!-- CTA Banner (Dark Background) -->
-    <div class="bldx-cta-section">
-      <div class="bldx-cta-watermark">BULIDX</div>
+    <!-- <div class="bldx-cta-section">
+      <div class="bldx-cta-watermark">VIMANA</div>
       <div class="bldx-container bldx-cta-content bldx-animate-fade-up">
         <span class="bldx-cta-sub">Have a project in your mind?</span>
         <h2 class="bldx-cta-title">Let's Talk</h2>
       </div>
-    </div>
+    </div> -->
 
-    <!-- Floating White Footer Box -->
-    <footer class="bldx-footer">
-      <div class="bldx-container">
-        
-        <div class="bldx-footer-card bldx-animate-fade-up">
-          <div class="bldx-footer-grid">
-            
-            <!-- Col 1: Brand Info -->
-            <div class="bldx-footer-col">
-              <a href="#" class="bldx-logo bldx-footer-logo">
-                <div class="bldx-logo-icon">
-                  <svg width="34" height="34" viewBox="0 0 36 36" fill="none">
-                    <path d="M6 30V6L18 12V30H6Z" fill="#FF5E14"/>
-                    <path d="M18 12L30 6V30H18V12Z" fill="#FF8344"/>
-                    <path d="M12 18L18 15L24 18V30H12V18Z" fill="#FF5E14"/>
-                  </svg>
-                </div>
-                <span class="bldx-logo-text bldx-logo-dark">BULIDX</span>
-              </a>
-
-              <p class="bldx-footer-desc">
-                Construction service is sustainable and ever lasting, offering a reliable solution fulfilling construction needs.
-              </p>
-
-              <div class="bldx-social-links">
-                <a href="#" class="bldx-social-btn" aria-label="Facebook">f</a>
-                <a href="#" class="bldx-social-btn" aria-label="Twitter">t</a>
-                <a href="#" class="bldx-social-btn" aria-label="LinkedIn">in</a>
-                <a href="#" class="bldx-social-btn" aria-label="Instagram">ig</a>
-              </div>
-            </div>
-
-            <!-- Col 2: About Us Links -->
-            <div class="bldx-footer-col">
-              <h4 class="bldx-footer-title">About Us</h4>
-              <ul class="bldx-footer-links">
-                <li><a href="#about">&rarr; About Us</a></li>
-                <li><a href="#services">&rarr; Services</a></li>
-                <li><a href="#portfolio">&rarr; Projects</a></li>
-                <li><a href="#blog">&rarr; Blog</a></li>
-                <li><a href="#pricing">&rarr; Pricing Plans</a></li>
-                <li><a href="#contact">&rarr; Contact Us</a></li>
-              </ul>
-            </div>
-
-            <!-- Col 3: Quick Links -->
-            <div class="bldx-footer-col">
-              <h4 class="bldx-footer-title">Quick Links</h4>
-              <ul class="bldx-footer-links">
-                <li><a href="#team">&rarr; Team Member</a></li>
-                <li><a href="#testimonials">&rarr; Testimonials</a></li>
-                <li><a href="#history">&rarr; Company History</a></li>
-                <li><a href="#careers">&rarr; Need a Career?</a></li>
-                <li><a href="#terms">&rarr; Terms & Condition</a></li>
-                <li><a href="#privacy">&rarr; Privacy & Policy</a></li>
-              </ul>
-            </div>
-
-            <!-- Col 4: Recent Posts -->
-            <div class="bldx-footer-col">
-              <h4 class="bldx-footer-title">Recent Post</h4>
-              <div class="bldx-recent-posts">
-                
-                <div class="bldx-post-item">
-                  <img src="https://images.unsplash.com/photo-1541888946425-d0fbb186a5b3?auto=format&fit=crop&w=120&q=80" alt="Recent post thumbnail 1" class="bldx-post-thumb">
-                  <div class="bldx-post-info">
-                    <h5 class="bldx-post-title"><a href="#">Don't Let Your Roof Rain On Your Parade</a></h5>
-                    <span class="bldx-post-date">&#128197; 15 May, 2026</span>
-                  </div>
-                </div>
-
-                <div class="bldx-post-item">
-                  <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=120&q=80" alt="Recent post thumbnail 2" class="bldx-post-thumb">
-                  <div class="bldx-post-info">
-                    <h5 class="bldx-post-title"><a href="#">Konta Roofing Answers Your Questions</a></h5>
-                    <span class="bldx-post-date">&#128197; 15 May, 2026</span>
-                  </div>
-                </div>
-
-              </div>
-            </div>
-
+    <!-- FOOTER -->
+    <footer class="vm-footer">
+       <div class="bldx-footer-cta-wrapper" id="contact">
+      <div class="bldx-cta-watermark">VIMANA</div>
+      <div class="vm-container vm-footer-grid">
+        <div class="vm-footer-col">
+          <div class="vm-footer-logo">
+            <img src="/src/assets/vimana_logo.jpg" alt="Vimana" class="vm-footer-logo-img" />
           </div>
-
-          <!-- Footer Copyright Bar -->
-          <div class="bldx-footer-copyright">
-            <p>&copy; 2026 Bulidx All right reserved.</p>
+          <p class="vm-footer-desc">
+            Vimana Construction Chemicals — the waterproofing experts. Premium chemicals and expert application, backed
+            by
+            warranty.
+          </p>
+          <div class="vm-socials">
+            <a href="https://www.facebook.com/profile.php?id=61574911589478" class="vm-social-link"
+              aria-label="Facebook"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+                fill="currentColor">
+                <path
+                  d="M22.675 0h-21.35C.595 0 0 .595 0 1.326v21.348C0 23.405.595 24 1.326 24H12.82v-9.294H9.692V11.08h3.128V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24h-1.918c-1.505 0-1.796.716-1.796 1.765v2.307h3.587l-.467 3.626H16.56V24h6.115C23.405 24 24 23.405 24 22.674V1.326C24 .595 23.405 0 22.675 0z" />
+              </svg></a>
+            <a href="https://www.instagram.com/vimana_construction_chemicals/" class="vm-social-link"
+              aria-label="Instagram"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+                fill="currentColor">
+                <path
+                  d="M7.8 2h8.4C19.418 2 22 4.582 22 7.8v8.4c0 3.218-2.582 5.8-5.8 5.8H7.8C4.582 22 2 19.418 2 16.2V7.8C2 4.582 4.582 2 7.8 2zm0 2A3.8 3.8 0 004 7.8v8.4A3.8 3.8 0 007.8 20h8.4a3.8 3.8 0 003.8-3.8V7.8A3.8 3.8 0 0016.2 4H7.8zm8.95 1.5a.95.95 0 110 1.9.95.95 0 010-1.9zM12 7a5 5 0 110 10 5 5 0 010-10zm0 2a3 3 0 100 6 3 3 0 000-6z" />
+              </svg></a>
           </div>
         </div>
 
+        <div class="vm-footer-col">
+          <h4 class="vm-footer-heading">Quick Links</h4>
+          <ul class="vm-footer-nav-list">
+            <li class="vm-footer-nav-item"><a href="/index.html" class="vm-footer-nav-link">Home</a></li>
+            <li class="vm-footer-nav-item"><a href="/page/about.html" class="vm-footer-nav-link">About</a></li>
+            <li class="vm-footer-nav-item"><a href="/page/service.html" class="vm-footer-nav-link">Services</a></li>
+            <li class="vm-footer-nav-item"><a href="/page/product.html" class="vm-footer-nav-link">Product</a></li>
+            <li class="vm-footer-nav-item"><a href="/page/contact.html" class="vm-footer-nav-link">Contact</a></li>
+          </ul>
+        </div>
+        <div class="vm-footer-col">
+          <h4 class="vm-footer-heading">Quick Services</h4>
+          <ul class="vm-footer-nav-list">
+            <li class="vm-footer-nav-item"><a href="/page/Terrace Cementitious.html" class="vm-footer-nav-link">Terrace
+                Cementitious / PUWaterproofing</a></li>
+            <li class="vm-footer-nav-item"><a href="#" class="vm-footer-nav-link">Terrace Elastomeric Coating</a></li>
+            <li class="vm-footer-nav-item"><a href="#" class="vm-footer-nav-link">Bathroom / Wet AreaWaterproofing</a>
+            </li>
+            <li class="vm-footer-nav-item"><a href="#" class="vm-footer-nav-link">Basement Bituminous Coating
+                Waterproofing</a></li>
+            <li class="vm-footer-nav-item"><a href="#" class="vm-footer-nav-link">Internal &amp; External Wall
+                Waterproofing</a></li>
+            <li class="vm-footer-nav-item"><a href="#" class="vm-footer-nav-link">Bathroom Epoxy Grouting</a></li>
+            <li class="vm-footer-nav-item"><a href="#" class="vm-footer-nav-link">Water Tank &amp; Underground Sump
+                Waterproofing</a></li>
+            <li class="vm-footer-nav-item"><a href="#" class="vm-footer-nav-link">Tank Structure Epoxy Coating</a></li>
+            <li class="vm-footer-nav-item"><a href="#" class="vm-footer-nav-link">PU Injection Grouting</a></li>
+            <li class="vm-footer-nav-item"><a href="#" class="vm-footer-nav-link">Concrete Repair &amp; Rehabilitation
+                Services</a></li>
+          </ul>
+        </div>
+
+        <div class="vm-footer-col">
+          <h4 class="vm-footer-heading">Contact</h4>
+          <ul class="vm-contact-list">
+            <li class="vm-contact-item">
+              <i data-lucide="map-pin" class="vm-contact-icon"></i>
+              <span class="vm-contact-text">49, Mudichur Rd, Shanmuga Nagar, Mannivakkam, Tamil Nadu 600048.</span>
+            </li>
+            <li class="vm-contact-item">
+              <i data-lucide="phone" class="vm-contact-icon"></i>
+              <a href="tel:+917845401301" class="vm-contact-link">+91 78454 01301</a>
+            </li>
+            <li class="vm-contact-item">
+              <i data-lucide="mail" class="vm-contact-icon"></i>
+              <a href="mailto:hello@vimana.co" class="vm-contact-link">hello@vimana.co</a>
+            </li>
+          </ul>
+        </div>
       </div>
+
+      <div class="vm-container vm-footer-bottom">
+        <p class="vm-footer-copyright">© <span id="vmYear"></span> Vimana Construction Chemicals. All rights reserved.
+        </p>
+        <div class="vm-footer-bottom-links">
+          <a href="#" class="vm-footer-bottom-link">Privacy</a>
+          <a href="#" class="vm-footer-bottom-link">Terms</a>
+          <a href="#" class="vm-footer-bottom-link">Sitemap</a>
+        </div>
+      </div>
+       </div>
     </footer>
 
+  <!-- Floating actions -->
+  <!-- <a href="#contact" class="side-cta"><i data-lucide="calendar-check"></i> Get Free Inspection</a> -->
+  <div class="fab-stack">
+    <button id="toTop" class="fab light" aria-label="Top"><i data-lucide="arrow-up"></i></button>
+    <a href="tel:+911234567890" class="fab primary pulse" aria-label="Call"><i data-lucide="phone"></i></a>
+    <a href="https://wa.me/917845401301?text=Hi%2C%20I%20saw%20your%20website.%20I%20need%20more%20details%20about%20your%20waterproofing%20services."
+      target="_blank" rel="noopener" class="fab accent" aria-label="WhatsApp"><i data-lucide="message-circle"></i></a>
   </div>
-
-
   <!-- ========================================== -->
   <!-- FLOATING BACK TO TOP BUTTON                -->
   <!-- ========================================== -->
@@ -1001,10 +1124,16 @@
     <span>&uarr;</span>
   </button>
 
-
+  <!--icon cnd link-->
+  <script src="https://cdn.jsdelivr.net/npm/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script>
+    lucide.createIcons();
+  </script>
   <!-- ========================================== -->
   <!-- JAVASCRIPT LOGIC                           -->
   <!-- ========================================== -->
   <script src="/src/js/main.js"></script>
+  <script src="/src/js/nav-footer.js"></script>
 </body>
+
 </html>

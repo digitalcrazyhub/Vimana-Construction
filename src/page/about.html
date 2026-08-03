@@ -6,79 +6,114 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>About Us - BULIDX Industrial & Construction Solutions</title>
   <meta name="description" content="Discover BULIDX's journey, mission, core values, engineering team, and world-class industrial construction solutions.">
-  
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
-  
-  <link rel="stylesheet" href="about.css">
+  <link rel="stylesheet" href="/src/css/about.css">
+  <link rel="stylesheet" href="/src/css/header-footer.css">
 </head>
 <body class="bldx-abt-body">
 
-  <!-- ========================================== -->
-  <!-- 1. TRANSPARENT STICKY HEADER               -->
-  <!-- ========================================== -->
-  <header class="bldx-abt-header" id="bldx-abt-header">
-    <div class="bldx-abt-container bldx-abt-header-inner">
-      
-      <!-- Brand Logo -->
-      <a href="index.html" class="bldx-abt-logo" aria-label="BULIDX Homepage">
-        <div class="bldx-abt-logo-icon">
-          <svg width="34" height="34" viewBox="0 0 36 36" fill="none">
-            <path d="M6 30V6L18 12V30H6Z" fill="#FF5E14"/>
-            <path d="M18 12L30 6V30H18V12Z" fill="#FF8344"/>
-            <path d="M12 18L18 15L24 18V30H12V18Z" fill="#FF5E14" opacity="0.9"/>
-          </svg>
-        </div>
-        <span class="bldx-abt-logo-text">BULIDX</span>
+  <!-- HEADER / NAVBAR -->
+  <header id="vmHeader" class="vm-header">
+    <div class="vm-container vm-nav-wrapper">
+      <a href="index.html" class="vm-logo">
+        <img src="/src/assets/vimana_logo.jpg" alt="Vimana" class="vm-logo-img">
       </a>
-
-      <!-- Main Navigation Menu -->
-      <nav class="bldx-abt-nav" id="bldx-abt-nav-menu" aria-label="Main Navigation">
-        <ul class="bldx-abt-nav-list">
-          <li class="bldx-abt-nav-item">
-            <a href="index.html" class="bldx-abt-nav-link">HOME</a>
-          </li>
-          <li class="bldx-abt-nav-item bldx-abt-has-dropdown">
-            <a href="about.html" class="bldx-abt-nav-link bldx-abt-active">
-              PAGES 
-              <svg class="bldx-abt-dropdown-icon" width="10" height="6" viewBox="0 0 10 6" fill="none"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </a>
-            <ul class="bldx-abt-dropdown-menu">
-              <li><a href="about.html" class="bldx-abt-dropdown-link">About Us</a></li>
-              <li><a href="#team" class="bldx-abt-dropdown-link">Our Leadership</a></li>
-              <li><a href="#process" class="bldx-abt-dropdown-link">Work Process</a></li>
-              <li><a href="#certifications" class="bldx-abt-dropdown-link">Certifications</a></li>
+      <!-- DESKTOP NAV -->
+      <nav class="vm-nav-links">
+        <ul class="nav-item">
+          <li class="nav-links"><a href="/index.html" class="vm-nav-link">Home</a></li>
+          <!-- About Dropdown -->
+          <li class="nav-links vm-dropdown">
+            <a href="/src/page/about.html" class="vm-nav-link">About Us<i data-lucide="chevron-down"
+                class="vm-dropdown-caret"></i></a>
+            <ul class="vm-dropdown-menu">
+              <li><a href="/src/page/team.html">Our Team</a></li>
+              <li><a href="/src/page/awards.html">Our Awards</a></li>
             </ul>
           </li>
-          <li class="bldx-abt-nav-item">
-            <a href="index.html#services" class="bldx-abt-nav-link">SERVICES</a>
+          <li class="nav-links"><a href="/src/page/service.html" class="vm-nav-link">Services</a></li>
+          <!-- Project Dropdown -->
+          <li class="nav-links vm-dropdown">
+            <a href="/src/page/project.html" class="vm-nav-link">Projects<i data-lucide="chevron-down"
+                class="vm-dropdown-caret"></i></a>
+            <ul class="vm-dropdown-menu vm-dropdown-menu--wide">
+              <li><a href="/src/page/Terrace Cementitious.html">Terrace Cementitious / PU Waterproofing</a></li>
+              <li><a href="/src/page/projects/terrace-elastomeric-coating.html">Terrace Elastomeric Coating</a></li>
+              <li><a href="/src/page/projects/bathroom-wet-area-waterproofing.html">Bathroom / Wet Area
+                  Waterproofing</a>
+              </li>
+              <li><a href="/src/page/projects/basement-bituminous-coating-waterproofing.html">Basement Bituminous
+                  Coating
+                  Waterproofing</a></li>
+              <li><a href="/src/page/projects/internal-external-wall-waterproofing.html">Internal &amp; External Wall
+                  Waterproofing</a></li>
+              <li><a href="/src/page/projects/bathroom-epoxy-grouting.html">Bathroom Epoxy Grouting</a></li>
+              <li><a href="/src/page/projects/water-tank-underground-sump-waterproofing.html">Water Tank &amp;
+                  Underground
+                  Sump Waterproofing</a></li>
+              <li><a href="/src/page/projects/tank-structure-epoxy-coating.html">Tank Structure Epoxy Coating</a></li>
+              <li><a href="/src/page/projects/pu-injection-grouting.html">PU Injection Grouting</a></li>
+              <li><a href="/src/page/projects/concrete-repair-rehabilitation.html">Concrete Repair &amp; Rehabilitation
+                  Services</a></li>
+            </ul>
           </li>
-          <li class="bldx-abt-nav-item">
-            <a href="index.html#portfolio" class="bldx-abt-nav-link">PORTFOLIO</a>
-          </li>
-          <li class="bldx-abt-nav-item">
-            <a href="index.html#blog" class="bldx-abt-nav-link">BLOG</a>
-          </li>
-          <li class="bldx-abt-nav-item">
-            <a href="#contact" class="bldx-abt-nav-link">CONTACT US</a>
-          </li>
+          <li class="nav-links"><a href="/src/page/contact.html" class="vm-nav-link">Contact</a></li>
         </ul>
       </nav>
-
-      <!-- Navigation Actions -->
-      <div class="bldx-abt-header-actions">
-        <a href="#contact" class="bldx-abt-btn bldx-abt-btn-orange bldx-abt-ripple">
-          GET A QUOTE <span class="bldx-abt-btn-arrow">&rarr;</span>
-        </a>
-        <button class="bldx-abt-mobile-toggle" id="bldx-abt-mobile-toggle" aria-label="Toggle Mobile Menu">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
+      <div class="vm-nav-right">
+        <a href="tel:+917845401301" class="vm-btn-primary"><i data-lucide="phone"></i><span>+91 78454 01301</span></a>
+        <!-- <a href="/src/page/contact.html" class="vm-btn-primary">
+                  Get Free Inspection
+              </a> -->
       </div>
-
+      <button class="vm-menu-btn" id="vmMenuBtn" aria-label="Toggle Navigation" aria-expanded="false"
+        aria-controls="vmMobileMenu"><i data-lucide="menu"></i>
+      </button>
+    </div>
+    <!-- MOBILE MENU -->
+    <div class="vm-mobile-menu" id="vmMobileMenu">
+      <ul class="nav-item">
+        <li class="nav-links"><a href="/index.html" class="vm-mobile-link">Home</a></li>
+        <!-- About -->
+        <li class="nav-links vm-mobile-dropdown">
+          <button class="vm-mobile-toggle" aria-expanded="false">
+            <a href="/src/page/about.html">About Us</a>
+            <i data-lucide="chevron-down" class="vm-mobile-caret"></i>
+          </button>
+          <ul class="vm-mobile-submenu">
+            <li><a href="/src/page/team.html">Our Team</a></li>
+            <li><a href="/src/page/awards.html">Our Awards</a></li>
+          </ul>
+        </li>
+        <li class="nav-links"><a href="/src/page/service.html" class="vm-mobile-link">Services</a></li>
+        <li class="nav-links"><a href="/src/page/product.html" class="vm-mobile-link">Product</a></li>
+        <!-- Projects -->
+        <li class="nav-links vm-mobile-dropdown">
+          <button class="vm-mobile-toggle" aria-expanded="false"><a href="/src/page/project.html">Projects</a>
+            <i data-lucide="chevron-down" class="vm-mobile-caret"></i>
+          </button>
+          <ul class="vm-mobile-submenu">
+            <li><a href="/src/page/Terrace Cementitious.html">Terrace Cementitious /
+                PUWaterproofing</a></li>
+            <li><a href="/src/page/projects/terrace-elastomeric-coating.html">Terrace Elastomeric Coating</a></li>
+            <li><a href="/src/page/projects/bathroom-wet-area-waterproofing.html">Bathroom / Wet Area Waterproofing</a>
+            </li>
+            <li><a href="/src/page/projects/basement-bituminous-coating-waterproofing.html">Basement Bituminous
+                CoatingWaterproofing</a></li>
+            <li><a href="/src/page/projects/internal-external-wall-waterproofing.html">Internal &amp; External
+                WallWaterproofing</a></li>
+            <li><a href="/src/page/projects/bathroom-epoxy-grouting.html">Bathroom Epoxy Grouting</a></li>
+            <li><a href="/src/page/projects/water-tank-underground-sump-waterproofing.html">Water Tank &amp;
+                UndergroundSump
+                Waterproofing</a></li>
+            <li><a href="/src/page/projects/tank-structure-epoxy-coating.html">Tank Structure Epoxy Coating</a></li>
+            <li><a href="/src/page/projects/pu-injection-grouting.html">PU Injection Grouting</a></li>
+            <li><a href="/src/page/projects/concrete-repair-rehabilitation.html">Concrete Repair &amp;
+                RehabilitationServices</a></li>
+          </ul>
+        </li>
+        <li class="nav-links"><a href="/src/page/contact.html" class="vm-mobile-link">Contact</a></li>
+      </ul>
+      <a href="/src/page/contact.html" class="vm-btn-primary vm-mobile-btn">Get Free Inspection</a>
     </div>
   </header>
 
@@ -100,7 +135,7 @@
       </div>
 
       <h1 class="bldx-abt-hero-title bldx-abt-animate-fade-up" data-delay="100">
-        Pioneering Engineering<br>& Modern Construction
+        About Us
       </h1>
 
       <p class="bldx-abt-hero-desc bldx-abt-animate-fade-up" data-delay="200">
@@ -868,7 +903,12 @@
 
   <!-- BACK TO TOP BUTTON -->
   <button class="bldx-abt-back-top" id="bldx-abt-back-top" aria-label="Back to top">&uarr;</button>
-
-  <script src="about.js"></script>
+ <!--icon cnd link-->
+  <script src="https://cdn.jsdelivr.net/npm/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script>
+    lucide.createIcons();
+  </script>
+  <script src="/src/js/about.js"></script>
+  <script src="/src/js/nav-footer.js"></script>
 </body>
 </html>
