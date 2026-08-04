@@ -12,40 +12,146 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet">
   
-  <link rel="stylesheet" href="services.css">
+  <link rel="stylesheet" href="/src/css/service.css">
+  <link rel="stylesheet" href="/src/css/header-footer.css">
 </head>
 <body class="bldx-srv-body">
-
+<!-- HEADER / NAVBAR -->
+  <header id="vmHeader" class="vm-header">
+    <div class="vm-container vm-nav-wrapper">
+      <a href="index.html" class="vm-logo">
+        <img src="/src/assets/vimana_logo.jpg" alt="Vimana" class="vm-logo-img">
+      </a>
+      <!-- DESKTOP NAV -->
+      <nav class="vm-nav-links">
+        <ul class="nav-item">
+          <li class="nav-links"><a href="/index.html" class="vm-nav-link">Home</a></li>
+          <!-- About Dropdown -->
+          <li class="nav-links vm-dropdown">
+            <a href="/src/page/about.html" class="vm-nav-link">About Us<i data-lucide="chevron-down"
+                class="vm-dropdown-caret"></i></a>
+            <ul class="vm-dropdown-menu">
+              <li><a href="/src/page/team.html">Our Team</a></li>
+              <li><a href="/src/page/awards.html">Our Awards</a></li>
+            </ul>
+          </li>
+          <li class="nav-links"><a href="/src/page/service.html" class="vm-nav-link">Services</a></li>
+          <!-- Project Dropdown -->
+          <li class="nav-links vm-dropdown">
+            <a href="/src/page/project.html" class="vm-nav-link">Projects<i data-lucide="chevron-down"
+                class="vm-dropdown-caret"></i></a>
+            <ul class="vm-dropdown-menu vm-dropdown-menu--wide">
+              <li><a href="/src/page/Terrace Cementitious.html">Terrace Cementitious / PU Waterproofing</a></li>
+              <li><a href="/src/page/projects/terrace-elastomeric-coating.html">Terrace Elastomeric Coating</a></li>
+              <li><a href="/src/page/projects/bathroom-wet-area-waterproofing.html">Bathroom / Wet Area
+                  Waterproofing</a>
+              </li>
+              <li><a href="/src/page/projects/basement-bituminous-coating-waterproofing.html">Basement Bituminous
+                  Coating
+                  Waterproofing</a></li>
+              <li><a href="/src/page/projects/internal-external-wall-waterproofing.html">Internal &amp; External Wall
+                  Waterproofing</a></li>
+              <li><a href="/src/page/projects/bathroom-epoxy-grouting.html">Bathroom Epoxy Grouting</a></li>
+              <li><a href="/src/page/projects/water-tank-underground-sump-waterproofing.html">Water Tank &amp;
+                  Underground
+                  Sump Waterproofing</a></li>
+              <li><a href="/src/page/projects/tank-structure-epoxy-coating.html">Tank Structure Epoxy Coating</a></li>
+              <li><a href="/src/page/projects/pu-injection-grouting.html">PU Injection Grouting</a></li>
+              <li><a href="/src/page/projects/concrete-repair-rehabilitation.html">Concrete Repair &amp; Rehabilitation
+                  Services</a></li>
+            </ul>
+          </li>
+          <li class="nav-links"><a href="/src/page/contact.html" class="vm-nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="vm-nav-right">
+        <a href="tel:+917845401301" class="vm-btn-primary"><i data-lucide="phone"></i><span>+91 78454 01301</span></a>
+        <!-- <a href="/src/page/contact.html" class="vm-btn-primary">
+                  Get Free Inspection
+              </a> -->
+      </div>
+      <button class="vm-menu-btn" id="vmMenuBtn" aria-label="Toggle Navigation" aria-expanded="false"
+        aria-controls="vmMobileMenu"><i data-lucide="menu"></i>
+      </button>
+    </div>
+    <!-- MOBILE MENU -->
+    <div class="vm-mobile-menu" id="vmMobileMenu">
+      <ul class="nav-item">
+        <li class="nav-links"><a href="/index.html" class="vm-mobile-link">Home</a></li>
+        <!-- About -->
+        <li class="nav-links vm-mobile-dropdown">
+          <button class="vm-mobile-toggle" aria-expanded="false">
+            <a href="/src/page/about.html">About Us</a>
+            <i data-lucide="chevron-down" class="vm-mobile-caret"></i>
+          </button>
+          <ul class="vm-mobile-submenu">
+            <li><a href="/src/page/team.html">Our Team</a></li>
+            <li><a href="/src/page/awards.html">Our Awards</a></li>
+          </ul>
+        </li>
+        <li class="nav-links"><a href="/src/page/service.html" class="vm-mobile-link">Services</a></li>
+        <li class="nav-links"><a href="/src/page/product.html" class="vm-mobile-link">Product</a></li>
+        <!-- Projects -->
+        <li class="nav-links vm-mobile-dropdown">
+          <button class="vm-mobile-toggle" aria-expanded="false"><a href="/src/page/project.html">Projects</a>
+            <i data-lucide="chevron-down" class="vm-mobile-caret"></i>
+          </button>
+          <ul class="vm-mobile-submenu">
+            <li><a href="/src/page/Terrace Cementitious.html">Terrace Cementitious /
+                PUWaterproofing</a></li>
+            <li><a href="/src/page/projects/terrace-elastomeric-coating.html">Terrace Elastomeric Coating</a></li>
+            <li><a href="/src/page/projects/bathroom-wet-area-waterproofing.html">Bathroom / Wet Area Waterproofing</a>
+            </li>
+            <li><a href="/src/page/projects/basement-bituminous-coating-waterproofing.html">Basement Bituminous
+                CoatingWaterproofing</a></li>
+            <li><a href="/src/page/projects/internal-external-wall-waterproofing.html">Internal &amp; External
+                WallWaterproofing</a></li>
+            <li><a href="/src/page/projects/bathroom-epoxy-grouting.html">Bathroom Epoxy Grouting</a></li>
+            <li><a href="/src/page/projects/water-tank-underground-sump-waterproofing.html">Water Tank &amp;
+                UndergroundSump
+                Waterproofing</a></li>
+            <li><a href="/src/page/projects/tank-structure-epoxy-coating.html">Tank Structure Epoxy Coating</a></li>
+            <li><a href="/src/page/projects/pu-injection-grouting.html">PU Injection Grouting</a></li>
+            <li><a href="/src/page/projects/concrete-repair-rehabilitation.html">Concrete Repair &amp;
+                RehabilitationServices</a></li>
+          </ul>
+        </li>
+        <li class="nav-links"><a href="/src/page/contact.html" class="vm-mobile-link">Contact</a></li>
+      </ul>
+      <a href="/src/page/contact.html" class="vm-btn-primary vm-mobile-btn">Get Free Inspection</a>
+    </div>
+  </header>
   <!-- ========================================== -->
   <!-- MAIN PAGE CONTENT (NO NAVBAR / NO FOOTER)  -->
   <!-- ========================================== -->
   <main class="bldx-srv-main">
 
-    <!-- --------------------------------------------------
-         1. HERO BANNER
-         -------------------------------------------------- -->
-    <section class="bldx-srv-hero">
-      <div class="bldx-srv-hero-bg-wrap">
-        <img src="C:/Users/digit/.gemini/antigravity/brain/79c3bd79-cf2b-4292-889b-9bd07e58d2e6/hero_worker_1785578330780.jpg" alt="Industrial Construction Services" class="bldx-srv-hero-bg-img">
-        <div class="bldx-srv-hero-overlay"></div>
+     <!-- ========================================== -->
+  <!-- 2. HERO BANNER & BREADCRUMB                -->
+  <!-- ========================================== -->
+  <section class="bldx-abt-hero">
+    <div class="bldx-abt-hero-bg">
+      <img src="/src/assets/hero_worker_1785578330780.jpg" alt="About BULIDX Construction" class="bldx-abt-hero-img">
+      <div class="bldx-abt-hero-overlay"></div>
+    </div>
+    
+    <div class="bldx-abt-container bldx-abt-hero-content">
+      <div class="bldx-abt-breadcrumb bldx-abt-animate-fade-up">
+        <a href="/index.html">Home</a>
+        <span class="bldx-abt-bc-sep">/</span>
+        <span class="bldx-abt-bc-current">About Us</span>
       </div>
 
-      <div class="bldx-srv-container bldx-srv-hero-content">
-        <div class="bldx-srv-breadcrumb bldx-srv-animate-fade-up">
-          <a href="index.html">Home</a>
-          <span class="bldx-srv-bc-sep">/</span>
-          <span class="bldx-srv-bc-current">Services</span>
-        </div>
+      <h1 class="bldx-abt-hero-title bldx-abt-animate-fade-up" data-delay="100">
+        About Us
+      </h1>
 
-        <h1 class="bldx-srv-hero-title bldx-srv-animate-fade-up" data-delay="100">
-          World-Class Industrial &<br>Engineering Services
-        </h1>
+      <p class="bldx-abt-hero-desc bldx-abt-animate-fade-up" data-delay="200">
+        Building sustainable, landmark infrastructure with over 25 years of technical mastery, innovation, and unwavering commitment to excellence across global markets.
+      </p>
+    </div>
+  </section>
 
-        <p class="bldx-srv-hero-desc bldx-srv-animate-fade-up" data-delay="200">
-          From turnkey PEB buildings and bulk material handling to heavy steel fabrication and field erection, we deliver precision-engineered solutions worldwide.
-        </p>
-      </div>
-    </section>
 
 
     <!-- --------------------------------------------------
@@ -71,7 +177,7 @@
           <!-- Overview Card 1 -->
           <div class="bldx-srv-overview-card bldx-srv-animate-fade-up" data-delay="100">
             <div class="bldx-srv-ov-img-wrap">
-              <img src="C:/Users/digit/.gemini/antigravity/brain/79c3bd79-cf2b-4292-889b-9bd07e58d2e6/portfolio_rebar_1785578377716.jpg" alt="Turnkey Industrial Solutions" class="bldx-srv-ov-img">
+              <img src="/src/assets/portfolio_rebar_1785578377716.jpg" alt="Turnkey Industrial Solutions" class="bldx-srv-ov-img">
             </div>
             <div class="bldx-srv-ov-body">
               <div class="bldx-srv-ov-icon">
@@ -86,7 +192,7 @@
           <!-- Overview Card 2 -->
           <div class="bldx-srv-overview-card bldx-srv-animate-fade-up" data-delay="200">
             <div class="bldx-srv-ov-img-wrap">
-              <img src="C:/Users/digit/.gemini/antigravity/brain/79c3bd79-cf2b-4292-889b-9bd07e58d2e6/about_site_1785578360375.jpg" alt="Custom Steel Engineering" class="bldx-srv-ov-img">
+              <img src="/src/assets/about_site_1785578360375.jpg" alt="Custom Steel Engineering" class="bldx-srv-ov-img">
             </div>
             <div class="bldx-srv-ov-body">
               <div class="bldx-srv-ov-icon">
@@ -101,7 +207,7 @@
           <!-- Overview Card 3 -->
           <div class="bldx-srv-overview-card bldx-srv-animate-fade-up" data-delay="300">
             <div class="bldx-srv-ov-img-wrap">
-              <img src="C:/Users/digit/.gemini/antigravity/brain/79c3bd79-cf2b-4292-889b-9bd07e58d2e6/portfolio_concrete_1785578395065.jpg" alt="Field Erection & Commissioning" class="bldx-srv-ov-img">
+              <img src="/src/assets/portfolio_concrete_1785578395065.jpg" alt="Field Erection & Commissioning" class="bldx-srv-ov-img">
             </div>
             <div class="bldx-srv-ov-body">
               <div class="bldx-srv-ov-icon">
@@ -169,7 +275,7 @@
           <!-- Card 3 -->
           <div class="bldx-srv-card bldx-srv-animate-fade-up" data-delay="300">
             <div class="bldx-srv-card-img-wrap bldx-srv-hover-zoom">
-              <img src="C:/Users/digit/.gemini/antigravity/brain/79c3bd79-cf2b-4292-889b-9bd07e58d2e6/portfolio_rebar_1785578377716.jpg" alt="Heavy Structural Fabrication" class="bldx-srv-card-img">
+              <img src="/src/assets/portfolio_rebar_1785578377716.jpg" alt="Heavy Structural Fabrication" class="bldx-srv-card-img">
               <div class="bldx-srv-card-icon">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2F5AA8" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
               </div>
@@ -184,7 +290,7 @@
           <!-- Card 4 -->
           <div class="bldx-srv-card bldx-srv-animate-fade-up" data-delay="400">
             <div class="bldx-srv-card-img-wrap bldx-srv-hover-zoom">
-              <img src="https://images.unsplash.com/photo-1541888946425-d0fbb186a5b3?auto=format&fit=crop&w=600&q=80" alt="PEB Buildings" class="bldx-srv-card-img">
+              <img src="https://media.istockphoto.com/id/1485996637/photo/top-view-team-engineer-building-inspection-use-tablet-computer-and-blueprint-working-at.jpg?s=2048x2048&w=is&k=20&c=uj8876TrVM2VS-P9Cf8wFwK4EPD6YcrRlfSeooGSf4g=" alt="PEB Buildings" class="bldx-srv-card-img">
               <div class="bldx-srv-card-icon">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2F5AA8" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
               </div>
@@ -199,7 +305,7 @@
           <!-- Card 5 -->
           <div class="bldx-srv-card bldx-srv-animate-fade-up" data-delay="100">
             <div class="bldx-srv-card-img-wrap bldx-srv-hover-zoom">
-              <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=600&q=80" alt="Storage Silos" class="bldx-srv-card-img">
+              <img src="https://media.istockphoto.com/id/2117759124/photo/four-construction-workers-having-meeting.webp?s=2048x2048&w=is&k=20&c=0wmnOvdQuheZtM_gEXabIonqEXO6X0AHbIKtT8r2r5I=" alt="Storage Silos" class="bldx-srv-card-img">
               <div class="bldx-srv-card-icon">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2F5AA8" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 5v14c0 1.66-4 3-9 3s-9-1.34-9-3V5"/></svg>
               </div>
@@ -214,7 +320,7 @@
           <!-- Card 6 -->
           <div class="bldx-srv-card bldx-srv-animate-fade-up" data-delay="200">
             <div class="bldx-srv-card-img-wrap bldx-srv-hover-zoom">
-              <img src="C:/Users/digit/.gemini/antigravity/brain/79c3bd79-cf2b-4292-889b-9bd07e58d2e6/portfolio_bridge_1785578411745.jpg" alt="Steel Structures" class="bldx-srv-card-img">
+              <img src="https://cdn.pixabay.com/photo/2021/10/18/17/56/workers-6721726_1280.jpg" alt="Steel Structures" class="bldx-srv-card-img">
               <div class="bldx-srv-card-icon">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2F5AA8" stroke-width="2"><path d="M19 21V5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5m0 0v-5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v5"/></svg>
               </div>
@@ -229,7 +335,7 @@
           <!-- Card 7 -->
           <div class="bldx-srv-card bldx-srv-animate-fade-up" data-delay="300">
             <div class="bldx-srv-card-img-wrap bldx-srv-hover-zoom">
-              <img src="C:/Users/digit/.gemini/antigravity/brain/79c3bd79-cf2b-4292-889b-9bd07e58d2e6/blog_architects_1785578428035.jpg" alt="Engineering Design" class="bldx-srv-card-img">
+              <img src="https://cdn.pixabay.com/photo/2019/02/25/20/13/site-4020496_1280.jpg" alt="Engineering Design" class="bldx-srv-card-img">
               <div class="bldx-srv-card-icon">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2F5AA8" stroke-width="2"><path d="M2 12h20M12 2v20M4.93 4.93l14.14 14.14M4.93 19.07L19.07 4.93"/></svg>
               </div>
@@ -244,7 +350,7 @@
           <!-- Card 8 -->
           <div class="bldx-srv-card bldx-srv-animate-fade-up" data-delay="400">
             <div class="bldx-srv-card-img-wrap bldx-srv-hover-zoom">
-              <img src="C:/Users/digit/.gemini/antigravity/brain/79c3bd79-cf2b-4292-889b-9bd07e58d2e6/why_us_workers_1785578428035.jpg" alt="Installation & Commissioning" class="bldx-srv-card-img">
+              <img src="https://cdn.pixabay.com/photo/2019/02/06/16/32/architect-3979490_1280.jpg" alt="Installation & Commissioning" class="bldx-srv-card-img">
               <div class="bldx-srv-card-icon">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2F5AA8" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
               </div>
@@ -341,7 +447,7 @@
           <!-- Right Image Container -->
           <div class="bldx-srv-why-media bldx-srv-animate-fade-left">
             <div class="bldx-srv-why-img-box bldx-srv-hover-zoom">
-              <img src="C:/Users/digit/.gemini/antigravity/brain/79c3bd79-cf2b-4292-889b-9bd07e58d2e6/hero_worker_1785578330780.jpg" alt="Industrial Engineer Team" class="bldx-srv-why-img">
+              <img src="/src/assets/portfolio_concrete_1785578395065.jpg" alt="Industrial Engineer Team" class="bldx-srv-why-img">
             </div>
             
             <div class="bldx-srv-floating-badge bldx-srv-animate-scale-in">
@@ -354,69 +460,6 @@
 
       </div>
     </section>
-
-
-    <!-- --------------------------------------------------
-         5. SERVICE PROCESS (HORIZONTAL TIMELINE)
-         -------------------------------------------------- -->
-    <section class="bldx-srv-process">
-      <div class="bldx-srv-container">
-        
-        <div class="bldx-srv-section-head bldx-srv-animate-fade-up">
-          <div class="bldx-srv-tag bldx-srv-tag-center">
-            <span class="bldx-srv-tag-line"></span>
-            <span>HOW WE WORK</span>
-            <span class="bldx-srv-tag-line"></span>
-          </div>
-          <h2 class="bldx-srv-section-title bldx-srv-text-center">Our Streamlined Execution Process</h2>
-        </div>
-
-        <div class="bldx-srv-timeline-wrap">
-          <div class="bldx-srv-timeline-line"></div>
-
-          <div class="bldx-srv-timeline-grid">
-            
-            <!-- Step 1 -->
-            <div class="bldx-srv-step-card bldx-srv-animate-fade-up" data-delay="100">
-              <div class="bldx-srv-step-node">Step 01</div>
-              <h3 class="bldx-srv-step-name">Consultation</h3>
-              <p class="bldx-srv-step-desc">Feasibility audit, site assessment, requirement gathering, and preliminary cost layout.</p>
-            </div>
-
-            <!-- Step 2 -->
-            <div class="bldx-srv-step-card bldx-srv-animate-fade-up" data-delay="200">
-              <div class="bldx-srv-step-node">Step 02</div>
-              <h3 class="bldx-srv-step-name">Engineering</h3>
-              <p class="bldx-srv-step-desc">TEKLA 3D structural modeling, FEA stress analysis, and shop drawing sign-off.</p>
-            </div>
-
-            <!-- Step 3 -->
-            <div class="bldx-srv-step-card bldx-srv-animate-fade-up" data-delay="300">
-              <div class="bldx-srv-step-node">Step 03</div>
-              <h3 class="bldx-srv-step-name">Fabrication</h3>
-              <p class="bldx-srv-step-desc">Robotic cutting, assembly welding, and anti-corrosion coating in ISO factory.</p>
-            </div>
-
-            <!-- Step 4 -->
-            <div class="bldx-srv-step-card bldx-srv-animate-fade-up" data-delay="400">
-              <div class="bldx-srv-step-node">Step 04</div>
-              <h3 class="bldx-srv-step-name">Installation</h3>
-              <p class="bldx-srv-step-desc">Site delivery, heavy crane erection, structural alignment, and torque tightening.</p>
-            </div>
-
-            <!-- Step 5 -->
-            <div class="bldx-srv-step-card bldx-srv-animate-fade-up" data-delay="500">
-              <div class="bldx-srv-step-node">Step 05</div>
-              <h3 class="bldx-srv-step-name">Support</h3>
-              <p class="bldx-srv-step-desc">Final load testing, client handover, documentation, and ongoing maintenance support.</p>
-            </div>
-
-          </div>
-        </div>
-
-      </div>
-    </section>
-
 
     <!-- --------------------------------------------------
          6. INDUSTRIES WE SERVE (10 PREMIUM CARDS)
@@ -541,7 +584,7 @@
           <!-- Project 1 -->
           <div class="bldx-srv-proj-card bldx-srv-animate-fade-up" data-delay="100">
             <div class="bldx-srv-proj-img-wrap">
-              <img src="C:/Users/digit/.gemini/antigravity/brain/79c3bd79-cf2b-4292-889b-9bd07e58d2e6/portfolio_rebar_1785578377716.jpg" alt="AUro Villa Structural Project" class="bldx-srv-proj-img">
+              <img src="/src/assets/portfolio_rebar_1785578377716.jpg" alt="AUro Villa Structural Project" class="bldx-srv-proj-img">
               <div class="bldx-srv-proj-overlay">
                 <span class="bldx-srv-proj-zoom">&#x1F50D; View Project Details</span>
               </div>
@@ -559,7 +602,7 @@
           <!-- Project 2 -->
           <div class="bldx-srv-proj-card bldx-srv-animate-fade-up" data-delay="200">
             <div class="bldx-srv-proj-img-wrap">
-              <img src="C:/Users/digit/.gemini/antigravity/brain/79c3bd79-cf2b-4292-889b-9bd07e58d2e6/portfolio_concrete_1785578395065.jpg" alt="Bentila Palace Power Plant" class="bldx-srv-proj-img">
+              <img src="/src/assets/portfolio_concrete_1785578395065.jpg" alt="Bentila Palace Power Plant" class="bldx-srv-proj-img">
               <div class="bldx-srv-proj-overlay">
                 <span class="bldx-srv-proj-zoom">&#x1F50D; View Project Details</span>
               </div>
@@ -577,7 +620,7 @@
           <!-- Project 3 -->
           <div class="bldx-srv-proj-card bldx-srv-animate-fade-up" data-delay="300">
             <div class="bldx-srv-proj-img-wrap">
-              <img src="C:/Users/digit/.gemini/antigravity/brain/79c3bd79-cf2b-4292-889b-9bd07e58d2e6/portfolio_bridge_1785578411745.jpg" alt="Alexa Complex Suspension Structure" class="bldx-srv-proj-img">
+              <img src="/src/assets/portfolio_bridge_1785578411745.jpg" alt="Alexa Complex Suspension Structure" class="bldx-srv-proj-img">
               <div class="bldx-srv-proj-overlay">
                 <span class="bldx-srv-proj-zoom">&#x1F50D; View Project Details</span>
               </div>
@@ -597,182 +640,12 @@
       </div>
     </section>
 
-
-    <!-- --------------------------------------------------
-         8. COMPANY STATISTICS
-         -------------------------------------------------- -->
-    <section class="bldx-srv-stats">
-      <div class="bldx-srv-container">
-        <div class="bldx-srv-stats-grid">
-          
-          <div class="bldx-srv-stat-box bldx-srv-animate-fade-up" data-delay="100">
-            <div class="bldx-srv-stat-num"><span class="bldx-srv-counter" data-target="2500">0</span>+</div>
-            <div class="bldx-srv-stat-lbl">Projects Executed</div>
-          </div>
-
-          <div class="bldx-srv-stat-box bldx-srv-animate-fade-up" data-delay="200">
-            <div class="bldx-srv-stat-num"><span class="bldx-srv-counter" data-target="1800">0</span>+</div>
-            <div class="bldx-srv-stat-lbl">Global Clients</div>
-          </div>
-
-          <div class="bldx-srv-stat-box bldx-srv-animate-fade-up" data-delay="300">
-            <div class="bldx-srv-stat-num"><span class="bldx-srv-counter" data-target="25">0</span>+</div>
-            <div class="bldx-srv-stat-lbl">Years Industry Experience</div>
-          </div>
-
-          <div class="bldx-srv-stat-box bldx-srv-animate-fade-up" data-delay="400">
-            <div class="bldx-srv-stat-num"><span class="bldx-srv-counter" data-target="350">0</span>+</div>
-            <div class="bldx-srv-stat-lbl">Expert Engineers</div>
-          </div>
-
-          <div class="bldx-srv-stat-box bldx-srv-animate-fade-up" data-delay="500">
-            <div class="bldx-srv-stat-num"><span class="bldx-srv-counter" data-target="35">0</span>+</div>
-            <div class="bldx-srv-stat-lbl">Countries Served</div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-
-    <!-- --------------------------------------------------
-         9. CLIENT TESTIMONIALS SLIDER
-         -------------------------------------------------- -->
-    <section class="bldx-srv-testimonials">
-      <div class="bldx-srv-container">
-        
-        <div class="bldx-srv-section-head bldx-srv-animate-fade-up">
-          <div class="bldx-srv-tag bldx-srv-tag-center">
-            <span class="bldx-srv-tag-line"></span>
-            <span>TESTIMONIALS</span>
-            <span class="bldx-srv-tag-line"></span>
-          </div>
-          <h2 class="bldx-srv-section-title bldx-srv-text-center">Hear From Our Industry Partners</h2>
-        </div>
-
-        <div class="bldx-srv-testi-slider-wrap bldx-srv-animate-fade-up">
-          <div class="bldx-srv-testi-track" id="bldx-srv-testi-track">
-            
-            <!-- Slide 1 -->
-            <div class="bldx-srv-testi-card">
-              <div class="bldx-srv-stars">★★★★★</div>
-              <p class="bldx-srv-quote">
-                "BULIDX's material handling conveyor system increased our cement plant's throughput by 35%. Their engineering design and field installation were flawless."
-              </p>
-              <div class="bldx-srv-author">
-                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=80" alt="Arthur Pendelton" class="bldx-srv-author-img">
-                <div>
-                  <h4 class="bldx-srv-author-name">Arthur Pendelton</h4>
-                  <span class="bldx-srv-author-company">VP of Operations, Titan Cement Corp</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- Slide 2 -->
-            <div class="bldx-srv-testi-card">
-              <div class="bldx-srv-stars">★★★★★</div>
-              <p class="bldx-srv-quote">
-                "Their PEB building prefabrication saved us over 8 weeks of site construction time. The TEKLA 3D BIM coordination resulted in zero on-site clashes."
-              </p>
-              <div class="bldx-srv-author">
-                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=120&q=80" alt="Claire Harrison" class="bldx-srv-author-img">
-                <div>
-                  <h4 class="bldx-srv-author-name">Claire Harrison</h4>
-                  <span class="bldx-srv-author-company">Project Director, Apex Global Logistics</span>
-                </div>
-              </div>
-            </div>
-
-          </div>
-
-          <!-- Slider Nav Dots -->
-          <div class="bldx-srv-dots">
-            <button class="bldx-srv-dot bldx-srv-dot-active" aria-label="Slide 1"></button>
-            <button class="bldx-srv-dot" aria-label="Slide 2"></button>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-
-    <!-- --------------------------------------------------
-         10. FAQ ACCORDION
-         -------------------------------------------------- -->
-    <section class="bldx-srv-faq">
-      <div class="bldx-srv-container">
-        
-        <div class="bldx-srv-section-head bldx-srv-animate-fade-up">
-          <div class="bldx-srv-tag bldx-srv-tag-center">
-            <span class="bldx-srv-tag-line"></span>
-            <span>FREQUENT QUESTIONS</span>
-            <span class="bldx-srv-tag-line"></span>
-          </div>
-          <h2 class="bldx-srv-section-title bldx-srv-text-center">Services FAQ</h2>
-        </div>
-
-        <div class="bldx-srv-accordion bldx-srv-animate-fade-up">
-          
-          <div class="bldx-srv-faq-item bldx-srv-faq-open">
-            <button class="bldx-srv-faq-trigger" aria-expanded="true">
-              <span>What is the typical timeline for custom heavy steel fabrication?</span>
-              <span class="bldx-srv-faq-plus">+</span>
-            </button>
-            <div class="bldx-srv-faq-content" style="max-height: 200px;">
-              <p class="bldx-srv-faq-text">
-                Timeline depends on tonnage and structural complexity. Standard 500-ton PEB steel framing typically takes 3 to 4 weeks in our ISO facility, followed by rapid field erection.
-              </p>
-            </div>
-          </div>
-
-          <div class="bldx-srv-faq-item">
-            <button class="bldx-srv-faq-trigger" aria-expanded="false">
-              <span>Can BULIDX handle retrofitting on active industrial sites?</span>
-              <span class="bldx-srv-faq-plus">+</span>
-            </button>
-            <div class="bldx-srv-faq-content">
-              <p class="bldx-srv-faq-text">
-                Yes, our field rigging teams specialize in live-plant retrofits, scheduling crane lifts and conveyor swaps during planned maintenance shutdowns to minimize plant downtime.
-              </p>
-            </div>
-          </div>
-
-          <div class="bldx-srv-faq-item">
-            <button class="bldx-srv-faq-trigger" aria-expanded="false">
-              <span>Are your bulk material conveyors customizable for abrasive minerals?</span>
-              <span class="bldx-srv-faq-plus">+</span>
-            </button>
-            <div class="bldx-srv-faq-content">
-              <p class="bldx-srv-faq-text">
-                Absolutely. We engineer heavy-duty impact beds, ceramic-lined chutes, and abrasion-resistant belt grades specifically tested for mining, iron ore, and clinker transport.
-              </p>
-            </div>
-          </div>
-
-          <div class="bldx-srv-faq-item">
-            <button class="bldx-srv-faq-trigger" aria-expanded="false">
-              <span>What engineering standards do your 3D BIM models follow?</span>
-              <span class="bldx-srv-faq-plus">+</span>
-            </button>
-            <div class="bldx-srv-faq-content">
-              <p class="bldx-srv-faq-text">
-                Our detailing teams comply strictly with AISC, Eurocodes (EN 1993), BS 5950, and ISO structural welding and tolerance specifications.
-              </p>
-            </div>
-          </div>
-
-        </div>
-
-      </div>
-    </section>
-
-
     <!-- --------------------------------------------------
          11. CALL TO ACTION
          -------------------------------------------------- -->
     <section class="bldx-srv-cta" id="cta">
       <div class="bldx-srv-cta-bg-wrap">
-        <img src="C:/Users/digit/.gemini/antigravity/brain/79c3bd79-cf2b-4292-889b-9bd07e58d2e6/hero_worker_1785578330780.jpg" alt="Industrial Project Consultation" class="bldx-srv-cta-bg-img">
+        <img src="/src/assets/hero_worker_1785578330780.jpg" alt="Industrial Project Consultation" class="bldx-srv-cta-bg-img">
         <div class="bldx-srv-cta-overlay"></div>
       </div>
 
@@ -784,7 +657,7 @@
 
         <div class="bldx-srv-cta-btns">
           <button class="bldx-srv-btn bldx-srv-btn-primary bldx-srv-btn-lg bldx-srv-ripple" id="bldx-srv-modal-trigger">
-            REQUEST A QUOTE &rarr;
+            REQUEST A QUOTE <i data-lucide="move-right"></i>
           </button>
           <a href="about.html" class="bldx-srv-btn bldx-srv-btn-outline bldx-srv-btn-lg">
             DISCOVER OUR CAPABILITIES
@@ -832,11 +705,108 @@
       </form>
     </div>
   </div>
+<!-- FOOTER -->
+    <footer class="vm-footer">
+       <div class="bldx-footer-cta-wrapper" id="contact">
+      <div class="bldx-cta-watermark">VIMANA</div>
+      <div class="vm-container vm-footer-grid">
+        <div class="vm-footer-col">
+          <div class="vm-footer-logo">
+            <img src="/src/assets/vimana_logo.jpg" alt="Vimana" class="vm-footer-logo-img" />
+          </div>
+          <p class="vm-footer-desc">
+            Vimana Construction Chemicals — the waterproofing experts. Premium chemicals and expert application, backed
+            by
+            warranty.
+          </p>
+          <div class="vm-socials">
+            <a href="https://www.facebook.com/profile.php?id=61574911589478" class="vm-social-link"
+              aria-label="Facebook"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+                fill="currentColor">
+                <path
+                  d="M22.675 0h-21.35C.595 0 0 .595 0 1.326v21.348C0 23.405.595 24 1.326 24H12.82v-9.294H9.692V11.08h3.128V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24h-1.918c-1.505 0-1.796.716-1.796 1.765v2.307h3.587l-.467 3.626H16.56V24h6.115C23.405 24 24 23.405 24 22.674V1.326C24 .595 23.405 0 22.675 0z" />
+              </svg></a>
+            <a href="https://www.instagram.com/vimana_construction_chemicals/" class="vm-social-link"
+              aria-label="Instagram"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24"
+                fill="currentColor">
+                <path
+                  d="M7.8 2h8.4C19.418 2 22 4.582 22 7.8v8.4c0 3.218-2.582 5.8-5.8 5.8H7.8C4.582 22 2 19.418 2 16.2V7.8C2 4.582 4.582 2 7.8 2zm0 2A3.8 3.8 0 004 7.8v8.4A3.8 3.8 0 007.8 20h8.4a3.8 3.8 0 003.8-3.8V7.8A3.8 3.8 0 0016.2 4H7.8zm8.95 1.5a.95.95 0 110 1.9.95.95 0 010-1.9zM12 7a5 5 0 110 10 5 5 0 010-10zm0 2a3 3 0 100 6 3 3 0 000-6z" />
+              </svg></a>
+          </div>
+        </div>
+
+        <div class="vm-footer-col">
+          <h4 class="vm-footer-heading">Quick Links</h4>
+          <ul class="vm-footer-nav-list">
+            <li class="vm-footer-nav-item"><a href="/index.html" class="vm-footer-nav-link">Home</a></li>
+            <li class="vm-footer-nav-item"><a href="/page/about.html" class="vm-footer-nav-link">About</a></li>
+            <li class="vm-footer-nav-item"><a href="/page/service.html" class="vm-footer-nav-link">Services</a></li>
+            <li class="vm-footer-nav-item"><a href="/page/product.html" class="vm-footer-nav-link">Product</a></li>
+            <li class="vm-footer-nav-item"><a href="/page/contact.html" class="vm-footer-nav-link">Contact</a></li>
+          </ul>
+        </div>
+        <div class="vm-footer-col">
+          <h4 class="vm-footer-heading">Quick Services</h4>
+          <ul class="vm-footer-nav-list">
+            <li class="vm-footer-nav-item"><a href="/page/Terrace Cementitious.html" class="vm-footer-nav-link">Terrace
+                Cementitious / PUWaterproofing</a></li>
+            <li class="vm-footer-nav-item"><a href="#" class="vm-footer-nav-link">Terrace Elastomeric Coating</a></li>
+            <li class="vm-footer-nav-item"><a href="#" class="vm-footer-nav-link">Bathroom / Wet AreaWaterproofing</a>
+            </li>
+            <li class="vm-footer-nav-item"><a href="#" class="vm-footer-nav-link">Basement Bituminous Coating
+                Waterproofing</a></li>
+            <li class="vm-footer-nav-item"><a href="#" class="vm-footer-nav-link">Internal &amp; External Wall
+                Waterproofing</a></li>
+            <li class="vm-footer-nav-item"><a href="#" class="vm-footer-nav-link">Bathroom Epoxy Grouting</a></li>
+            <li class="vm-footer-nav-item"><a href="#" class="vm-footer-nav-link">Water Tank &amp; Underground Sump
+                Waterproofing</a></li>
+            <li class="vm-footer-nav-item"><a href="#" class="vm-footer-nav-link">Tank Structure Epoxy Coating</a></li>
+            <li class="vm-footer-nav-item"><a href="#" class="vm-footer-nav-link">PU Injection Grouting</a></li>
+            <li class="vm-footer-nav-item"><a href="#" class="vm-footer-nav-link">Concrete Repair &amp; Rehabilitation
+                Services</a></li>
+          </ul>
+        </div>
+
+        <div class="vm-footer-col">
+          <h4 class="vm-footer-heading">Contact</h4>
+          <ul class="vm-contact-list">
+            <li class="vm-contact-item">
+              <i data-lucide="map-pin" class="vm-contact-icon"></i>
+              <span class="vm-contact-text">49, Mudichur Rd, Shanmuga Nagar, Mannivakkam, Tamil Nadu 600048.</span>
+            </li>
+            <li class="vm-contact-item">
+              <i data-lucide="phone" class="vm-contact-icon"></i>
+              <a href="tel:+917845401301" class="vm-contact-link">+91 78454 01301</a>
+            </li>
+            <li class="vm-contact-item">
+              <i data-lucide="mail" class="vm-contact-icon"></i>
+              <a href="mailto:hello@vimana.co" class="vm-contact-link">hello@vimana.co</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="vm-container vm-footer-bottom">
+        <p class="vm-footer-copyright">© <span id="vmYear"></span> Vimana Construction Chemicals. All rights reserved.
+        </p>
+        <div class="vm-footer-bottom-links">
+          <a href="#" class="vm-footer-bottom-link">Privacy</a>
+          <a href="#" class="vm-footer-bottom-link">Terms</a>
+          <a href="#" class="vm-footer-bottom-link">Sitemap</a>
+        </div>
+      </div>
+       </div>
+    </footer>
 
 
   <!-- Floating Back To Top Button -->
   <button class="bldx-srv-back-top" id="bldx-srv-back-top" aria-label="Scroll to top">&uarr;</button>
-
-  <script src="services.js"></script>
+<!--icon cnd link-->
+  <script src="https://cdn.jsdelivr.net/npm/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script>
+    lucide.createIcons();
+  </script>
+  <script src="/src/js/service.js"></script>
+  <script src="/src/js/nav-footer.js"></script>
 </body>
 </html>

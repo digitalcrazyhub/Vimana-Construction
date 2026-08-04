@@ -218,86 +218,84 @@ button {
 
 
 /* --------------------------------------------------------------------------
-   3. HERO BANNER
+   2. HERO BANNER
    -------------------------------------------------------------------------- */
-.bldx-srv-hero {
-    position: relative;
-    padding: 10rem 0 6rem 0;
-    background-color: var(--bldx-dark-300);
-    overflow: hidden;
-    color: var(--bldx-text-white);
+.bldx-abt-hero {
+  position: relative;
+  padding: 11rem 0 6rem 0;
+  background-color: var(--bldx-abt-dark-300);
+  overflow: hidden;
+  color: var(--bldx-abt-text-white);
 }
 
-.bldx-srv-hero-bg-wrap {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    z-index: 1;
+.bldx-abt-hero-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
 }
 
-.bldx-srv-hero-bg-img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    animation: bldx-srv-zoom-bg 18s infinite alternate ease-in-out;
+.bldx-abt-hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  animation: bldx-abt-zoom 20s infinite alternate linear;
 }
 
-@keyframes bldx-srv-zoom-bg {
-    0% {
-        transform: scale(1);
-    }
-
-    100% {
-        transform: scale(1.12);
-    }
+@keyframes bldx-abt-zoom {
+  0% { transform: scale(1); }
+  100% { transform: scale(1.12); }
 }
 
-.bldx-srv-hero-overlay {
-    position: absolute;
-    inset: 0;
-    background: var(--bldx-gradient);
+.bldx-abt-hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--bldx-gradient);
 }
 
-.bldx-srv-hero-content {
-    position: relative;
-    z-index: 2;
-    max-width: 840px;
+.bldx-abt-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: var(--bldx-abt-container-max);
 }
 
-.bldx-srv-breadcrumb {
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-    font-size: 0.9rem;
-    font-weight: 600;
-    color: var(--bldx-primary-light);
-    margin-bottom: 1.5rem;
+.bldx-abt-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--bldx-abt-primary);
+  margin-bottom: 1.5rem;
 }
 
-.bldx-srv-bc-sep {
-    color: var(--bldx-text-light);
+.bldx-abt-bc-sep {
+  color: var(--bldx-abt-text-light);
 }
 
-.bldx-srv-bc-current {
-    color: var(--bldx-text-white);
+.bldx-abt-bc-current {
+  color: var(--bldx-abt-text-white);
 }
 
-.bldx-srv-hero-title {
-    font-size: clamp(2.5rem, 5.5vw, 4.5rem);
-    font-weight: 800;
-    line-height: 1.1;
-    margin-bottom: 1.5rem;
-    letter-spacing: -0.03em;
+.bldx-abt-hero-title {
+  font-family: var(--bldx-abt-font-display);
+  font-size: clamp(2.5rem, 5.5vw, 4.5rem);
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 1.5rem;
+  letter-spacing: -0.02em;
 }
 
-.bldx-srv-hero-desc {
-    font-size: 1.1rem;
-    color: rgba(255, 255, 255, 0.85);
-    line-height: 1.7;
+.bldx-abt-hero-desc {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.7;
 }
-
 
 /* --------------------------------------------------------------------------
    4. SERVICES OVERVIEW
@@ -827,7 +825,7 @@ button {
    -------------------------------------------------------------------------- */
 .bldx-srv-stats {
     padding: 5rem 0;
-    background-color: var(--bldx-dark-300);
+    background-color: var(--bldx-dark-200);
     color: var(--bldx-text-white);
 }
 
@@ -841,7 +839,7 @@ button {
 .bldx-srv-stat-num {
     font-size: 3.5rem;
     font-weight: 800;
-    color: var(--bldx-primary-light);
+    color: var(--bldx-primary-white);
     line-height: 1;
     margin-bottom: 0.5rem;
 }

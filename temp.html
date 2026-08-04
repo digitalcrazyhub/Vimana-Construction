@@ -7,205 +7,57 @@
     <link rel="stylesheet" href="temp.css">
 </head>
 <body>
-    <!--
-  =====================================================
-  VM NAVBAR — Premium Waterproofing Company Navigation
-  =====================================================
-  Vanilla HTML5 / CSS3 / JS only. No frameworks.
-  All classes prefixed "vm-", all JS identifiers prefixed "vm".
-  Drop this markup wherever the header should render, then
-  include vm-navbar.css and vm-navbar.js on the page.
--->
+   <section class="vm-hero-banner">
 
-<!-- ================= NAVBAR ROOT ================= -->
-<header class="vm-navbar" id="vmNavbar" data-vm-state="top">
+    <div class="vm-hero-banner__bg">
 
-  <div class="vm-navbar__inner">
+        <img
+            src="/src/assets/hero_worker_1785578330780.jpg"
+            alt="About Vimana Construction Chemicals"
+            class="vm-hero-banner__image"
+            loading="lazy">
 
-    <!-- ============ LOGO (LEFT) ============ -->
-    <a href="/" class="vm-navbar__logo" aria-label="BuildX Waterproofing — Home">
-      <!-- Replace with an <img> tag if a logo file is available -->
-      <span class="vm-navbar__logo-mark">
-        <svg viewBox="0 0 32 32" width="30" height="30" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M16 2C16 2 5 13.5 5 20.5C5 26.85 9.925 30 16 30C22.075 30 27 26.85 27 20.5C27 13.5 16 2 16 2Z" fill="url(#vmLogoGradient)"/>
-          <path d="M11 21C11 24 13.5 25.5 16 25.5" stroke="white" stroke-width="1.6" stroke-linecap="round"/>
-          <defs>
-            <linearGradient id="vmLogoGradient" x1="5" y1="2" x2="27" y2="30" gradientUnits="userSpaceOnUse">
-              <stop stop-color="#2F5AA8"/>
-              <stop offset="0.55" stop-color="#3F6BC0"/>
-              <stop offset="1" stop-color="#18A85B"/>
-            </linearGradient>
-          </defs>
-        </svg>
-      </span>
-      <span class="vm-navbar__logo-text">BuildX<span class="vm-navbar__logo-accent">Waterproofing</span></span>
-    </a>
-
-    <!-- ============ DESKTOP MENU (CENTER) ============ -->
-    <nav class="vm-navbar__menu" aria-label="Primary">
-      <ul class="vm-menu">
-
-        <li class="vm-menu__item">
-          <a href="/" class="vm-menu__link" data-vm-link="/">Home</a>
-        </li>
-
-        <li class="vm-menu__item vm-menu__item--dropdown">
-          <button class="vm-menu__link vm-menu__link--trigger" data-vm-link="/about" aria-haspopup="true" aria-expanded="false">
-            About Us
-            <svg class="vm-menu__caret" width="10" height="6" viewBox="0 0 10 6" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </button>
-          <div class="vm-dropdown">
-            <ul class="vm-dropdown__list">
-              <li><a href="/about/our-team" class="vm-dropdown__link" data-vm-link="/about/our-team">Our Team</a></li>
-              <li><a href="/about/our-awards" class="vm-dropdown__link" data-vm-link="/about/our-awards">Our Awards</a></li>
-            </ul>
-          </div>
-        </li>
-
-        <li class="vm-menu__item">
-          <a href="/services" class="vm-menu__link" data-vm-link="/services">Services</a>
-        </li>
-
-        <li class="vm-menu__item">
-          <a href="/products" class="vm-menu__link" data-vm-link="/products">Products</a>
-        </li>
-
-        <li class="vm-menu__item vm-menu__item--dropdown">
-          <button class="vm-menu__link vm-menu__link--trigger" data-vm-link="/projects" aria-haspopup="true" aria-expanded="false">
-            Projects
-            <svg class="vm-menu__caret" width="10" height="6" viewBox="0 0 10 6" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </button>
-          <div class="vm-dropdown vm-dropdown--wide">
-            <ul class="vm-dropdown__list vm-dropdown__list--grid">
-              <li><a href="/projects/terrace-cementitious-pu-waterproofing" class="vm-dropdown__link" data-vm-link="/projects/terrace-cementitious-pu-waterproofing">Terrace Cementitious / PU Waterproofing</a></li>
-              <li><a href="/projects/terrace-elastomeric-coating" class="vm-dropdown__link" data-vm-link="/projects/terrace-elastomeric-coating">Terrace Elastomeric Coating</a></li>
-              <li><a href="/projects/bathroom-wet-area-waterproofing" class="vm-dropdown__link" data-vm-link="/projects/bathroom-wet-area-waterproofing">Bathroom / Wet Area Waterproofing</a></li>
-              <li><a href="/projects/basement-bituminous-coating-waterproofing" class="vm-dropdown__link" data-vm-link="/projects/basement-bituminous-coating-waterproofing">Basement Bituminous Coating Waterproofing</a></li>
-              <li><a href="/projects/internal-external-wall-waterproofing" class="vm-dropdown__link" data-vm-link="/projects/internal-external-wall-waterproofing">Internal &amp; External Wall Waterproofing</a></li>
-              <li><a href="/projects/bathroom-epoxy-grouting" class="vm-dropdown__link" data-vm-link="/projects/bathroom-epoxy-grouting">Bathroom Epoxy Grouting</a></li>
-              <li><a href="/projects/water-tank-underground-sump-waterproofing" class="vm-dropdown__link" data-vm-link="/projects/water-tank-underground-sump-waterproofing">Water Tank &amp; Underground Sump Waterproofing</a></li>
-              <li><a href="/projects/tank-structure-epoxy-coating" class="vm-dropdown__link" data-vm-link="/projects/tank-structure-epoxy-coating">Tank Structure Epoxy Coating</a></li>
-              <li><a href="/projects/pu-injection-grouting" class="vm-dropdown__link" data-vm-link="/projects/pu-injection-grouting">PU Injection Grouting</a></li>
-              <li><a href="/projects/concrete-repair-rehabilitation-services" class="vm-dropdown__link" data-vm-link="/projects/concrete-repair-rehabilitation-services">Concrete Repair &amp; Rehabilitation Services</a></li>
-            </ul>
-          </div>
-        </li>
-
-        <li class="vm-menu__item">
-          <a href="/contact" class="vm-menu__link" data-vm-link="/contact">Contact</a>
-        </li>
-
-      </ul>
-    </nav>
-
-    <!-- ============ RIGHT SIDE ACTIONS ============ -->
-    <div class="vm-navbar__actions">
-
-      <a href="tel:+911234567890" class="vm-btn vm-btn--phone" aria-label="Call us">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M6.6 10.8C7.9 13.3 9.9 15.3 12.4 16.6L14.3 14.7C14.6 14.4 15 14.3 15.4 14.4C16.6 14.8 17.9 15 19.2 15C19.9 15 20.4 15.5 20.4 16.2V19.6C20.4 20.3 19.9 20.8 19.2 20.8C10.3 20.8 3.2 13.7 3.2 4.8C3.2 4.1 3.7 3.6 4.4 3.6H7.8C8.5 3.6 9 4.1 9 4.8C9 6.1 9.2 7.4 9.6 8.6C9.7 9 9.6 9.4 9.3 9.7L6.6 10.8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
-        </svg>
-        <span class="vm-btn__label">+91 12345 67890</span>
-      </a>
-
-      <a href="/free-inspection" class="vm-btn vm-btn--cta">
-        <span class="vm-btn__ripple-layer"></span>
-        <span class="vm-btn__label">Get Free Inspection</span>
-      </a>
-
-      <!-- ============ HAMBURGER (MOBILE) ============ -->
-      <button class="vm-hamburger" id="vmHamburger" aria-label="Open menu" aria-expanded="false" aria-controls="vmMobileMenu">
-        <span class="vm-hamburger__line vm-hamburger__line--top"></span>
-        <span class="vm-hamburger__line vm-hamburger__line--mid"></span>
-        <span class="vm-hamburger__line vm-hamburger__line--bottom"></span>
-      </button>
+        <div class="vm-hero-banner__overlay"></div>
 
     </div>
 
-  </div>
+    <div class="vm-container">
 
-  <!-- ============ MOBILE FULLSCREEN MENU ============ -->
-  <div class="vm-mobile-menu" id="vmMobileMenu" aria-hidden="true">
-    <div class="vm-mobile-menu__overlay" id="vmMobileOverlay"></div>
+        <div class="vm-hero-banner__content">
 
-    <nav class="vm-mobile-menu__panel" aria-label="Mobile primary">
-      <ul class="vm-mobile-list">
+            <nav class="vm-hero-banner__breadcrumb" aria-label="Breadcrumb">
 
-        <li class="vm-mobile-list__item">
-          <a href="/" class="vm-mobile-list__link" data-vm-link="/">Home</a>
-        </li>
+                <a href="/index.html">
+                    Home
+                </a>
 
-        <li class="vm-mobile-list__item vm-mobile-list__item--accordion">
-          <button class="vm-mobile-list__trigger" data-vm-link="/about" aria-expanded="false">
-            About Us
-            <svg class="vm-mobile-list__caret" width="12" height="8" viewBox="0 0 12 8" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </button>
-          <div class="vm-mobile-accordion">
-            <ul class="vm-mobile-accordion__list">
-              <li><a href="/about/our-team" class="vm-mobile-accordion__link" data-vm-link="/about/our-team">Our Team</a></li>
-              <li><a href="/about/our-awards" class="vm-mobile-accordion__link" data-vm-link="/about/our-awards">Our Awards</a></li>
-            </ul>
-          </div>
-        </li>
+                <span class="vm-hero-banner__separator">/</span>
 
-        <li class="vm-mobile-list__item">
-          <a href="/services" class="vm-mobile-list__link" data-vm-link="/services">Services</a>
-        </li>
+                <span class="vm-hero-banner__current">
+                    About Us
+                </span>
 
-        <li class="vm-mobile-list__item">
-          <a href="/products" class="vm-mobile-list__link" data-vm-link="/products">Products</a>
-        </li>
+            </nav>
 
-        <li class="vm-mobile-list__item vm-mobile-list__item--accordion">
-          <button class="vm-mobile-list__trigger" data-vm-link="/projects" aria-expanded="false">
-            Projects
-            <svg class="vm-mobile-list__caret" width="12" height="8" viewBox="0 0 12 8" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M1 1.5L6 6.5L11 1.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </button>
-          <div class="vm-mobile-accordion">
-            <ul class="vm-mobile-accordion__list">
-              <li><a href="/projects/terrace-cementitious-pu-waterproofing" class="vm-mobile-accordion__link" data-vm-link="/projects/terrace-cementitious-pu-waterproofing">Terrace Cementitious / PU Waterproofing</a></li>
-              <li><a href="/projects/terrace-elastomeric-coating" class="vm-mobile-accordion__link" data-vm-link="/projects/terrace-elastomeric-coating">Terrace Elastomeric Coating</a></li>
-              <li><a href="/projects/bathroom-wet-area-waterproofing" class="vm-mobile-accordion__link" data-vm-link="/projects/bathroom-wet-area-waterproofing">Bathroom / Wet Area Waterproofing</a></li>
-              <li><a href="/projects/basement-bituminous-coating-waterproofing" class="vm-mobile-accordion__link" data-vm-link="/projects/basement-bituminous-coating-waterproofing">Basement Bituminous Coating Waterproofing</a></li>
-              <li><a href="/projects/internal-external-wall-waterproofing" class="vm-mobile-accordion__link" data-vm-link="/projects/internal-external-wall-waterproofing">Internal &amp; External Wall Waterproofing</a></li>
-              <li><a href="/projects/bathroom-epoxy-grouting" class="vm-mobile-accordion__link" data-vm-link="/projects/bathroom-epoxy-grouting">Bathroom Epoxy Grouting</a></li>
-              <li><a href="/projects/water-tank-underground-sump-waterproofing" class="vm-mobile-accordion__link" data-vm-link="/projects/water-tank-underground-sump-waterproofing">Water Tank &amp; Underground Sump Waterproofing</a></li>
-              <li><a href="/projects/tank-structure-epoxy-coating" class="vm-mobile-accordion__link" data-vm-link="/projects/tank-structure-epoxy-coating">Tank Structure Epoxy Coating</a></li>
-              <li><a href="/projects/pu-injection-grouting" class="vm-mobile-accordion__link" data-vm-link="/projects/pu-injection-grouting">PU Injection Grouting</a></li>
-              <li><a href="/projects/concrete-repair-rehabilitation-services" class="vm-mobile-accordion__link" data-vm-link="/projects/concrete-repair-rehabilitation-services">Concrete Repair &amp; Rehabilitation Services</a></li>
-            </ul>
-          </div>
-        </li>
+            <h1 class="vm-hero-banner__title">
 
-        <li class="vm-mobile-list__item">
-          <a href="/contact" class="vm-mobile-list__link" data-vm-link="/contact">Contact</a>
-        </li>
+                About Us
 
-      </ul>
+            </h1>
 
-      <div class="vm-mobile-menu__actions">
-        <a href="tel:+911234567890" class="vm-btn vm-btn--phone vm-btn--phone-mobile">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M6.6 10.8C7.9 13.3 9.9 15.3 12.4 16.6L14.3 14.7C14.6 14.4 15 14.3 15.4 14.4C16.6 14.8 17.9 15 19.2 15C19.9 15 20.4 15.5 20.4 16.2V19.6C20.4 20.3 19.9 20.8 19.2 20.8C10.3 20.8 3.2 13.7 3.2 4.8C3.2 4.1 3.7 3.6 4.4 3.6H7.8C8.5 3.6 9 4.1 9 4.8C9 6.1 9.2 7.4 9.6 8.6C9.7 9 9.6 9.4 9.3 9.7L6.6 10.8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
-          </svg>
-          <span class="vm-btn__label">+91 12345 67890</span>
-        </a>
-        <a href="/free-inspection" class="vm-btn vm-btn--cta vm-btn--cta-mobile">
-          <span class="vm-btn__ripple-layer"></span>
-          <span class="vm-btn__label">Get Free Inspection</span>
-        </a>
-      </div>
-    </nav>
-  </div>
-</header>
-<script src="temp.js"></script>
+            <p class="vm-hero-banner__description">
+
+                Building sustainable, landmark infrastructure with over
+                25 years of technical mastery, innovation and commitment
+                to excellence.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
 </body>
 </html>
