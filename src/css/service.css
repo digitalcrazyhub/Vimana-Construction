@@ -215,86 +215,192 @@ button {
 .bldx-srv-btn-block {
     width: 100%;
 }
+/* =====================================================
+   HERO SECTION
+===================================================== */
 
-
-/* --------------------------------------------------------------------------
-   2. HERO BANNER
-   -------------------------------------------------------------------------- */
-.bldx-abt-hero {
-  position: relative;
-  padding: 11rem 0 6rem 0;
-  background-color: var(--bldx-abt-dark-300);
-  overflow: hidden;
-  color: var(--bldx-abt-text-white);
+.pitabt-container{
+    width:100%;
+    max-width:1200px;
+    margin:auto;
+    padding:0 20px;
+    font-family:"Plus Jakarta Sans","Manrope",sans-serif;
+    box-sizing:border-box;
 }
 
-.bldx-abt-hero-bg {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  z-index: 1;
+.pitabt-hero-section{
+    position:relative;
+    display:flex;
+    align-items:center;
+    min-height:60vh;
+    padding:120px 0 90px;
+    overflow:hidden;
+    color:#fff;
 }
 
-.bldx-abt-hero-img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  animation: bldx-abt-zoom 20s infinite alternate linear;
+.pitabt-hero-bg{
+    position:absolute;
+    inset:0;
+    background:url("/src/assets/about_site_1785578360375.jpg") center center/cover no-repeat;
+    animation:pitabtZoom 20s ease-in-out infinite alternate;
+    transform:scale(1.05);
 }
 
-@keyframes bldx-abt-zoom {
-  0% { transform: scale(1); }
-  100% { transform: scale(1.12); }
+@keyframes pitabtZoom{
+
+    from{
+        transform:scale(1.05);
+    }
+    to{
+        transform:scale(1.15);
+    }
 }
 
-.bldx-abt-hero-overlay {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: var(--bldx-gradient);
+.pitabt-hero-overlay{
+    position:absolute;
+    inset:0;
+    background:
+    radial-gradient(circle at 20% 20%,rgba(37,90,168,.45),transparent 45%),
+    radial-gradient(circle at 80% 70%,rgba(17,148,83,.35),transparent 45%),
+    linear-gradient(180deg,
+    rgba(5,16,34,.58),
+    rgba(5,16,34,.82));
 }
 
-.bldx-abt-hero-content {
-  position: relative;
-  z-index: 2;
-  max-width: var(--bldx-abt-container-max);
+.pitabt-hero-content{
+    position:relative;
+    z-index:2;
 }
 
-.bldx-abt-breadcrumb {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  font-size: 0.9rem;
-  font-weight: 600;
-  color: var(--bldx-abt-primary);
-  margin-bottom: 1.5rem;
+.pitabt-breadcrumb{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    padding:10px 18px;
+    border-radius:50px;
+    background:rgba(255,255,255,.12);
+    border:1px solid rgba(255,255,255,.2);
+    backdrop-filter:blur(10px);
+    margin-bottom:25px;
+    font-size:15px;
 }
 
-.bldx-abt-bc-sep {
-  color: var(--bldx-abt-text-light);
+.pitabt-breadcrumb a{
+    color:#fff;
+    text-decoration:none;
+    opacity:.85;
+    transition:.3s;
 }
 
-.bldx-abt-bc-current {
-  color: var(--bldx-abt-text-white);
+.pitabt-breadcrumb a:hover{
+    opacity:1;
 }
 
-.bldx-abt-hero-title {
-  font-family: var(--bldx-abt-font-display);
-  font-size: clamp(2.5rem, 5.5vw, 4.5rem);
-  font-weight: 800;
-  line-height: 1.1;
-  margin-bottom: 1.5rem;
-  letter-spacing: -0.02em;
+.pitabt-divider{
+    opacity:.5;
 }
 
-.bldx-abt-hero-desc {
-  font-size: 1.1rem;
-  color: rgba(255, 255, 255, 0.8);
-  line-height: 1.7;
+.pitabt-title{
+    margin:0;
+    font-size:clamp(40px,6vw,72px);
+    font-weight:800;
+    line-height:1.05;
+    letter-spacing:-1px;
+}
+
+.pitabt-description{
+    margin-top:20px;
+    max-width:700px;
+    font-size:clamp(16px,2vw,22px);
+    line-height:1.7;
+    opacity:.92;
+}
+
+/* =====================================
+Large Desktop
+===================================== */
+
+@media (min-width:1400px){
+    .pitabt-container{
+        max-width:1320px;
+    }
+}
+
+/* =====================================
+Laptop
+===================================== */
+
+@media (max-width:1199px){
+    .pitabt-container{
+        max-width:100%;
+        padding:0 30px;
+    }
+}
+
+/* =====================================
+Tablet
+===================================== */
+
+@media (max-width:991px){
+    .pitabt-hero-section{
+        min-height:55vh;
+        padding:110px 0 70px;
+    }
+
+    .pitabt-description{
+        max-width:100%;
+    }
+}
+
+/* =====================================
+Mobile
+===================================== */
+
+@media (max-width:767px){
+    .pitabt-container{
+        padding:0 20px;
+    }
+
+    .pitabt-hero-section{
+        min-height:500px;
+        text-align:center;
+        justify-content:center;
+        padding:120px 0 70px;
+    }
+
+    .pitabt-breadcrumb{
+        justify-content:center;
+        flex-wrap:wrap;
+        font-size:14px;
+    }
+
+    .pitabt-title{
+        font-size:42px;
+    }
+
+    .pitabt-description{
+        font-size:16px;
+        line-height:1.7;
+    }
+
+}
+
+/* =====================================
+Small Mobile
+===================================== */
+
+@media (max-width:480px){
+    .pitabt-container{
+        padding:0 16px;
+    }
+
+    .pitabt-title{
+        font-size:36px;
+    }
+
+    .pitabt-description{
+        font-size:15px;
+    }
 }
 
 /* --------------------------------------------------------------------------
@@ -477,6 +583,9 @@ button {
 
 .bldx-srv-arrow {
     transition: transform var(--bldx-transition-fast);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .bldx-srv-read-more:hover .bldx-srv-arrow {
