@@ -1,0 +1,947 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+/* ============================================================
+   ROOT VARIABLES (Do Not Change)
+   ============================================================ */
+:root {
+    --vm-primary: #2F5AA8;
+    --vm-primary-glow: #4C7BD1;
+    --vm-accent: #18A85B;
+    --vm-accent-glow: #2CC873;
+    --vm-charcoal: #1A2238;
+    --vm-charcoal-soft: #3C4666;
+    --vm-muted: #6B7391;
+    --vm-border: #E5E9F2;
+    --vm-bg: #ffffff;
+    --vm-soft: #F4F7FB;
+    --vm-radius: 1rem;
+    --vm-gradient-brand: linear-gradient(135deg, #2F5AA8 0%, #3F6BC0 45%, #18A85B 100%);
+    --vm-gradient-cta: linear-gradient(135deg, #1E3A78 0%, #2F5AA8 50%, #18A85B 100%);
+    --vm-shadow-card: 0 8px 30px -12px rgba(26, 34, 56, .12);
+    --vm-shadow-card-hover: 0 24px 60px -20px rgba(26, 34, 56, .22);
+    --vm-shadow-elegant: 0 20px 60px -20px rgba(47, 90, 168, .35);
+    --vm-shadow-glow: 0 0 60px rgba(76, 123, 209, .45);
+    --vm-shadow-accent: 0 20px 50px -20px rgba(24, 168, 91, .45);
+    --vm-family: "Plus Jakarta Sans", "Manrope", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    --vm-gradient: radial-gradient(circle at 20% 20%,rgba(37,90,168,.45),transparent 45%),
+    radial-gradient(circle at 80% 70%,rgba(17,148,83,.35),transparent 45%),
+    linear-gradient(180deg,
+    rgba(5,16,34,.58),
+    rgba(5,16,34,.82));
+}
+
+/* ============================================================
+   GLOBAL RESET & BASE
+   ============================================================ */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--vm-family);
+    background-color: var(--vm-bg);
+    color: var(--vm-charcoal);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+.vm-policy-main {
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+/* ============================================================
+   ANIMATIONS
+   ============================================================ */
+@keyframes vmFadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes vmFloat {
+    0% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-20px) rotate(2deg); }
+    100% { transform: translateY(0px) rotate(0deg); }
+}
+
+@keyframes vmGridMove {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(50px); }
+}
+
+/* Utility for Intersection Observer */
+.vm-policy-reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.vm-policy-reveal.vm-is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ============================================================
+   SECTION 1 - HERO
+   ============================================================ */
+.vm-policy-hero {
+    position: relative;
+    background-color: var(--vm-charcoal);
+    background-image: var(--vm-gradient);
+    color: var(--vm-bg);
+    padding: 12rem 5% 6rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+.vm-policy-hero-grid {
+    position: absolute;
+    inset: -50px;
+    background-image: 
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    background-size: 50px 50px;
+    z-index: 1;
+    animation: vmGridMove 20s linear infinite;
+}
+
+.vm-policy-hero-orb {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px);
+    z-index: 1;
+    animation: vmFloat 10s ease-in-out infinite;
+}
+.vm-policy-hero-orb--blue {
+    width: 300px;
+    height: 300px;
+    background: var(--vm-primary-glow);
+    top: -100px;
+    left: -50px;
+    opacity: 0.3;
+}
+.vm-policy-hero-orb--green {
+    width: 250px;
+    height: 250px;
+    background: var(--vm-accent-glow);
+    bottom: -100px;
+    right: -50px;
+    opacity: 0.25;
+    animation-delay: -5s;
+}
+
+.vm-policy-hero-icon-wrap {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+    color: rgba(255, 255, 255, 0.02);
+}
+.vm-policy-hero-bg-icon {
+    width: 400px;
+    height: auto;
+}
+
+.vm-policy-hero-inner {
+    position: relative;
+    z-index: 2;
+    max-width: 900px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    animation: vmFadeUp 1s ease-out forwards;
+}
+
+
+.vm-policy-hero-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 0.5rem 1rem;
+    border-radius: 2rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+}
+
+.vm-policy-hero-heading {
+    font-size: 3.5rem;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+    letter-spacing: -0.03em;
+}
+.vm-policy-hero-heading-accent {
+    background: linear-gradient(135deg, #fff, rgba(255, 255, 255, 0.7));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.vm-policy-hero-sub {
+    font-size: 1.25rem;
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: 3rem;
+    max-width: 600px;
+}
+
+.vm-policy-hero-meta-card {
+    background: rgba(26, 34, 56, 0.4);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: var(--vm-radius);
+    padding: 1.5rem 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    width: 100%;
+    max-width: 800px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.vm-policy-hero-meta-item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+    text-align: left;
+}
+.vm-policy-hero-meta-label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: rgba(255, 255, 255, 0.6);
+    font-weight: 600;
+}
+.vm-policy-hero-meta-value {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--vm-bg);
+}
+.vm-policy-hero-meta-divider {
+    width: 1px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+
+/* ============================================================
+   PAGE BODY WRAPPER
+   ============================================================ */
+.vm-policy-page-body {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 5%;
+    display: flex;
+    flex-direction: column;
+    gap: 5rem;
+}
+
+/* ============================================================
+   SECTION 2 - INTRO CARD
+   ============================================================ */
+.vm-policy-intro-card {
+    background: var(--vm-bg);
+    border: 1px solid var(--vm-border);
+    border-radius: var(--vm-radius);
+    padding: 3rem;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 3rem;
+    align-items: center;
+    box-shadow: var(--vm-shadow-card);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+.vm-policy-intro-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; width: 4px; height: 100%;
+    background: var(--vm-gradient-brand);
+}
+.vm-policy-intro-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--vm-shadow-card-hover);
+}
+
+.vm-policy-intro-logo-wrap {
+    background: var(--vm-soft);
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+    position: relative;
+}
+.vm-policy-intro-logo-placeholder {
+    width: 100%;
+    height: 100%;
+    background: var(--vm-gradient-brand);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--vm-shadow-accent);
+}
+.vm-policy-intro-logo-svg {
+    width: 70%;
+    height: auto;
+}
+
+.vm-policy-intro-info {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.vm-policy-intro-company-name {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--vm-charcoal);
+    line-height: 1.2;
+}
+.vm-policy-intro-tagline {
+    font-size: 1.125rem;
+    color: var(--vm-primary);
+    font-weight: 600;
+}
+
+.vm-policy-intro-address {
+    font-style: normal;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    color: var(--vm-charcoal-soft);
+    margin-top: 0.5rem;
+}
+.vm-policy-intro-address-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    line-height: 1.5;
+}
+.vm-policy-intro-address-icon {
+    color: var(--vm-primary);
+    margin-top: 0.25rem;
+    flex-shrink: 0;
+}
+.vm-policy-intro-contact-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-top: 0.5rem;
+}
+.vm-policy-intro-contact-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 600;
+    color: var(--vm-charcoal);
+    transition: color 0.3s ease;
+}
+.vm-policy-intro-contact-link svg {
+    color: var(--vm-primary);
+}
+.vm-policy-intro-contact-link:hover {
+    color: var(--vm-primary);
+}
+
+.vm-policy-social-row {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+.vm-policy-social-link {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--vm-soft);
+    color: var(--vm-charcoal-soft);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+.vm-policy-social-link:hover {
+    background: var(--vm-primary);
+    color: var(--vm-bg);
+    transform: translateY(-3px);
+}
+.vm-policy-social-icon {
+    width: 18px;
+    height: 18px;
+}
+
+/* ============================================================
+   SECTION 3 - POLICY CARDS
+   ============================================================ */
+.vm-policy-sections-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+.vm-policy-section-card {
+    background: var(--vm-bg);
+    border: 1px solid var(--vm-border);
+    border-radius: var(--vm-radius);
+    padding: 3rem;
+    position: relative;
+    overflow: hidden;
+    box-shadow: var(--vm-shadow-card);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    z-index: 1;
+}
+.vm-policy-section-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--vm-shadow-card-hover);
+}
+
+.vm-policy-section-number {
+    position: absolute;
+    top: -20px;
+    right: -10px;
+    font-size: 10rem;
+    font-weight: 800;
+    line-height: 1;
+    color: transparent;
+    -webkit-text-stroke: 2px var(--vm-soft);
+    z-index: -1;
+    user-select: none;
+}
+
+.vm-policy-section-title {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--vm-charcoal);
+    margin-bottom: 1.5rem;
+    display: inline-block;
+    position: relative;
+}
+.vm-policy-section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -8px; left: 0;
+    width: 40px; height: 3px;
+    background: var(--vm-gradient-brand);
+    border-radius: 2px;
+}
+
+.vm-policy-section-content {
+    color: var(--vm-charcoal-soft);
+    font-size: 1.0625rem;
+}
+.vm-policy-section-content p {
+    margin-bottom: 1.25rem;
+}
+.vm-policy-section-content p:last-child {
+    margin-bottom: 0;
+}
+.vm-policy-section-content strong {
+    color: var(--vm-charcoal);
+    font-weight: 700;
+}
+
+.vm-policy-list {
+    margin: 1.5rem 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.vm-policy-list li {
+    position: relative;
+    padding-left: 2rem;
+}
+.vm-policy-list li::before {
+    content: '';
+    position: absolute;
+    left: 0; top: 8px;
+    width: 8px; height: 8px;
+    background: var(--vm-accent);
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgba(24, 168, 91, 0.4);
+}
+
+/* ============================================================
+   SECTION 4 - INFORMATION TABLE
+   ============================================================ */
+.vm-policy-table-section {
+    background: var(--vm-bg);
+    border: 1px solid var(--vm-border);
+    border-radius: var(--vm-radius);
+    padding: 3rem;
+    box-shadow: var(--vm-shadow-card);
+}
+
+.vm-policy-table-header {
+    text-align: center;
+    margin-bottom: 3rem;
+    max-width: 700px;
+    margin-inline: auto;
+}
+.vm-policy-table-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--vm-primary);
+    font-weight: 700;
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 1rem;
+}
+.vm-policy-table-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--vm-charcoal);
+    margin-bottom: 1rem;
+    line-height: 1.2;
+}
+.vm-policy-table-sub {
+    color: var(--vm-muted);
+    font-size: 1.125rem;
+}
+
+.vm-policy-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 0.75rem;
+    border: 1px solid var(--vm-border);
+}
+
+.vm-policy-table {
+    width: 100%;
+    min-width: 800px;
+    border-collapse: collapse;
+    text-align: left;
+}
+.vm-policy-table-caption {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
+
+.vm-policy-table-head {
+    background: var(--vm-soft);
+}
+.vm-policy-table-th {
+    padding: 1.25rem 1.5rem;
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: var(--vm-charcoal);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-bottom: 1px solid var(--vm-border);
+}
+
+.vm-policy-table-row {
+    transition: background-color 0.2s ease;
+}
+.vm-policy-table-row:hover {
+    background-color: var(--vm-soft);
+}
+.vm-policy-table-row:not(:last-child) {
+    border-bottom: 1px solid var(--vm-border);
+}
+
+.vm-policy-table-td {
+    padding: 1.25rem 1.5rem;
+    font-size: 1rem;
+    color: var(--vm-charcoal-soft);
+    vertical-align: middle;
+}
+.vm-policy-table-td--type {
+    font-weight: 600;
+}
+
+.vm-policy-table-badge {
+    display: inline-block;
+    padding: 0.4rem 0.8rem;
+    border-radius: 2rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+.vm-policy-table-badge--blue {
+    background: rgba(47, 90, 168, 0.1);
+    color: var(--vm-primary);
+}
+.vm-policy-table-badge--green {
+    background: rgba(24, 168, 91, 0.1);
+    color: var(--vm-accent);
+}
+.vm-policy-table-badge--muted {
+    background: rgba(107, 115, 145, 0.1);
+    color: var(--vm-muted);
+}
+.vm-policy-table-retention {
+    font-weight: 600;
+    color: var(--vm-charcoal);
+}
+
+/* ============================================================
+   SECTION 5 - CONTACT CARD
+   ============================================================ */
+.vm-policy-contact-card {
+    background: var(--vm-charcoal);
+    border-radius: var(--vm-radius);
+    padding: 4rem;
+    color: var(--vm-bg);
+    position: relative;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 4rem;
+    align-items: center;
+    box-shadow: var(--vm-shadow-elegant);
+}
+
+.vm-policy-contact-orb {
+    position: absolute;
+    top: -50%; right: -10%;
+    width: 600px; height: 600px;
+    background: radial-gradient(circle, rgba(47, 90, 168, 0.4) 0%, transparent 60%);
+    border-radius: 50%;
+    z-index: 0;
+}
+
+.vm-policy-contact-logo {
+    position: relative;
+    z-index: 1;
+    width: 100px;
+    height: 100px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: var(--vm-radius);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.25rem;
+    backdrop-filter: blur(8px);
+}
+.vm-policy-contact-logo svg {
+    width: 100%;
+    height: auto;
+}
+
+.vm-policy-contact-info {
+    position: relative;
+    z-index: 1;
+}
+.vm-policy-contact-company {
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 1.5rem;
+}
+
+.vm-policy-contact-address {
+    font-style: normal;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    color: rgba(255, 255, 255, 0.8);
+}
+.vm-policy-contact-detail {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+.vm-policy-contact-detail svg {
+    color: var(--vm-accent-glow);
+    flex-shrink: 0;
+}
+.vm-policy-contact-link-light {
+    transition: color 0.3s ease;
+}
+.vm-policy-contact-link-light:hover {
+    color: var(--vm-bg);
+}
+
+.vm-policy-contact-cta-group {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.vm-policy-contact-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    padding: 1rem 2rem;
+    border-radius: 3rem;
+    font-weight: 700;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+.vm-policy-contact-btn--primary {
+    background: var(--vm-accent);
+    color: var(--vm-bg);
+    box-shadow: var(--vm-shadow-accent);
+}
+.vm-policy-contact-btn--primary:hover {
+    background: var(--vm-accent-glow);
+    transform: translateY(-2px);
+    box-shadow: 0 15px 30px -10px rgba(44, 200, 115, 0.6);
+}
+.vm-policy-contact-btn--ghost {
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--vm-bg);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(4px);
+}
+.vm-policy-contact-btn--ghost:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+/* ============================================================
+   SECTION 6 - LEGAL DISCLAIMER
+   ============================================================ */
+.vm-policy-disclaimer-card {
+    background: var(--vm-soft);
+    border-radius: var(--vm-radius);
+    padding: 3rem;
+    position: relative;
+    display: flex;
+    gap: 2rem;
+    align-items: flex-start;
+    border: 1px solid var(--vm-border);
+}
+.vm-policy-disclaimer-bar {
+    position: absolute;
+    left: 0; top: 0;
+    height: 100%; width: 4px;
+    background: var(--vm-muted);
+    border-radius: var(--vm-radius) 0 0 var(--vm-radius);
+}
+.vm-policy-disclaimer-icon {
+    width: 60px; height: 60px;
+    background: var(--vm-bg);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--vm-muted);
+    box-shadow: var(--vm-shadow-card);
+    flex-shrink: 0;
+}
+.vm-policy-disclaimer-body {
+    flex-grow: 1;
+}
+.vm-policy-disclaimer-title {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--vm-charcoal);
+    margin-bottom: 1rem;
+}
+.vm-policy-disclaimer-text {
+    color: var(--vm-charcoal-soft);
+    font-size: 0.9375rem;
+    margin-bottom: 1rem;
+}
+.vm-policy-disclaimer-text:last-of-type {
+    margin-bottom: 0;
+}
+.vm-policy-disclaimer-badge {
+    position: absolute;
+    top: 3rem; right: 3rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(24, 168, 91, 0.1);
+    color: var(--vm-accent);
+    padding: 0.5rem 1rem;
+    border-radius: 2rem;
+    font-size: 0.8125rem;
+    font-weight: 700;
+}
+.vm-policy-inline-link {
+    color: var(--vm-primary);
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+.vm-policy-inline-link:hover {
+    color: var(--vm-primary-glow);
+    text-decoration: underline;
+}
+
+/* ============================================================
+   RESPONSIVE DESIGN (Mobile First up to 4K)
+   ============================================================ */
+
+/* 1200px - Small Laptops / Large Tablets */
+@media (max-width: 1200px) {
+    .vm-policy-contact-card {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+        text-align: center;
+    }
+    .vm-policy-contact-logo {
+        margin: 0 auto;
+    }
+    .vm-policy-contact-address {
+        align-items: center;
+    }
+    .vm-policy-contact-cta-group {
+        flex-direction: row;
+        justify-content: center;
+    }
+}
+
+/* 992px - Tablets */
+@media (max-width: 992px) {
+    .vm-policy-hero {
+        padding: 6rem 5% 4rem;
+    }
+    .vm-policy-hero-heading {
+        font-size: 3rem;
+    }
+    .vm-policy-hero-meta-card {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.5rem;
+    }
+    .vm-policy-hero-meta-divider {
+        width: 100%;
+        height: 1px;
+    }
+    .vm-policy-intro-card {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 2rem;
+    }
+    .vm-policy-intro-logo-wrap {
+        margin: 0 auto;
+    }
+    .vm-policy-intro-address {
+        align-items: center;
+    }
+    .vm-policy-intro-contact-row {
+        justify-content: center;
+    }
+    .vm-policy-social-row {
+        justify-content: center;
+    }
+    .vm-policy-sections-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* 768px - Large Mobile */
+@media (max-width: 768px) {
+    .vm-policy-hero {
+        padding: 12rem 5% 4rem;
+    }
+    .vm-policy-page-body {
+        gap: 3rem;
+        padding: 3rem 5%;
+    }
+    .vm-policy-hero-heading {
+        font-size: 2.5rem;
+    }
+    .vm-policy-table-section {
+        padding: 2rem;
+    }
+    .vm-policy-table-title {
+        font-size: 2rem;
+    }
+    .vm-policy-disclaimer-card {
+        flex-direction: column;
+        padding: 2.5rem;
+    }
+    .vm-policy-disclaimer-badge {
+        position: relative;
+        top: auto; right: auto;
+        display: inline-flex;
+        margin-bottom: 1rem;
+    }
+}
+
+/* 576px - Mobile */
+@media (max-width: 576px) {
+    .vm-policy-hero-heading {
+        font-size: 2rem;
+    }
+    .vm-policy-section-card {
+        padding: 2rem;
+    }
+    .vm-policy-section-number {
+        font-size: 6rem;
+        top: -10px;
+    }
+    .vm-policy-contact-card {
+        padding: 2.5rem 1.5rem;
+    }
+    .vm-policy-contact-cta-group {
+        flex-direction: column;
+    }
+    .vm-policy-intro-card {
+        padding: 2rem 1.5rem;
+    }
+}
+
+/* 320px - Small Mobile (No overlap/overflow rules) */
+@media (max-width: 375px) {
+    .vm-policy-hero-meta-card {
+        padding: 1.25rem;
+    }
+    .vm-policy-table-section {
+        padding: 1.5rem 1rem;
+    }
+}
+
+/* 1600px & up - Large Desktop / 4K */
+@media (min-width: 1600px) {
+    .vm-policy-page-body {
+        max-width: 1400px;
+    }
+    .vm-policy-hero-heading {
+        font-size: 4.5rem;
+    }
+    .vm-policy-sections-grid {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+@media (min-width: 2560px) {
+    .vm-policy-page-body {
+        max-width: 1800px;
+    }
+    .vm-policy-hero {
+        padding: 12rem 5% 10rem;
+    }
+}
