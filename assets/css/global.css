@@ -1,0 +1,52 @@
+/* ==========================================================================
+   Vimana Planners & Construction — Global Shared Utilities & Layout Helpers
+   Loaded immediately after assets/css/root.css across all 19 pages.
+   ========================================================================== */
+
+picture {
+  display: contents;
+}
+
+/* Reserve exact space for async-loaded inner-page banner to prevent CLS.
+   Note: #header-placeholder must NOT reserve height because .vm-header is
+   position: fixed (0px in document flow). */
+#inner-banner-placeholder {
+  min-height: 400px;
+  margin-top: var(--vm-header-height-desktop, 136px);
+  background-color: var(--vm-charcoal, #1A2238);
+}
+
+@media (max-width: 991px) {
+  #inner-banner-placeholder {
+    min-height: 320px;
+    margin-top: var(--vm-header-height-mobile, 106px);
+  }
+}
+
+@media (max-width: 640px) {
+  #inner-banner-placeholder {
+    min-height: 270px;
+  }
+}
+
+.vm-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Accessible keyboard focus ring across all interactive elements */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--vm-primary, #2F5AA8);
+  outline-offset: 2px;
+}

@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Activate once the final production Hostinger domain is confirmed:
+# Sitemap: https://YOUR-CONFIRMED-DOMAIN/sitemap.xml

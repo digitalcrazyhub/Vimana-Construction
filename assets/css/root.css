@@ -1,0 +1,167 @@
+/* ==========================================================================
+   Vimana Planners & Construction â€” Global Design Tokens (Single Source of Truth)
+   All :root CSS custom properties across the entire website live ONLY here.
+   Do NOT declare :root blocks in any other stylesheet.
+   ========================================================================== */
+
+:root {
+  /* --------------------------------------------------------------------------
+     1. CANONICAL BRAND & NEUTRAL PALETTE (--vm-*)
+     -------------------------------------------------------------------------- */
+  --vm-primary: #2F5AA8;
+  --vm-primary-glow: #4C7BD1;
+  --vm-accent: #18A85B;
+  --vm-accent-glow: #2CC873;
+
+  --vm-charcoal: #1A2238;
+  --vm-charcoal-soft: #3C4666;
+  --vm-muted: #6B7391;
+  --vm-border: #E5E9F2;
+  --vm-bg: #FFFFFF;
+  --vm-soft: #F4F7FB;
+
+  --vm-dark-100: #1C1F26;
+  --vm-dark-200: #16191E;
+  --vm-dark-300: #111317;
+  --vm-dark-400: #0B0C0F;
+
+  --vm-text-heading: #111317;
+  --vm-text-body: #555E6D;
+  --vm-text-light: #8E9BAE;
+  --vm-text-white: #FFFFFF;
+
+  --vm-bg-light: #F8F9FA;
+  --vm-bg-card: #FFFFFF;
+  --vm-border-light: #E2E8F0;
+  --vm-border-dark: rgba(255, 255, 255, 0.1);
+
+  /* --------------------------------------------------------------------------
+     2. GRADIENTS
+     -------------------------------------------------------------------------- */
+  --vm-gradient-brand: linear-gradient(135deg, #2F5AA8 0%, #3F6BC0 45%, #18A85B 100%);
+  --vm-gradient-cta: linear-gradient(135deg, #1E3A78 0%, #2F5AA8 50%, #18A85B 100%);
+  --vm-gradient:
+    radial-gradient(circle at 20% 20%, rgba(37, 90, 168, 0.45), transparent 45%),
+    radial-gradient(circle at 80% 70%, rgba(17, 148, 83, 0.35), transparent 45%),
+    linear-gradient(180deg, rgba(5, 16, 34, 0.58), rgba(5, 16, 34, 0.82));
+
+  /* --------------------------------------------------------------------------
+     3. TYPOGRAPHY
+     -------------------------------------------------------------------------- */
+  --font-family: "Plus Jakarta Sans", "Manrope", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --vm-family: var(--font-family);
+  --vm-font-main: "Plus Jakarta Sans", "Manrope", -apple-system, BlinkMacSystemFont, sans-serif;
+  --vm-font-display: "Plus Jakarta Sans", "Manrope", var(--vm-font-main);
+
+  /* --------------------------------------------------------------------------
+     4. LAYOUT & CONTAINERS
+     -------------------------------------------------------------------------- */
+  --vm-container-narrow: 1200px;
+  --vm-container-max: 1320px;
+  --vm-container-4k: 1800px;
+  --vm-header-height-desktop: 136px;
+  --vm-header-height-mobile: 106px;
+
+  /* --------------------------------------------------------------------------
+     5. BORDER RADIUS
+     -------------------------------------------------------------------------- */
+  --vm-radius: 1rem;
+  --vm-radius-sm: 6px;
+  --vm-radius-md: 12px;
+  --vm-radius-lg: 20px;
+  --vm-radius-xl: 24px;
+  --vm-radius-pill: 999px;
+
+  /* --------------------------------------------------------------------------
+     6. SHADOWS
+     -------------------------------------------------------------------------- */
+  --vm-shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.04);
+  --vm-shadow-md: 0 10px 30px rgba(0, 0, 0, 0.08);
+  --vm-shadow-lg: 0 20px 40px rgba(0, 0, 0, 0.12);
+  --vm-shadow-primary: 0 10px 25px rgba(17, 58, 192, 0.35);
+  --vm-shadow-green: 0 10px 25px rgba(24, 168, 91, 0.35);
+  --vm-shadow-card: 0 8px 30px -12px rgba(26, 34, 56, 0.12);
+  --vm-shadow-card-hover: 0 24px 60px -20px rgba(26, 34, 56, 0.22);
+  --vm-shadow-elegant: 0 20px 60px -20px rgba(47, 90, 168, 0.35);
+  --vm-shadow-glow: 0 0 60px rgba(76, 123, 209, 0.45);
+  --vm-shadow-accent: 0 20px 50px -20px rgba(24, 168, 91, 0.45);
+
+  /* --------------------------------------------------------------------------
+     7. TRANSITIONS & Z-INDEX
+     -------------------------------------------------------------------------- */
+  --vm-transition-fast: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  --vm-transition-normal: 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  --vm-transition-bounce: 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  --vm-z-fab: 40;
+  --vm-z-header: 999;
+  --vm-z-dropdown: 1000;
+  --vm-z-modal: 2000;
+
+  /* --------------------------------------------------------------------------
+     8. BACKWARD-COMPATIBLE ALIASES (--vimana-* & --vimana-about-*)
+     Keep existing page stylesheets working without visual change.
+     -------------------------------------------------------------------------- */
+  --gradient-brand: var(--vm-gradient-brand);
+
+  --vimana-primary: var(--vm-primary);
+  --vimana-primary-hover: var(--vm-accent);
+  --vimana-primary-light: var(--vm-primary-glow);
+  --vimana-primary-glow: var(--vm-charcoal-soft);
+  --vimana-dark-100: var(--vm-dark-100);
+  --vimana-dark-200: var(--vm-dark-200);
+  --vimana-dark-300: var(--vm-dark-300);
+  --vimana-dark-400: var(--vm-dark-400);
+  --vimana-gradient: var(--vm-gradient);
+  --vimana-text-heading: var(--vm-text-heading);
+  --vimana-text-body: var(--vm-text-body);
+  --vimana-text-light: var(--vm-text-light);
+  --vimana-text-white: var(--vm-text-white);
+  --vimana-bg-light: var(--vm-bg-light);
+  --vimana-bg-card: var(--vm-bg-card);
+  --vimana-border-light: var(--vm-border-light);
+  --vimana-border-dark: var(--vm-border-dark);
+  --vimana-font-main: var(--vm-font-main);
+  --vimana-container-max: var(--vm-container-max);
+  --vimana-container-4k: var(--vm-container-4k);
+  --vimana-transition-fast: var(--vm-transition-fast);
+  --vimana-transition-normal: var(--vm-transition-normal);
+  --vimana-transition-bounce: var(--vm-transition-bounce);
+  --vimana-shadow-sm: var(--vm-shadow-sm);
+  --vimana-shadow-md: var(--vm-shadow-md);
+  --vimana-shadow-lg: var(--vm-shadow-lg);
+  --vimana-shadow-orange: var(--vm-shadow-primary);
+  --vimana-radius-sm: var(--vm-radius-sm);
+  --vimana-radius-md: var(--vm-radius-md);
+  --vimana-radius-lg: var(--vm-radius-lg);
+
+  --vimana-about-primary: var(--vm-primary);
+  --vimana-about-primary-hover: var(--vm-accent);
+  --vimana-about-primary-light: rgba(47, 90, 168, 0.10);
+  --vimana-about-primary-glow: rgba(47, 90, 168, 0.25);
+  --vimana-about-dark-100: var(--vm-dark-100);
+  --vimana-about-dark-200: var(--vm-dark-200);
+  --vimana-about-dark-300: var(--vm-dark-300);
+  --vimana-about-text-heading: var(--vm-text-heading);
+  --vimana-about-text-body: var(--vm-text-body);
+  --vimana-about-text-light: var(--vm-text-light);
+  --vimana-about-text-white: var(--vm-text-white);
+  --vimana-about-bg-light: var(--vm-bg-light);
+  --vimana-about-bg-card: var(--vm-bg-card);
+  --vimana-about-border-light: var(--vm-border-light);
+  --vimana-about-border-dark: var(--vm-border-dark);
+  --vimana-about-font-main: var(--vm-font-main);
+  --vimana-about-font-display: var(--vm-font-display);
+  --vimana-about-container-max: var(--vm-container-max);
+  --vimana-about-container-4k: var(--vm-container-4k);
+  --vimana-about-transition-fast: var(--vm-transition-fast);
+  --vimana-about-transition-normal: var(--vm-transition-normal);
+  --vimana-about-shadow-sm: var(--vm-shadow-sm);
+  --vimana-about-shadow-md: var(--vm-shadow-md);
+  --vimana-about-shadow-lg: var(--vm-shadow-lg);
+  --vimana-about-shadow-orange: 0 10px 25px rgba(20, 75, 255, 0.35);
+  --vimana-about-shadow-green: var(--vm-shadow-green);
+  --vimana-about-radius-sm: var(--vm-radius-sm);
+  --vimana-about-radius-md: var(--vm-radius-md);
+  --vimana-about-radius-lg: var(--vm-radius-lg);
+}

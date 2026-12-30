@@ -1,0 +1,1133 @@
+/* ==========================================================================
+   BULIDX - Services Page Stylesheet
+   Class Prefix: vimana-service-
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. DESIGN SYSTEM & EXACT CSS VARIABLES FROM PROMPT
+   -------------------------------------------------------------------------- */
+/* --------------------------------------------------------------------------
+   2. GLOBAL RESET & UTILITIES
+   -------------------------------------------------------------------------- */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+}
+
+body.vimana-service-body {
+    font-family: var(--vimana-font-main);
+    color: var(--vimana-text-body);
+    background-color: var(--vimana-text-white);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+main.vimana-service-main {
+    width: 100%;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+    transition: color var(--vimana-transition-fast);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    outline: none;
+    background: none;
+    font-family: inherit;
+}
+
+.vimana-service-container {
+    width: 100%;
+    max-width: var(--vimana-container-max);
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+}
+
+@media (min-width: 2048px) {
+    .vimana-service-container {
+        max-width: var(--vimana-container-4k);
+    }
+}
+
+.vimana-service-section-title {
+    font-family: var(--vimana-font-main);
+    font-size: clamp(2rem, 4vw, 3.25rem);
+    font-weight: 800;
+    color: var(--vimana-text-heading);
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+}
+
+.vimana-service-text-center {
+    text-align: center;
+}
+
+.vimana-service-section-head {
+    max-width: 760px;
+    margin: 0 auto 4rem auto;
+}
+
+.vimana-service-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.875rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: var(--vimana-primary);
+    text-transform: uppercase;
+    margin-bottom: 0.75rem;
+}
+
+.vimana-service-tag-line {
+    display: inline-block;
+    width: 40px;
+    height: 2px;
+    background: var(--gradient-brand);
+}
+
+.vimana-service-tag-center {
+    justify-content: center;
+    width: 100%;
+}
+
+.vimana-service-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    padding: 0.875rem 2rem;
+    font-size: 0.875rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    border-radius: var(--vimana-radius-sm);
+    transition: all var(--vimana-transition-normal);
+    position: relative;
+    overflow: hidden;
+    text-transform: uppercase;
+}
+
+.vimana-service-btn-primary {
+    background: var(--gradient-brand);
+    color: var(--vimana-text-white);
+    box-shadow: var(--vimana-shadow-orange);
+}
+
+.vimana-service-btn-primary:hover {
+    background: var(--vimana-primary-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(24, 168, 91, 0.35);
+}
+
+.vimana-service-btn-outline {
+    border: 2px solid var(--vimana-text-white);
+    color: var(--vimana-text-white);
+}
+
+.vimana-service-btn-outline:hover {
+    background-color: var(--vimana-text-white);
+    color: var(--vimana-text-heading);
+}
+
+.vimana-service-btn-lg {
+    padding: 1.15rem 2.5rem;
+    font-size: 0.95rem;
+}
+
+.vimana-service-btn-block {
+    width: 100%;
+}
+/* =====================================================
+   HERO SECTION
+===================================================== */
+
+/* --------------------------------------------------------------------------
+   4. SERVICES OVERVIEW
+   -------------------------------------------------------------------------- */
+.vimana-service-overview {
+    padding: 7rem 0;
+    background-color: var(--vimana-text-white);
+}
+
+.vimana-service-intro-p {
+    font-size: 1.1rem;
+    color: var(--vimana-text-body);
+    margin-top: 1rem;
+}
+
+.vimana-service-overview-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.vimana-service-overview-card {
+    background-color: var(--vimana-bg-card);
+    border-radius: var(--vimana-radius-md);
+    border: 1px solid var(--vimana-border-light);
+    overflow: hidden;
+    box-shadow: var(--vimana-shadow-sm);
+    transition: all var(--vimana-transition-normal);
+    display: flex;
+    flex-direction: column;
+}
+
+.vimana-service-overview-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--vimana-shadow-md);
+    border-color: var(--vimana-primary-light);
+}
+
+.vimana-service-ov-img-wrap {
+    height: 240px;
+    overflow: hidden;
+}
+
+.vimana-service-ov-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.vimana-service-overview-card:hover .vimana-service-ov-img {
+    transform: scale(1.08);
+}
+
+.vimana-service-ov-body {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.vimana-service-ov-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: var(--vimana-radius-sm);
+    background-color: rgba(47, 90, 168, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.25rem;
+}
+
+.vimana-service-ov-title {
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: var(--vimana-text-heading);
+    margin-bottom: 0.75rem;
+}
+
+.vimana-service-ov-desc {
+    font-size: 0.925rem;
+    color: var(--vimana-text-body);
+    margin-bottom: 1.75rem;
+    flex-grow: 1;
+}
+
+
+/* --------------------------------------------------------------------------
+   5. OUR CORE SERVICES (8 PREMIUM CARDS)
+   -------------------------------------------------------------------------- */
+.vimana-service-core {
+    padding: 7rem 0;
+    background-color: var(--vimana-bg-light);
+}
+
+.vimana-service-core-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+}
+
+.vimana-service-card {
+    background-color: var(--vimana-bg-card);
+    border-radius: var(--vimana-radius-md);
+    border: 1px solid var(--vimana-border-light);
+    overflow: hidden;
+    transition: all var(--vimana-transition-normal);
+    display: flex;
+    flex-direction: column;
+}
+
+.vimana-service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--vimana-shadow-md);
+    border-color: var(--vimana-primary-light);
+}
+
+.vimana-service-card-img-wrap {
+    position: relative;
+    height: 200px;
+    overflow: hidden;
+}
+
+.vimana-service-card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.vimana-service-card:hover .vimana-service-card-img {
+    transform: scale(1.08);
+}
+
+.vimana-service-card-icon {
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    width: 46px;
+    height: 46px;
+    border-radius: var(--vimana-radius-sm);
+    background-color: var(--vimana-bg-card);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--vimana-shadow-sm);
+}
+
+.vimana-service-card-body {
+    padding: 1.75rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.vimana-service-card-title {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: var(--vimana-text-heading);
+    margin-bottom: 0.75rem;
+    line-height: 1.3;
+}
+
+.vimana-service-card-desc {
+    font-size: 0.875rem;
+    color: var(--vimana-text-body);
+    margin-bottom: 1.5rem;
+    flex-grow: 1;
+}
+
+.vimana-service-read-more {
+    font-size: 0.85rem;
+    font-weight: 800;
+    color: var(--vimana-primary);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+}
+
+.vimana-service-arrow {
+    transition: transform var(--vimana-transition-fast);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.vimana-service-read-more:hover .vimana-service-arrow {
+    transform: translateX(4px);
+}
+
+
+/* --------------------------------------------------------------------------
+   6. WHY CHOOSE OUR SERVICES
+   -------------------------------------------------------------------------- */
+.vimana-service-why {
+    padding: 7rem 0;
+    background-color: var(--vimana-text-white);
+    overflow-x: clip;
+}
+
+.vimana-service-why-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.vimana-service-why-lead {
+    font-size: 1.1rem;
+    color: var(--vimana-text-body);
+    margin-bottom: 2rem;
+}
+
+.vimana-service-why-checklist {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.75rem;
+}
+
+.vimana-service-check-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.vimana-service-check-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: var(--gradient-brand);
+    color: var(--vimana-text-white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.9rem;
+    flex-shrink: 0;
+}
+
+.vimana-service-check-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--vimana-text-heading);
+    margin-bottom: 0.25rem;
+}
+
+.vimana-service-check-desc {
+    font-size: 0.85rem;
+    color: var(--vimana-text-body);
+}
+
+.vimana-service-why-media {
+    position: relative;
+}
+
+.vimana-service-why-img-box {
+    border-radius: var(--vimana-radius-md);
+    overflow: hidden;
+    height: 480px;
+    box-shadow: var(--vimana-shadow-lg);
+}
+
+.vimana-service-why-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.vimana-service-floating-badge {
+    position: absolute;
+    bottom: -25px;
+    left: -25px;
+    background: var(--gradient-brand);
+    color: var(--vimana-text-white);
+    padding: 2rem 1.75rem;
+    border-radius: var(--vimana-radius-md);
+    box-shadow: var(--vimana-shadow-orange);
+    max-width: 240px;
+    text-align: center;
+}
+
+.vimana-service-fb-num {
+    font-size: 3.25rem;
+    font-weight: 800;
+    line-height: 1;
+    display: block;
+    margin-bottom: 0.35rem;
+}
+
+.vimana-service-fb-txt {
+    font-size: 0.85rem;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+
+/* --------------------------------------------------------------------------
+   7. SERVICE PROCESS (HORIZONTAL TIMELINE)
+   -------------------------------------------------------------------------- */
+.vimana-service-process {
+    padding: 7rem 0;
+    background-color: var(--vimana-bg-light);
+}
+
+.vimana-service-timeline-wrap {
+    position: relative;
+    padding-top: 2rem;
+}
+
+.vimana-service-timeline-line {
+    position: absolute;
+    top: 55px;
+    left: 5%;
+    right: 5%;
+    height: 3px;
+    background: var(--gradient-brand);
+    z-index: 1;
+}
+
+.vimana-service-timeline-grid {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1.5rem;
+}
+
+.vimana-service-step-card {
+    background-color: var(--vimana-bg-card);
+    padding: 2.5rem 1.25rem 2rem 1.25rem;
+    border-radius: var(--vimana-radius-md);
+    border: 1px solid var(--vimana-border-light);
+    text-align: center;
+    transition: all var(--vimana-transition-normal);
+}
+
+.vimana-service-step-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--vimana-shadow-md);
+    border-color: var(--vimana-primary-light);
+}
+
+.vimana-service-step-node {
+    display: inline-block;
+    font-size: 0.85rem;
+    font-weight: 800;
+    color: var(--vimana-text-white);
+    background: var(--gradient-brand);
+    padding: 0.4rem 1.1rem;
+    border-radius: 20px;
+    margin-bottom: 1.5rem;
+    box-shadow: var(--vimana-shadow-orange);
+}
+
+.vimana-service-step-name {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: var(--vimana-text-heading);
+    margin-bottom: 0.75rem;
+}
+
+.vimana-service-step-desc {
+    font-size: 0.85rem;
+    color: var(--vimana-text-body);
+}
+
+
+/* --------------------------------------------------------------------------
+   8. INDUSTRIES WE SERVE
+   -------------------------------------------------------------------------- */
+.vimana-service-industries {
+    padding: 7rem 0;
+    background-color: var(--vimana-text-white);
+}
+
+.vimana-service-ind-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1.75rem;
+}
+
+.vimana-service-ind-card {
+    background-color: var(--vimana-bg-light);
+    padding: 2.5rem 1.5rem;
+    border-radius: var(--vimana-radius-md);
+    border: 1px solid var(--vimana-border-light);
+    text-align: center;
+    transition: all var(--vimana-transition-normal);
+}
+
+.vimana-service-ind-card:hover {
+    background-color: var(--vimana-bg-card);
+    transform: translateY(-6px) scale(1.02);
+    box-shadow: var(--vimana-shadow-md);
+    border-color: var(--vimana-primary-light);
+}
+
+.vimana-service-ind-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: rgba(47, 90, 168, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.25rem auto;
+    transition: background-color var(--vimana-transition-fast);
+}
+
+.vimana-service-ind-card:hover .vimana-service-ind-icon {
+    background: var(--gradient-brand);
+}
+
+.vimana-service-ind-card:hover .vimana-service-ind-icon svg {
+    stroke: #FFFFFF;
+}
+
+.vimana-service-ind-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--vimana-text-heading);
+}
+
+
+/* --------------------------------------------------------------------------
+   9. FEATURED PROJECTS
+   -------------------------------------------------------------------------- */
+.vimana-service-projects {
+    padding: 7rem 0;
+    background-color: var(--vimana-bg-light);
+}
+
+.vimana-service-proj-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.vimana-service-proj-card {
+    background-color: var(--vimana-bg-card);
+    border-radius: var(--vimana-radius-md);
+    border: 1px solid var(--vimana-border-light);
+    overflow: hidden;
+    transition: all var(--vimana-transition-normal);
+}
+
+.vimana-service-proj-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--vimana-shadow-lg);
+}
+
+.vimana-service-proj-img-wrap {
+    position: relative;
+    height: 260px;
+    overflow: hidden;
+}
+
+.vimana-service-proj-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.vimana-service-proj-card:hover .vimana-service-proj-img {
+    transform: scale(1.08);
+}
+
+.vimana-service-proj-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(0deg, rgba(5, 16, 34, 0.85) 0%, transparent 70%);
+    display: flex;
+    align-items: flex-end;
+    padding: 1.5rem;
+    opacity: 0;
+    transition: opacity var(--vimana-transition-fast);
+}
+
+.vimana-service-proj-card:hover .vimana-service-proj-overlay {
+    opacity: 1;
+}
+
+.vimana-service-proj-zoom {
+    color: var(--vimana-text-white);
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.vimana-service-proj-meta {
+    padding: 1.75rem;
+}
+
+.vimana-service-proj-tags {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 0.75rem;
+}
+
+.vimana-service-badge {
+    font-size: 0.75rem;
+    font-weight: 800;
+    color: var(--vimana-primary);
+    background-color: rgba(47, 90, 168, 0.1);
+    padding: 0.25rem 0.65rem;
+    border-radius: var(--vimana-radius-sm);
+    text-transform: uppercase;
+}
+
+.vimana-service-location {
+    font-size: 0.8rem;
+    color: var(--vimana-text-light);
+}
+
+.vimana-service-proj-title {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: var(--vimana-text-heading);
+    margin-bottom: 0.5rem;
+}
+
+.vimana-service-proj-desc {
+    font-size: 0.875rem;
+    color: var(--vimana-text-body);
+}
+
+
+/* --------------------------------------------------------------------------
+   10. COMPANY STATISTICS
+   -------------------------------------------------------------------------- */
+.vimana-service-stats {
+    padding: 5rem 0;
+    background-color: var(--vimana-dark-200);
+    color: var(--vimana-text-white);
+}
+
+.vimana-service-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 2rem;
+    text-align: center;
+}
+
+.vimana-service-stat-num {
+    font-size: 3.5rem;
+    font-weight: 800;
+    color: #ffffff;
+    line-height: 1;
+    margin-bottom: 0.5rem;
+}
+
+.vimana-service-stat-lbl {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--vimana-text-light);
+}
+
+
+/* --------------------------------------------------------------------------
+   11. CLIENT TESTIMONIALS SLIDER
+   -------------------------------------------------------------------------- */
+.vimana-service-testimonials {
+    padding: 7rem 0;
+    background-color: var(--vimana-text-white);
+}
+
+.vimana-service-testi-slider-wrap {
+    max-width: 860px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.vimana-service-testi-track {
+    display: flex;
+    transition: transform 0.5s ease;
+}
+
+.vimana-service-testi-card {
+    flex: 0 0 100%;
+    background-color: var(--vimana-bg-light);
+    padding: 3.5rem 3rem;
+    border-radius: var(--vimana-radius-lg);
+    border: 1px solid var(--vimana-border-light);
+    text-align: center;
+}
+
+.vimana-service-stars {
+    color: var(--vimana-primary-hover);
+    font-size: 1.25rem;
+    margin-bottom: 1.5rem;
+    letter-spacing: 2px;
+}
+
+.vimana-service-quote {
+    font-size: 1.15rem;
+    color: var(--vimana-text-heading);
+    line-height: 1.7;
+    font-weight: 500;
+    margin-bottom: 2.5rem;
+}
+
+.vimana-service-author {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.vimana-service-author-img {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.vimana-service-author-name {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--vimana-text-heading);
+}
+
+.vimana-service-author-company {
+    font-size: 0.85rem;
+    color: var(--vimana-text-light);
+}
+
+.vimana-service-dots {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-top: 2rem;
+}
+
+.vimana-service-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: var(--vimana-border-light);
+    transition: all var(--vimana-transition-fast);
+}
+
+.vimana-service-dot-active {
+    width: 28px;
+    border-radius: 10px;
+    background: var(--gradient-brand);
+}
+
+
+/* --------------------------------------------------------------------------
+   12. FAQ ACCORDION
+   -------------------------------------------------------------------------- */
+.vimana-service-faq {
+    padding: 7rem 0;
+    background-color: var(--vimana-bg-light);
+}
+
+.vimana-service-accordion {
+    max-width: 860px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.vimana-service-faq-item {
+    background-color: var(--vimana-bg-card);
+    border-radius: var(--vimana-radius-sm);
+    border: 1px solid var(--vimana-border-light);
+    overflow: hidden;
+}
+
+.vimana-service-faq-trigger {
+    width: 100%;
+    padding: 1.5rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--vimana-text-heading);
+    text-align: left;
+}
+
+.vimana-service-faq-plus {
+    font-size: 1.5rem;
+    color: var(--vimana-primary);
+    transition: transform var(--vimana-transition-fast);
+}
+
+.vimana-service-faq-open .vimana-service-faq-plus {
+    transform: rotate(45deg);
+}
+
+.vimana-service-faq-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+}
+
+.vimana-service-faq-text {
+    padding: 0 2rem 1.75rem 2rem;
+    font-size: 0.95rem;
+    color: var(--vimana-text-body);
+    line-height: 1.7;
+}
+
+
+/* --------------------------------------------------------------------------
+   13. CALL TO ACTION
+   -------------------------------------------------------------------------- */
+.vimana-service-cta {
+    position: relative;
+    padding: 8rem 0;
+    background-color: var(--vimana-dark-300);
+    color: var(--vimana-text-white);
+    text-align: center;
+    overflow: hidden;
+}
+
+.vimana-service-cta-bg-wrap {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+}
+
+.vimana-service-cta-bg-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.vimana-service-cta-overlay {
+    position: absolute;
+    inset: 0;
+    background: var(--vimana-gradient);
+}
+
+.vimana-service-cta-content {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+}
+
+.vimana-service-cta-title {
+    font-size: clamp(2.25rem, 5vw, 3.75rem);
+    font-weight: 800;
+    line-height: 1.15;
+    margin-bottom: 1.25rem;
+}
+
+.vimana-service-cta-desc {
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 2.5rem;
+}
+
+.vimana-service-cta-btns {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+
+/* MODAL & BACK TO TOP */
+.vimana-service-modal {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(11, 12, 15, 0.85);
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: all var(--vimana-transition-fast);
+}
+
+.vimana-service-modal.vimana-service-show {
+    opacity: 1;
+    visibility: visible;
+}
+
+.vimana-service-modal-card {
+    background-color: var(--vimana-bg-card);
+    padding: 3rem;
+    border-radius: var(--vimana-radius-lg);
+    max-width: 540px;
+    width: 90%;
+    position: relative;
+    box-shadow: var(--vimana-shadow-lg);
+}
+
+.vimana-service-modal-close {
+    position: absolute;
+    top: 1.5rem;
+    right: 1.5rem;
+    font-size: 2rem;
+    color: var(--vimana-text-heading);
+}
+
+.vimana-service-modal-title {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--vimana-text-heading);
+    margin-bottom: 0.5rem;
+}
+
+.vimana-service-modal-sub {
+    font-size: 0.9rem;
+    color: var(--vimana-text-body);
+    margin-bottom: 1.75rem;
+}
+
+.vimana-service-form-group {
+    margin-bottom: 1.25rem;
+}
+
+.vimana-service-input {
+    width: 100%;
+    padding: 0.85rem 1.25rem;
+    border-radius: var(--vimana-radius-sm);
+    border: 1px solid var(--vimana-border-light);
+    font-family: inherit;
+    font-size: 0.9rem;
+    outline: none;
+}
+
+.vimana-service-input:focus {
+    border-color: var(--vimana-primary);
+}
+
+.vimana-service-back-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: var(--gradient-brand);
+    color: var(--vimana-text-white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    box-shadow: var(--vimana-shadow-orange);
+    z-index: 999;
+    opacity: 0;
+    visibility: hidden;
+    transition: all var(--vimana-transition-normal);
+}
+
+.vimana-service-back-top.vimana-service-show {
+    opacity: 1;
+    visibility: visible;
+}
+
+
+/* ANIMATIONS */
+.vimana-service-animate-fade-up {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.vimana-service-animate-fade-left {
+    opacity: 0;
+    transform: translateX(40px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.vimana-service-animate-fade-right {
+    opacity: 0;
+    transform: translateX(-40px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.vimana-service-animate-scale-in {
+    opacity: 0;
+    transform: scale(0.9);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.vimana-service-animated {
+    opacity: 1;
+    transform: translate(0) scale(1);
+}
+
+
+/* RESPONSIVE BREAKPOINTS */
+@media (max-width: 1200px) {
+    .vimana-service-core-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 1024px) {
+
+    .vimana-service-overview-grid,
+    .vimana-service-proj-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .vimana-service-why-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    .vimana-service-timeline-grid,
+    .vimana-service-ind-grid,
+    .vimana-service-stats-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .vimana-service-timeline-line {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .vimana-service-overview-grid,
+    .vimana-service-core-grid,
+    .vimana-service-why-checklist,
+    .vimana-service-timeline-grid,
+    .vimana-service-ind-grid,
+    .vimana-service-proj-grid,
+    .vimana-service-stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .vimana-service-floating-badge {
+        position: static;
+        margin-top: 1.5rem;
+        max-width: 100%;
+    }
+
+    .vimana-service-testi-card {
+        padding: 2rem 1.5rem;
+    }
+}
+
+/* Prompt 23: Accessible Modal Utilities */
+.vimana-service-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.vimana-service-modal-close {
+  background: none;
+  border: none;
+  cursor: pointer;
+  line-height: 1;
+}
+
+@media (max-width: 640px) {
+  .vimana-service-modal-card {
+    padding: 2rem 1.4rem;
+  }
+}

@@ -1,0 +1,29 @@
+# Environment & secrets (future PHP/MySQL development)
+.env
+.env.*
+!.env.example
+backend/config/local.php
+backend/config/secrets.php
+
+# OS & editor metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs & temporary backup files
+*.log
+*.bak
+*.tmp
+*~
+
+# Optional future dependency folders (none currently used)
+node_modules/
+vendor/
+
+# Database dumps (never commit real inquiry data)
+*.sql.gz
+*.dump

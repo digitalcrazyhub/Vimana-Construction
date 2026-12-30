@@ -1,0 +1,105 @@
+/* ==========================================================================
+   Vimana Planners & Construction — Shared Inner-Page Banner Component
+   Centralized styles for .inner-banner-section across inner pages.
+   ========================================================================== */
+
+.inner-banner-section {
+  position: relative;
+  width: 100%;
+  min-height: 400px;
+  margin-top: var(--vm-header-height-desktop, 136px);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background-color: var(--vm-charcoal, #1A2238);
+  font-family: var(--font-family);
+}
+
+.inner-banner-bg {
+  position: absolute;
+  inset: 0;
+  background: url("../images/banners/about_site_1785578360375.jpg") center center / cover no-repeat;
+  z-index: 1;
+}
+
+.inner-banner-overlay {
+  position: absolute;
+  inset: 0;
+  background: var(--vm-gradient);
+  z-index: 2;
+}
+
+.inner-banner-container {
+  width: 100%;
+  max-width: var(--vm-container-narrow, 1200px);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.inner-banner-content {
+  position: relative;
+  z-index: 3;
+  padding: 72px 20px;
+}
+
+.inner-banner-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 18px;
+  font-size: 14px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.inner-banner-breadcrumb a {
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.inner-banner-breadcrumb a:hover {
+  color: var(--vm-accent-glow, #2CC873);
+}
+
+.inner-banner-divider {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.inner-banner-title {
+  margin: 0 0 16px;
+  font-size: clamp(2.25rem, 4.5vw, 3.5rem);
+  font-weight: 800;
+  line-height: 1.12;
+  color: #ffffff;
+}
+
+.inner-banner-description {
+  margin: 0;
+  max-width: 650px;
+  font-size: clamp(1rem, 1.35vw, 1.125rem);
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+@media (max-width: 991px) {
+  .inner-banner-section {
+    min-height: 320px;
+    margin-top: var(--vm-header-height-mobile, 106px);
+  }
+
+  .inner-banner-content {
+    padding: 56px 20px;
+  }
+}
+
+@media (max-width: 640px) {
+  .inner-banner-section {
+    min-height: 270px;
+  }
+
+  .inner-banner-content {
+    padding: 44px 20px;
+  }
+}

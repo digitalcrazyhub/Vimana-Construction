@@ -1,0 +1,326 @@
+/* ==========================================================================
+   Vimana Construction Chemicals â€” Shared Subpage Design System
+   Uses existing approved tokens from header-footer.css
+   ========================================================================== */
+
+.vm-sub-main {
+  padding-top: 136px;
+  font-family: var(--font-family);
+  color: var(--vm-charcoal);
+  background: var(--vm-bg);
+}
+
+.vm-sub-main *,
+.vm-sub-main *::before,
+.vm-sub-main *::after {
+  box-sizing: border-box;
+}
+
+/* HERO BANNER */
+.vm-sub-hero {
+  position: relative;
+  min-height: 360px;
+  display: flex;
+  align-items: center;
+  padding: 64px 0;
+  color: #ffffff;
+  overflow: hidden;
+  background: var(--vm-charcoal);
+}
+
+.vm-sub-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("../images/banners/about_site_1785578360375.jpg") center center / cover no-repeat;
+  opacity: 0.42;
+}
+
+.vm-sub-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--vimana-gradient);
+}
+
+.vm-sub-hero-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 780px;
+}
+
+.vm-sub-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 18px;
+  font-size: 14px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.vm-sub-breadcrumb a {
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.vm-sub-breadcrumb a:hover {
+  color: var(--vm-accent-glow);
+}
+
+.vm-sub-eyebrow {
+  display: inline-block;
+  margin-bottom: 14px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(24, 168, 91, 0.18);
+  border: 1px solid rgba(44, 200, 115, 0.4);
+  color: #d8ffea;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.vm-sub-title {
+  margin: 0 0 16px;
+  font-size: clamp(2rem, 4vw, 3.1rem);
+  font-weight: 800;
+  line-height: 1.15;
+  color: #ffffff;
+}
+
+.vm-sub-lead {
+  margin: 0;
+  font-size: clamp(1rem, 1.4vw, 1.15rem);
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+/* SECTIONS */
+.vm-sub-section {
+  padding: 72px 0;
+}
+
+.vm-sub-section--soft {
+  background: var(--vm-soft);
+}
+
+.vm-sub-section-head {
+  max-width: 720px;
+  margin: 0 auto 44px;
+  text-align: center;
+}
+
+.vm-sub-section-title {
+  margin: 0 0 14px;
+  font-size: clamp(1.65rem, 2.8vw, 2.25rem);
+  font-weight: 800;
+  line-height: 1.25;
+  color: var(--vm-charcoal);
+}
+
+.vm-sub-section-desc {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--vm-muted);
+}
+
+/* SPLIT OVERVIEW */
+.vm-sub-split {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 44px;
+  align-items: center;
+}
+
+.vm-sub-media {
+  border-radius: var(--vm-radius);
+  overflow: hidden;
+  box-shadow: var(--vm-shadow-card);
+  background: var(--vm-soft);
+}
+
+.vm-sub-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.vm-sub-text p {
+  margin: 0 0 16px;
+  font-size: 1rem;
+  line-height: 1.75;
+  color: var(--vm-charcoal-soft);
+}
+
+.vm-sub-note {
+  margin-top: 22px;
+  padding: 16px 20px;
+  border-left: 4px solid var(--vm-primary);
+  border-radius: 0 10px 10px 0;
+  background: var(--vm-soft);
+  color: var(--vm-charcoal-soft);
+  font-size: 0.94rem;
+  line-height: 1.65;
+}
+
+/* GRIDS & CARDS */
+.vm-sub-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.vm-sub-grid--2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.vm-sub-card {
+  display: flex;
+  flex-direction: column;
+  padding: 28px;
+  border-radius: var(--vm-radius);
+  background: #ffffff;
+  border: 1px solid var(--vm-border);
+  box-shadow: var(--vm-shadow-card);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.vm-sub-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--vm-shadow-card-hover);
+  border-color: rgba(47, 90, 168, 0.28);
+}
+
+.vm-sub-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+  background: rgba(47, 90, 168, 0.1);
+  color: var(--vm-primary);
+}
+
+.vm-sub-icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.vm-sub-card-title {
+  margin: 0 0 10px;
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--vm-charcoal);
+}
+
+.vm-sub-card-text {
+  margin: 0 0 16px;
+  font-size: 0.96rem;
+  line-height: 1.65;
+  color: var(--vm-muted);
+  flex: 1;
+}
+
+.vm-sub-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--vm-primary);
+  text-decoration: none;
+  margin-top: auto;
+}
+
+.vm-sub-card-link:hover {
+  color: var(--vm-accent);
+}
+
+.vm-sub-card-link svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* LISTS */
+.vm-sub-checklist {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.vm-sub-checklist li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.97rem;
+  line-height: 1.6;
+  color: var(--vm-charcoal-soft);
+}
+
+.vm-sub-checklist svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  margin-top: 3px;
+  color: var(--vm-accent);
+}
+
+/* PLACEHOLDER BADGE */
+.vm-sub-placeholder {
+  display: inline-block;
+  margin-bottom: 12px;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: rgba(47, 90, 168, 0.08);
+  color: var(--vm-primary);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* RESPONSIVE */
+@media (max-width: 991px) {
+  .vm-sub-main {
+    padding-top: 106px;
+  }
+
+  .vm-sub-split {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .vm-sub-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .vm-sub-hero {
+    min-height: 290px;
+    padding: 48px 0;
+  }
+
+  .vm-sub-section {
+    padding: 52px 0;
+  }
+
+  .vm-sub-grid,
+  .vm-sub-grid--2 {
+    grid-template-columns: 1fr;
+  }
+
+  .vm-sub-card {
+    padding: 22px;
+  }
+}

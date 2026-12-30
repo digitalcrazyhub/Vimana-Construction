@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Vimana Planners & Construction — Sitemap (19 Pages)
+  IMPORTANT: Final production Hostinger domain is NOT yet confirmed.
+  Replace "https://REPLACE-WITH-DOMAIN.example/" globally with the confirmed
+  production HTTPS domain before submitting to Google Search Console.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+  <loc>https://REPLACE-WITH-DOMAIN.example/index.html</loc><priority>1.0</priority>
+  </url>
+  <url>
+  <loc>https://REPLACE-WITH-DOMAIN.example/about.html</loc><priority>0.8</priority>
+  </url>
+  <url>
+  <loc>https://REPLACE-WITH-DOMAIN.example/service.html</loc><priority>0.9</priority>
+  </url>
+  <url>
+  <loc>https://REPLACE-WITH-DOMAIN.example/project.html</loc><priority>0.8</priority>
+  </url>
+  <url>
+  <loc>https://REPLACE-WITH-DOMAIN.example/product.html</loc><priority>0.8</priority>
+  </url>
+  <url>
+  <loc>https://REPLACE-WITH-DOMAIN.example/contact.html</loc><priority>0.9</priority>
+  </url>
+  <url>
+  <loc>https://REPLACE-WITH-DOMAIN.example/team.html</loc><priority>0.6</priority>
+  </url>
+  <url>
+  <loc>https://REPLACE-WITH-DOMAIN.example/awards.html</loc><priority>0.6</priority>
+  </url>
+  <url>
+  <loc>https://REPLACE-WITH-DOMAIN.example/terrace-cementitious.html</loc><priority>0.8</priority>
+  </url>
+  <url>
+  <loc>https://REPLACE-WITH-DOMAIN.example/terrace-elastomeric-coating.html</loc><priority>0.8</priority>
+  </url>
+  <url>
+  <loc>https://REPLACE-WITH-DOMAIN.example/bathroom-wet-area-waterproofing.html</loc><priority>0.8</priority>
+  </url>
+  <url>
+  <loc>https://REPLACE-WITH-DOMAIN.example/basement-bituminous-coating-waterproofing.html</loc><priority>0.8</priority>
+  </url>
+  <url>
+  <loc>https://REPLACE-WITH-DOMAIN.example/internal-external-wall-waterproofing.html</loc><priority>0.8</priority>
+  </url>
+  <url>
+  <loc>https://REPLACE-WITH-DOMAIN.example/bathroom-epoxy-grouting.html</loc><priority>0.8</priority>
+  </url>
+  <url>
+  <loc>https://REPLACE-WITH-DOMAIN.example/water-tank-underground-sump-waterproofing.html</loc><priority>0.8</priority>
+  </url>
+  <url>
+  <loc>https://REPLACE-WITH-DOMAIN.example/tank-structure-epoxy-coating.html</loc><priority>0.8</priority>
+  </url>
+  <url>
+  <loc>https://REPLACE-WITH-DOMAIN.example/pu-injection-grouting.html</loc><priority>0.8</priority>
+  </url>
+  <url>
+  <loc>https://REPLACE-WITH-DOMAIN.example/concrete-repair-rehabilitation.html</loc><priority>0.8</priority>
+  </url>
+  <url>
+  <loc>https://REPLACE-WITH-DOMAIN.example/privacy.html</loc><priority>0.3</priority>
+    </url>
+</urlset>

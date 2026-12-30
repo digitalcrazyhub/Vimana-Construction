@@ -1,0 +1,975 @@
+/* ==========================================================================
+   BULIDX - Contact Us Page Stylesheet
+   Class Prefix: vimana-contact-
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. DESIGN SYSTEM (EXACT CSS VARIABLES ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â DO NOT MODIFY)
+   -------------------------------------------------------------------------- */
+/* --------------------------------------------------------------------------
+   2. GLOBAL RESET & BASE UTILITIES
+   -------------------------------------------------------------------------- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+}
+
+body.vimana-contact-body {
+  font-family: var(--vimana-font-main);
+  color: var(--vimana-text-body);
+  background-color: var(--vimana-text-white);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+main.vimana-contact-main {
+  width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color var(--vimana-transition-fast);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  background: none;
+  font-family: inherit;
+}
+
+input, textarea, select {
+  font-family: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--vimana-primary-light);
+  outline-offset: 2px;
+}
+
+.vimana-contact-container {
+  width: 100%;
+  max-width: var(--vimana-container-max);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+@media (min-width: 2048px) {
+  .vimana-contact-container {
+    max-width: var(--vimana-container-4k);
+  }
+}
+
+.vimana-contact-section-title {
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  font-weight: 800;
+  color: var(--vimana-text-heading);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.vimana-contact-text-center {
+  text-align: center;
+}
+
+.vimana-contact-section-head {
+  max-width: 760px;
+  margin: 0 auto 4rem auto;
+}
+
+.vimana-contact-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--vimana-primary);
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+}
+
+.vimana-contact-tag-line {
+  display: inline-block;
+  width: 40px;
+  height: 2px;
+  background: var(--gradient-brand);
+}
+
+.vimana-contact-tag-center {
+  justify-content: center;
+  width: 100%;
+}
+
+.vimana-contact-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 0.875rem 2rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  border-radius: var(--vimana-radius-sm);
+  transition: all var(--vimana-transition-normal);
+  position: relative;
+  overflow: hidden;
+  text-transform: uppercase;
+}
+
+.vimana-contact-btn-primary {
+  background: var(--gradient-brand);
+  color: var(--vimana-text-white);
+  box-shadow: var(--vimana-shadow-orange);
+}
+
+.vimana-contact-btn-primary:hover {
+  background: var(--vimana-primary-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(24, 168, 91, 0.35);
+}
+
+.vimana-contact-btn-outline {
+  border: 2px solid var(--vimana-text-white);
+  color: var(--vimana-text-white);
+}
+
+.vimana-contact-btn-outline:hover {
+  background: var(--gradient-brand);
+  color: var(--vimana-text-white);
+  border-color: transparent;
+}
+
+.vimana-contact-btn-lg {
+  padding: 1.15rem 2.5rem;
+  font-size: 0.95rem;
+}
+
+.vimana-contact-btn-arrow {
+  display: inline-block;
+  transition: transform var(--vimana-transition-fast);
+}
+
+.vimana-contact-btn:hover .vimana-contact-btn-arrow {
+  transform: translateX(4px);
+}
+
+/* Ripple */
+.vimana-contact-ripple {
+  isolation: isolate;
+}
+
+.vimana-contact-ripple-circle {
+  position: absolute;
+  border-radius: 50%;
+  transform: scale(0);
+  background: rgba(255, 255, 255, 0.45);
+  animation: vimana-contact-ripple-anim 0.6s linear;
+  pointer-events: none;
+  z-index: -1;
+}
+
+@keyframes vimana-contact-ripple-anim {
+  to {
+    transform: scale(2.8);
+    opacity: 0;
+  }
+}
+
+/* =====================================================
+   HERO SECTION
+===================================================== */
+
+/* --------------------------------------------------------------------------
+   4. CONTACT INFO CARDS
+   -------------------------------------------------------------------------- */
+.vimana-contact-info {
+  padding: 7rem 0;
+  background-color: var(--vimana-text-white);
+}
+
+.vimana-contact-info-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1.5rem;
+}
+
+.vimana-contact-info-card {
+  position: relative;
+  background-color: var(--vimana-bg-card);
+  border-radius: var(--vimana-radius-md);
+  border: 1px solid var(--vimana-border-light);
+  padding: 2rem 1.5rem;
+  text-align: center;
+  transition: transform var(--vimana-transition-normal), box-shadow var(--vimana-transition-normal);
+}
+
+.vimana-contact-info-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: var(--vimana-radius-md);
+  padding: 2px;
+  background: var(--gradient-brand);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity var(--vimana-transition-normal);
+  pointer-events: none;
+}
+
+.vimana-contact-info-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--vimana-shadow-lg);
+}
+
+.vimana-contact-info-card:hover::before {
+  opacity: 1;
+}
+
+.vimana-contact-info-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: var(--vimana-radius-sm);
+  background-color: rgba(47, 90, 168, 0.1);
+  color: var(--vimana-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.25rem auto;
+  transition: transform var(--vimana-transition-bounce), background var(--vimana-transition-normal), color var(--vimana-transition-normal);
+}
+
+.vimana-contact-info-card:hover .vimana-contact-info-icon {
+  background: var(--gradient-brand);
+  color: var(--vimana-text-white);
+  transform: rotate(-8deg) scale(1.08);
+}
+
+.vimana-contact-info-title {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--vimana-text-heading);
+  margin-bottom: 0.6rem;
+}
+
+.vimana-contact-info-detail {
+  font-size: 0.875rem;
+  color: var(--vimana-text-body);
+  line-height: 1.6;
+}
+
+.vimana-contact-info-detail a:hover {
+  color: var(--vimana-primary);
+}
+
+
+/* --------------------------------------------------------------------------
+   5. CONTACT FORM (TWO COLUMN)
+   -------------------------------------------------------------------------- */
+.vimana-contact-form-section {
+  padding: 7rem 0;
+  background-color: var(--vimana-bg-light);
+  overflow-x: clip;
+}
+
+.vimana-contact-form-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 4rem;
+  align-items: stretch;
+}
+
+.vimana-contact-form-lead {
+  font-size: 1rem;
+  color: var(--vimana-text-body);
+  margin: 1rem 0 2.5rem 0;
+  max-width: 520px;
+}
+
+.vimana-contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.vimana-contact-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.vimana-contact-field {
+  position: relative;
+}
+
+.vimana-contact-input {
+  width: 100%;
+  padding: 1.1rem;
+  font-size: 0.95rem;
+  color: var(--vimana-text-heading);
+  background-color: var(--vimana-bg-card);
+  border: 1px solid var(--vimana-border-light);
+  border-radius: var(--vimana-radius-sm);
+  transition: border-color var(--vimana-transition-fast), box-shadow var(--vimana-transition-fast);
+}
+
+.vimana-contact-textarea {
+  resize: vertical;
+  min-height: 120px;
+  padding-top: 1.4rem;
+}
+
+.vimana-contact-select {
+  padding-top: 1.4rem;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23555E6D' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 1.1rem center;
+}
+
+.vimana-contact-input:focus {
+  outline: none;
+  border-color: var(--vimana-primary-light);
+  box-shadow: 0 0 0 4px rgba(76, 123, 209, 0.15);
+}
+
+.vimana-contact-label {
+  position: absolute;
+  left: 1.1rem;
+  top: 1.1rem;
+  font-size: 0.95rem;
+  color: var(--vimana-text-light);
+  pointer-events: none;
+  transition: all var(--vimana-transition-fast);
+  background-color: var(--vimana-bg-card);
+  padding: 0 0.25rem;
+}
+
+.vimana-contact-input:focus + .vimana-contact-label,
+.vimana-contact-input:not(:placeholder-shown) + .vimana-contact-label,
+.vimana-contact-select:focus + .vimana-contact-label,
+.vimana-contact-select:valid + .vimana-contact-label {
+  top: -0.6rem;
+  left: 0.85rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--vimana-primary);
+}
+
+.vimana-contact-field-select .vimana-contact-label {
+  top: -0.6rem;
+  left: 0.85rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.vimana-contact-field.vimana-contact-field-invalid .vimana-contact-input {
+  border-color: #D64545;
+  box-shadow: 0 0 0 4px rgba(214, 69, 69, 0.12);
+}
+
+.vimana-contact-error-msg {
+  display: block;
+  min-height: 1.1rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #D64545;
+  margin-top: 0.35rem;
+  opacity: 0;
+  transform: translateY(-4px);
+  transition: all var(--vimana-transition-fast);
+}
+
+.vimana-contact-field-invalid .vimana-contact-error-msg,
+.vimana-contact-error-msg.vimana-contact-show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.vimana-contact-checkbox-wrap {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: var(--vimana-text-body);
+}
+
+.vimana-contact-checkbox {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.vimana-contact-checkbox-box {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  margin-top: 0.1rem;
+  border: 2px solid var(--vimana-border-light);
+  border-radius: 4px;
+  position: relative;
+  transition: all var(--vimana-transition-fast);
+}
+
+.vimana-contact-checkbox-box::after {
+  content: "";
+  position: absolute;
+  left: 5px;
+  top: 1px;
+  width: 5px;
+  height: 10px;
+  border: solid var(--vimana-text-white);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg) scale(0);
+  transition: transform var(--vimana-transition-bounce);
+}
+
+.vimana-contact-checkbox:checked + .vimana-contact-checkbox-box {
+  background: var(--gradient-brand);
+  border-color: transparent;
+}
+
+.vimana-contact-checkbox:checked + .vimana-contact-checkbox-box::after {
+  transform: rotate(45deg) scale(1);
+}
+
+.vimana-contact-checkbox-text a {
+  color: var(--vimana-primary);
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.vimana-contact-form .vimana-contact-btn {
+  align-self: flex-start;
+  margin-top: 0.5rem;
+}
+
+.vimana-contact-form-success {
+  display: none;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 1.25rem;
+  background-color: rgba(24, 168, 91, 0.1);
+  border: 1px solid rgba(24, 168, 91, 0.35);
+  border-radius: var(--vimana-radius-sm);
+  color: #128a4a;
+  font-size: 0.9rem;
+  font-weight: 600;
+  opacity: 0;
+  transform: translateY(8px);
+  transition: all var(--vimana-transition-normal);
+}
+
+.vimana-contact-form-success.vimana-contact-show {
+  display: flex;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Right column */
+.vimana-contact-media-col {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.vimana-contact-media-img-wrap {
+  border-radius: var(--vimana-radius-md);
+  overflow: hidden;
+  flex-grow: 1;
+  min-height: 360px;
+  box-shadow: var(--vimana-shadow-lg);
+}
+
+.vimana-contact-media-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.vimana-contact-float-card {
+  background-color: var(--vimana-bg-card);
+  border-radius: var(--vimana-radius-md);
+  box-shadow: var(--vimana-shadow-lg);
+  padding: 1.75rem;
+  margin: -3.5rem 1.5rem 0 1.5rem;
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.vimana-contact-float-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.vimana-contact-float-icon {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--vimana-radius-sm);
+  background: var(--gradient-brand);
+  color: var(--vimana-text-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.vimana-contact-float-item strong {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: var(--vimana-text-heading);
+}
+
+.vimana-contact-float-item span {
+  font-size: 0.8rem;
+  color: var(--vimana-text-light);
+}
+
+
+/* --------------------------------------------------------------------------
+   6. WHY CONTACT US
+   -------------------------------------------------------------------------- */
+.vimana-contact-why {
+  padding: 7rem 0;
+  background-color: var(--vimana-text-white);
+}
+
+.vimana-contact-why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.75rem;
+}
+
+.vimana-contact-why-card {
+  position: relative;
+  padding: 2rem 1.75rem 2rem 3.5rem;
+  background-color: var(--vimana-bg-light);
+  border: 1px solid var(--vimana-border-light);
+  border-radius: var(--vimana-radius-md);
+  transition: all var(--vimana-transition-normal);
+}
+
+.vimana-contact-why-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--vimana-shadow-md);
+  border-color: var(--vimana-primary-light);
+}
+
+.vimana-contact-why-check {
+  position: absolute;
+  top: 1.75rem;
+  left: 1.5rem;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--gradient-brand);
+  color: var(--vimana-text-white);
+  font-size: 0.8rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.vimana-contact-why-title {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--vimana-text-heading);
+  margin-bottom: 0.5rem;
+}
+
+.vimana-contact-why-desc {
+  font-size: 0.875rem;
+  color: var(--vimana-text-body);
+}
+
+
+/* --------------------------------------------------------------------------
+   7. GOOGLE MAP SECTION
+   -------------------------------------------------------------------------- */
+.vimana-contact-map-section {
+  padding: 7rem 0;
+  background-color: var(--vimana-bg-light);
+}
+
+.vimana-contact-map-wrap {
+  position: relative;
+  border-radius: var(--vimana-radius-lg);
+  overflow: hidden;
+  box-shadow: var(--vimana-shadow-lg);
+  height: 480px;
+}
+
+.vimana-contact-map-frame {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  filter: grayscale(15%) contrast(1.02);
+}
+
+.vimana-contact-map-float-card {
+  position: absolute;
+  bottom: 1.75rem;
+  left: 1.75rem;
+  background-color: var(--vimana-bg-card);
+  border-radius: var(--vimana-radius-md);
+  box-shadow: var(--vimana-shadow-lg);
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  max-width: 340px;
+}
+
+.vimana-contact-map-float-icon {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--gradient-brand);
+  color: var(--vimana-text-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.vimana-contact-map-float-card strong {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: var(--vimana-text-heading);
+}
+
+.vimana-contact-map-float-card span {
+  font-size: 0.8rem;
+  color: var(--vimana-text-light);
+}
+
+
+/* --------------------------------------------------------------------------
+   8. INDUSTRIES WE SERVE
+   -------------------------------------------------------------------------- */
+.vimana-contact-industries {
+  padding: 7rem 0;
+  background-color: var(--vimana-text-white);
+}
+
+.vimana-contact-ind-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1.25rem;
+}
+
+.vimana-contact-ind-card {
+  background-color: var(--vimana-bg-light);
+  padding: 1.75rem 1.25rem;
+  border-radius: var(--vimana-radius-md);
+  border: 1px solid var(--vimana-border-light);
+  text-align: center;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--vimana-text-heading);
+  transition: all var(--vimana-transition-fast);
+}
+
+.vimana-contact-ind-card:hover {
+  background: var(--gradient-brand);
+  color: var(--vimana-text-white);
+  border-color: transparent;
+  transform: translateY(-4px);
+  box-shadow: var(--vimana-shadow-orange);
+}
+
+
+/* --------------------------------------------------------------------------
+   9. FAQ ACCORDION
+   -------------------------------------------------------------------------- */
+.vimana-contact-faq {
+  padding: 7rem 0;
+  background-color: var(--vimana-bg-light);
+}
+
+.vimana-contact-accordion {
+  max-width: 860px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.vimana-contact-faq-item {
+  background-color: var(--vimana-bg-card);
+  border-radius: var(--vimana-radius-sm);
+  border: 1px solid var(--vimana-border-light);
+  overflow: hidden;
+}
+
+.vimana-contact-faq-trigger {
+  width: 100%;
+  padding: 1.5rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--vimana-text-heading);
+  text-align: left;
+}
+
+.vimana-contact-faq-plus {
+  font-size: 1.5rem;
+  color: var(--vimana-primary);
+  transition: transform var(--vimana-transition-fast);
+}
+
+.vimana-contact-faq-open .vimana-contact-faq-plus {
+  transform: rotate(45deg);
+}
+
+.vimana-contact-faq-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease;
+}
+
+.vimana-contact-faq-text {
+  padding: 0 2rem 1.75rem 2rem;
+  font-size: 0.95rem;
+  color: var(--vimana-text-body);
+  line-height: 1.7;
+}
+
+
+/* --------------------------------------------------------------------------
+   10. CALL TO ACTION
+   -------------------------------------------------------------------------- */
+.vimana-contact-cta {
+  position: relative;
+  padding: 8rem 0;
+  background-color: var(--vimana-dark-300);
+  color: var(--vimana-text-white);
+  text-align: center;
+  overflow: hidden;
+}
+
+.vimana-contact-cta-bg-wrap {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.vimana-contact-cta-bg-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.vimana-contact-cta-overlay {
+  position: absolute;
+  inset: 0;
+  background: var(--vimana-gradient);
+}
+
+.vimana-contact-cta-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+}
+
+.vimana-contact-cta-title {
+  font-size: clamp(2.25rem, 5vw, 3.75rem);
+  font-weight: 800;
+  line-height: 1.15;
+  margin-bottom: 1.25rem;
+}
+
+.vimana-contact-cta-desc {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 2.5rem;
+}
+
+.vimana-contact-cta-btns {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+
+/* --------------------------------------------------------------------------
+   11. SCROLL REVEAL ANIMATIONS
+   -------------------------------------------------------------------------- */
+.vimana-contact-animate-fade-up {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.vimana-contact-animate-fade-left {
+  opacity: 0;
+  transform: translateX(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.vimana-contact-animate-fade-right {
+  opacity: 0;
+  transform: translateX(-40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.vimana-contact-animate-scale-in {
+  opacity: 0;
+  transform: scale(0.94);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.vimana-contact-animated {
+  opacity: 1;
+  transform: translate(0) scale(1);
+}
+
+
+/* --------------------------------------------------------------------------
+   12. RESPONSIVE BREAKPOINTS
+   -------------------------------------------------------------------------- */
+@media (max-width: 1200px) {
+  .vimana-contact-info-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .vimana-contact-ind-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 1024px) {
+  .vimana-contact-form-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .vimana-contact-media-img-wrap {
+    min-height: 280px;
+  }
+
+  .vimana-contact-why-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .vimana-contact-ind-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .vimana-contact-info-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .vimana-contact-form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .vimana-contact-why-grid,
+  .vimana-contact-ind-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .vimana-contact-float-card {
+    margin: -2.5rem 1rem 0 1rem;
+  }
+
+  .vimana-contact-map-wrap {
+    height: 360px;
+  }
+
+  .vimana-contact-map-float-card {
+    left: 1rem;
+    right: 1rem;
+    bottom: 1rem;
+    max-width: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .vimana-contact-info-grid,
+  .vimana-contact-why-grid,
+  .vimana-contact-ind-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ------------------------------------------------------------
+   Prompt 22: Dual WhatsApp + Email Enquiry Actions
+   ------------------------------------------------------------ */
+.vimana-contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 8px;
+}
+
+.vimana-contact-actions .vimana-contact-btn {
+  flex: 1 1 220px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.vimana-contact-actions .vimana-contact-btn svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.vimana-contact-btn-whatsapp {
+  background: var(--vm-accent, #18A85B);
+  color: #ffffff;
+  border: none;
+}
+
+.vimana-contact-btn-whatsapp:hover {
+  background: #148f4d;
+  color: #ffffff;
+}
+
+@media (max-width: 640px) {
+  .vimana-contact-actions {
+    flex-direction: column;
+  }
+
+  .vimana-contact-actions .vimana-contact-btn {
+    width: 100%;
+    flex: 1 1 auto;
+  }
+}

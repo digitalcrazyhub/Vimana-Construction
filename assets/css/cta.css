@@ -1,0 +1,156 @@
+/* ==========================================================================
+   Vimana Planners & Construction — Global Shared CTA Component
+   All CTA styles are centralized here for all 19 pages.
+   ========================================================================== */
+
+.vm-global-cta-section {
+  background: var(--vm-soft, #F4F7FB);
+  padding: 64px 0 72px;
+  font-family: var(--font-family);
+}
+
+.vm-global-cta-section *,
+.vm-global-cta-section *::before,
+.vm-global-cta-section *::after {
+  box-sizing: border-box;
+}
+
+.vm-global-cta-card {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 40px;
+  padding: 28px 28px 28px 48px;
+  border-radius: 24px;
+  background: linear-gradient(135deg, var(--vm-primary, #2F5AA8) 0%, #244C96 60%, #1E3F80 100%);
+  box-shadow: var(--vm-shadow-elegant, 0 20px 60px -20px rgba(47, 90, 168, 0.35));
+  overflow: hidden;
+}
+
+.vm-global-cta-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 16px 0;
+}
+
+.vm-global-cta-title {
+  margin: 0;
+  font-size: clamp(1.75rem, 3.2vw, 2.65rem);
+  font-weight: 800;
+  line-height: 1.18;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+}
+
+.vm-global-cta-desc {
+  margin: 0;
+  max-width: 520px;
+  font-size: clamp(0.95rem, 1.15vw, 1.05rem);
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.vm-global-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 8px;
+  padding: 14px 34px;
+  border-radius: 999px;
+  background: var(--vm-accent-glow, #2CC873);
+  color: #0d2b1a;
+  font-size: 0.98rem;
+  font-weight: 700;
+  line-height: 1;
+  text-decoration: none;
+  box-shadow: 0 10px 24px -10px rgba(24, 168, 91, 0.65);
+  transition: background 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.vm-global-cta-btn:hover,
+.vm-global-cta-btn:focus-visible {
+  background: #42db87;
+  color: #081e12;
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px -10px rgba(24, 168, 91, 0.78);
+}
+
+.vm-global-cta-btn:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 3px;
+}
+
+.vm-global-cta-media {
+  width: 100%;
+  border-radius: 18px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 16px 36px -18px rgba(10, 22, 48, 0.55);
+}
+
+.vm-global-cta-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+/* Tablet */
+@media (max-width: 991px) {
+  .vm-global-cta-section {
+    padding: 52px 0 60px;
+  }
+
+  .vm-global-cta-card {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding: 28px;
+    border-radius: 20px;
+  }
+
+  .vm-global-cta-content {
+    padding: 4px 0 0;
+  }
+
+  .vm-global-cta-desc {
+    max-width: 100%;
+  }
+
+  .vm-global-cta-media {
+    max-height: 360px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .vm-global-cta-section {
+    padding: 40px 0 48px;
+  }
+
+  .vm-global-cta-card {
+    gap: 22px;
+    padding: 22px;
+    border-radius: 18px;
+  }
+
+  .vm-global-cta-title {
+    font-size: 1.55rem;
+  }
+
+  .vm-global-cta-desc {
+    font-size: 0.94rem;
+  }
+
+  .vm-global-cta-btn {
+    padding: 13px 28px;
+    font-size: 0.94rem;
+  }
+
+  .vm-global-cta-media {
+    border-radius: 14px;
+    max-height: 260px;
+  }
+}
